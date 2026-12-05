@@ -11,3 +11,10 @@
   .lang-pill{position:absolute;top:11px;inset-inline-end:28px}
   .site-head .brand{max-width:calc(100% - 118px)}
 }
+
+/* English pages: the results table drops its period column on phones, the same
+   rule the Arabic layer applies in ar.css, so no table scrolls sideways */
+@media (max-width:640px){
+  html[lang="en"] .stat-table{font-size:15px}
+  html[lang="en"] .stat-table .opt{display:none}
+}
