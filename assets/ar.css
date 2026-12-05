@@ -1,0 +1,73 @@
+/* Arabic (RTL) layer for ahmedelmawgod.github.io
+   Load AFTER /assets/site.css, on Arabic pages only:
+   <link rel="stylesheet" href="/assets/ar.css">
+   Nothing here touches the English pages: every rule is scoped to [dir="rtl"]. */
+
+@font-face{font-family:"Noto Sans Arabic";font-style:normal;font-weight:400 700;font-display:optional;src:url(/assets/fonts/noto-sans-arabic.woff2) format("woff2");unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:"Noto Naskh Arabic";font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/noto-naskh-arabic.woff2) format("woff2");unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+
+/* Type */
+[dir="rtl"] body{font-family:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.8}
+[dir="rtl"] .brand,
+[dir="rtl"] .hero h1,
+[dir="rtl"] .page-hero h1,
+[dir="rtl"] .sec-head h2,
+[dir="rtl"] .prose h2,
+[dir="rtl"] .related h2,
+[dir="rtl"] .contact h2,
+[dir="rtl"] .glance dt{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Georgia,serif;letter-spacing:0}
+[dir="rtl"] .hero h1,[dir="rtl"] .page-hero h1{line-height:1.28}
+[dir="rtl"] .sec-head h2,[dir="rtl"] .prose h2,[dir="rtl"] .related h2{line-height:1.35}
+[dir="rtl"] .prose p,[dir="rtl"] .prose li{line-height:1.9}
+[dir="rtl"] .prose h3{line-height:1.45}
+[dir="rtl"] em,[dir="rtl"] i,[dir="rtl"] cite{font-style:normal}
+
+/* Skip link */
+[dir="rtl"] .skip{left:auto;right:-9999px}
+[dir="rtl"] .skip:focus{right:16px;left:auto}
+
+/* Hero / at a glance */
+[dir="rtl"] .hero::after{left:-12%;right:auto}
+[dir="rtl"] .glance div{grid-template-columns:5.6em 1fr}
+[dir="rtl"] .glance dt{text-align:right}
+[dir="rtl"] .kicker{letter-spacing:0}
+
+/* Lists and prose */
+[dir="rtl"] .prose ul,[dir="rtl"] .prose ol{padding-left:0;padding-right:1.2em}
+[dir="rtl"] .prose .callout{border-left:0;border-right:4px solid var(--cyan);padding:4px 20px 4px 0}
+[dir="rtl"] .side ul,[dir="rtl"] .related ul{text-align:right}
+[dir="rtl"] .crumbs li+li::before{margin-right:0;margin-left:10px}
+
+/* Tables: text aligns right, numeric cells stay LTR via dir="ltr" on the cell */
+[dir="rtl"] .ex-table th,[dir="rtl"] .stat-table th,[dir="rtl"] .stat-table td{text-align:right;padding:0 0 10px 12px}
+[dir="rtl"] .ex-table td{padding:16px 0 16px 12px}
+[dir="rtl"] .stat-table td{padding:11px 0 11px 12px}
+[dir="rtl"] .stat-table th:last-child,[dir="rtl"] .stat-table td:last-child{text-align:left;padding-left:0;padding-right:12px}
+[dir="rtl"] .ex-table td.num{text-align:left}
+[dir="rtl"] .source,[dir="rtl"] .ex-sub{text-align:right}
+
+/* Contact details keep Latin reading order */
+[dir="rtl"] .channels a{text-align:left;direction:ltr}
+[dir="rtl"] .foot-links{text-align:right}
+
+/* Print: the CV still fits two pages */
+@media print{
+  [dir="rtl"] body{line-height:1.6}
+  [dir="rtl"] .prose p,[dir="rtl"] .prose li{line-height:1.7}
+}
+
+/* WhatsApp call to action: floating pill on every Arabic page, plus an inline block in articles */
+.wa-fab{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom,0px));inset-inline-end:18px;z-index:20;display:inline-flex;align-items:center;gap:10px;padding:12px 18px;min-height:48px;background:var(--navy);color:#fff;border:1px solid var(--cyan);border-radius:999px;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;font-weight:600;font-size:15px;text-decoration:none;box-shadow:0 8px 28px rgba(5,28,44,.28);letter-spacing:0}
+.wa-fab:hover,.wa-fab:focus-visible{background:var(--blue);border-color:var(--blue);color:#fff}
+.wa-fab svg{width:20px;height:20px;fill:currentColor;flex:none}
+.wa-cta{margin:44px 0;padding:26px 24px;background:var(--mist);border:1px solid var(--rule);border-inline-start:4px solid var(--cyan)}
+.wa-cta h2,.wa-cta h3{font-family:"Noto Naskh Arabic","Noto Sans Arabic",Georgia,serif;font-weight:400;font-size:24px;line-height:1.35;color:var(--navy);margin:0 0 10px}
+.wa-cta p{margin:0 0 18px;font-size:17px;line-height:1.8;color:var(--ink)}
+.wa-cta .btn{background:var(--navy);border:1px solid var(--navy);color:#fff;font-family:inherit}
+.wa-cta .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+@media (max-width:640px){
+  .wa-fab{inset-inline-end:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:10px 14px;font-size:14px;gap:8px}
+  .wa-fab svg{width:18px;height:18px}
+  .wa-cta{padding:22px 18px}
+}
+@media print{.wa-fab{display:none}.wa-cta{border:1px solid #999}}
