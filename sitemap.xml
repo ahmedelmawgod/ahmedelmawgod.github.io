@@ -113,16 +113,32 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/contact/"/>
   </url>
   <url>
+    <loc>https://ahmedelmawgod.github.io/articles/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/"/>
+  </url>
+  <url>
     <loc>https://ahmedelmawgod.github.io/ar/articles/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/ar/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/articles/ecommerce-seo-guide/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/ecommerce-seo-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/ecommerce-seo-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/ecommerce-seo-guide/"/>
   </url>
   <url>
     <loc>https://ahmedelmawgod.github.io/ar/articles/ecommerce-seo-guide/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/ecommerce-seo-guide/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/ecommerce-seo-guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/ar/articles/ecommerce-seo-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/ecommerce-seo-guide/"/>
   </url>
   <url>
     <loc>https://ahmedelmawgod.github.io/ar/articles/local-seo-guide/</loc>
