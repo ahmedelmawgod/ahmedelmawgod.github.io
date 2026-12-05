@@ -234,9 +234,19 @@ section.alt .tag{background:var(--paper)}
   .certs span{text-align:left}
   .channels li{flex-direction:column;gap:2px}
   .channels a{text-align:left}
+  /* Results table: stack the figures under the client so no number is lost */
   .ex-table{min-width:0}
-  .ex-table th:nth-child(n+2):not(.barcell),.ex-table td:nth-child(n+2):not(.barcell){display:none}
-  .ex-table .barcell{width:58%}
+  .ex-table thead{display:none}
+  .ex-table tr{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;padding:14px 0;border-bottom:1px solid var(--rule)}
+  .ex-table td{display:block;border:0;padding:0;white-space:normal}
+  .ex-table td.client{grid-column:1 / -1}
+  .ex-table td.num{font-size:15px;color:var(--muted)}
+  .ex-table td.num::before{font-size:13px;color:var(--muted)}
+  .ex-table td:nth-child(2)::before{content:"Before "}
+  .ex-table td:nth-child(3)::before{content:"After "}
+  .ex-table td:nth-child(4)::before{content:"Period "}
+  .ex-table td.barcell{grid-column:1 / -1;width:auto;margin-top:8px}
+  .ex-table .bar b{font-size:15px}
   .steps{grid-template-columns:1fr;gap:28px}
   .steps li::after{display:none}
   .cv-btn.head{display:none}
