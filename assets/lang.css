@@ -1,0 +1,13 @@
+.lang-pill{display:inline-flex;align-items:center;gap:7px;font:600 13px/1 "Source Sans 3","Segoe UI",Arial,sans-serif;
+  letter-spacing:.02em;color:var(--navy);text-decoration:none;border:1px solid rgba(5,28,44,.28);border-radius:999px;
+  padding:8px 15px;white-space:nowrap;transition:border-color .15s ease,color .15s ease}
+.lang-pill:hover{border-color:var(--blue);color:var(--blue)}
+.lang-pill[lang="ar"]{font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;font-weight:600;font-size:14px;letter-spacing:normal}
+@media (max-width:640px){.lang-pill{padding:7px 13px;font-size:12px}.lang-pill[lang="ar"]{font-size:13px}}
+/* Mobile: the switch sits on the brand row so it is visible without scrolling
+   and does not add a third line to the header */
+@media (max-width:640px){
+  .site-head .wrap{position:relative}
+  .lang-pill{position:absolute;top:11px;inset-inline-end:28px}
+  .site-head .brand{max-width:calc(100% - 118px)}
+}
