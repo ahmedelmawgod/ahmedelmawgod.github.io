@@ -70,4 +70,5 @@
   .wa-fab svg{width:18px;height:18px}
   .wa-cta{padding:22px 18px}
 }
+@media (max-width:640px){.site-foot{padding-bottom:76px}}
 @media print{.wa-fab{display:none}.wa-cta{border:1px solid #999}}
