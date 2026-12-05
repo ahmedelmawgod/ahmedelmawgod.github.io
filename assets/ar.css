@@ -71,4 +71,12 @@
   .wa-cta{padding:22px 18px}
 }
 @media (max-width:640px){.site-foot{padding-bottom:76px}}
+/* Floating button steps aside while the inline WhatsApp block is visible */
+.wa-fab{transition:opacity .18s ease,visibility .18s ease,transform .18s ease}
+.wa-fab.is-hidden{opacity:0;visibility:hidden;transform:translateY(10px);pointer-events:none}
+@media (prefers-reduced-motion:reduce){.wa-fab{transition:none}}
+/* RTL tables: align cells to the reading start instead of site.css's physical left */
+[dir="rtl"] .stat-table th,[dir="rtl"] .stat-table td,
+[dir="rtl"] .stat-table th:last-child,[dir="rtl"] .stat-table td:last-child{text-align:right;padding:11px 0 11px 12px}
+[dir="rtl"] .stat-table td[dir="ltr"]{text-align:right}
 @media print{.wa-fab{display:none}.wa-cta{border:1px solid #999}}
