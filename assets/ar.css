@@ -103,7 +103,7 @@
 .wa-cta .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
 
 @media (max-width:640px){
-  .article-content{padding:28px 0}
+  .article-content{padding:12px 0}
 
   [dir="rtl"] body{font-size:17px;line-height:1.8}
   [dir="rtl"] .prose p,[dir="rtl"] .prose li{font-size:17px;line-height:1.9}
