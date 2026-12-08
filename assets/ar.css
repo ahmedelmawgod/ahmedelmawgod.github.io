@@ -117,6 +117,7 @@
   [dir="rtl"] .stat-table .barcell{width:32%}
   [dir="rtl"] .stat-table .opt{display:none}
   [dir="rtl"] .layout{grid-template-columns:1fr;gap:28px}
+  [dir="rtl"] .article-content .layout{gap:20px}
   [dir="rtl"] .layout > .side{order:1}
   [dir="rtl"] .layout > .prose{order:2}
   [dir="rtl"] .side .sticky{position:static}
