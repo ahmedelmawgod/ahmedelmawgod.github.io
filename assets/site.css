@@ -440,13 +440,18 @@ section.alt .tag{background:var(--paper)}
 @media (prefers-reduced-motion:reduce){.wa-fab{transition:none}}
 
 
-/* Compact the article TOC on phones; leave the related-services list alone. */
+/* Mobile article TOC disclosure. Desktop keeps the original plain heading and list. */
+.side .toc-toggle{display:none}
 @media (max-width:640px){
+  .side .toc-heading-static{display:none}
+  .side .toc-toggle{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:42px;margin:0 0 12px;padding:0;border:0;background:transparent;color:var(--navy);font:600 15px var(--sans);text-align:start;cursor:pointer}
+  .side .toc-toggle svg{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .18s ease}
+  [dir="rtl"] .side .toc-toggle svg{transform:scaleX(-1)}
+  .side .toc-toggle[aria-expanded="true"] svg{transform:rotate(90deg)}
+  [dir="rtl"] .side .toc-toggle[aria-expanded="true"] svg{transform:scaleX(-1) rotate(90deg)}
+  .side .sticky > .toc-list{margin-bottom:18px}
   .wa-fab{inset-inline-end:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:10px 14px;font-size:14px;gap:8px}
   .wa-fab svg{width:18px;height:18px}
-  .side .sticky > ul:first-of-type{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;row-gap:0;border-top:0;margin-bottom:18px;min-width:0}
-  .side .sticky > ul:first-of-type li{border:0;min-width:0}
-  .side .sticky > ul:first-of-type li a{padding:3px 0;font-size:13px;line-height:1.35;overflow-wrap:anywhere;word-break:normal}
   .prose{padding-bottom:76px}
   .site-foot{padding-bottom:76px}
 }
