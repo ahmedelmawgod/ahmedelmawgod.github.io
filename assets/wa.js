@@ -1,10 +1,17 @@
-/* Hides the floating WhatsApp button while the inline WhatsApp block is on screen,
-   so the button never sits on top of the same message it points at. */
+/* Hide the floating WhatsApp button while either the inline CTA or article TOC is visible. */
 (function () {
   var fab = document.querySelector('.wa-fab');
-  var cta = document.querySelector('.article-cta, .wa-cta');
-  if (!fab || !cta || !('IntersectionObserver' in window)) return;
-  new IntersectionObserver(function (entries) {
-    fab.classList.toggle('is-hidden', entries[0].isIntersecting);
-  }, { rootMargin: '0px 0px -72px 0px', threshold: 0 }).observe(cta);
+  var targets = document.querySelectorAll('.article-cta, .wa-cta, .side .sticky > ul:first-of-type');
+  if (!fab || !targets.length || !('IntersectionObserver' in window)) return;
+
+  var visible = new Set();
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) visible.add(entry.target);
+      else visible.delete(entry.target);
+    });
+    fab.classList.toggle('is-hidden', visible.size > 0);
+  }, { rootMargin: '0px 0px -72px 0px', threshold: 0 });
+
+  targets.forEach(function (target) { observer.observe(target); });
 })();
