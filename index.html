@@ -137,26 +137,107 @@
         </figure>
       </div>
 
-      <figure class="exhibit" style="margin:0">
+            <!-- Exhibit 1 block. Paste this whole fragment into the page where the exhibit goes.
+           One <style> + one <figure>. No scripts, no external files, no web fonts.
+           Uses your site's own CSS variables where they exist, with the same values as fallbacks. -->
+      <style>
+      .ex1{box-sizing:border-box;max-width:100%;margin:0;padding:14px 0 0;container-type:inline-size;border-top:1px solid var(--navy,#051C2C);
+        font-family:var(--sans,"Source Sans 3","Segoe UI",Arial,sans-serif);color:var(--ink,#1A1A1A);-webkit-font-smoothing:antialiased}
+      .ex1 *,.ex1 *::before,.ex1 *::after{box-sizing:border-box}
+      .ex1 .ex1-num{display:block;margin:0 0 4px;font-weight:700;font-size:13px;line-height:1.3;color:var(--blue,#2251FF)}
+      .ex1 h3{margin:0 0 6px;font-family:var(--serif,"Source Serif 4",Georgia,serif);font-weight:600;font-size:19px;line-height:1.25;color:var(--navy,#051C2C)}
+      .ex1 .ex1-sub{margin:0 0 16px;font-size:13px;line-height:1.45;color:var(--muted,#5B6770)}
+      .ex1 .ex1-list{list-style:none;margin:0;padding:0}
+      .ex1 .ex1-row{padding:14px 0;border-bottom:1px solid var(--rule,#D5DADD)}
+      .ex1 .ex1-row:first-child{padding-top:2px}
+      .ex1 .ex1-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+      .ex1 .ex1-name{font-weight:600;font-size:17px;line-height:1.25;color:var(--navy,#051C2C)}
+      .ex1 .ex1-name span{display:block;margin-top:2px;font-weight:400;font-size:13px;line-height:1.35;color:var(--muted,#5B6770)}
+      .ex1 .ex1-growth{flex:none;font-weight:700;font-size:15px;line-height:1.25;color:var(--blue,#2251FF);
+        font-variant-numeric:tabular-nums;white-space:nowrap}
+      .ex1 .ex1-bars{margin-top:10px}
+      .ex1 .ex1-bar{display:grid;grid-template-columns:1fr auto;gap:3px 8px;margin:0 0 8px}
+      .ex1 .ex1-bar:last-child{margin-bottom:0}
+      .ex1 .ex1-lab{font-size:12px;line-height:1.25;color:var(--muted,#5B6770)}
+      .ex1 .ex1-val{font-size:15px;line-height:1.15;font-weight:600;color:var(--navy,#051C2C);
+        font-variant-numeric:tabular-nums;text-align:right}
+      .ex1 .ex1-track{grid-column:1/-1;display:block;height:10px;background:#E7EBEE;border-radius:1px;overflow:hidden}
+      .ex1 .ex1-track i{display:block;height:100%;width:var(--w);min-width:5px;background:var(--muted,#5B6770)}
+      .ex1 .ex1-bar.is-after .ex1-track i{background:var(--blue,#2251FF)}
+      .ex1 .ex1-source{margin:14px 0 0;font-size:12px;line-height:1.5;color:var(--muted,#5B6770)}
+
+      @container (min-width:720px){
+        .ex1 h3{font-size:21px}
+        .ex1 .ex1-sub{margin-bottom:20px;font-size:14px}
+        .ex1 .ex1-row{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);
+          grid-template-areas:"head bars";gap:12px 28px;align-items:start;padding:16px 0}
+        .ex1 .ex1-head{grid-area:head;display:block}
+        .ex1 .ex1-growth{display:block;margin-top:6px}
+        .ex1 .ex1-bars{grid-area:bars;margin-top:1px}
+        .ex1 .ex1-bar{grid-template-columns:56px 64px minmax(0,1fr);align-items:center;gap:12px;margin-bottom:6px}
+        .ex1 .ex1-track{grid-column:3;height:12px}
+        .ex1 .ex1-val{font-size:16px}
+      }
+      </style>
+      <figure class="ex1">
         <figcaption>
-          <div class="ex-title"><span class="ex-num">Exhibit 1</span><h3>Organic clicks from Google Search, before and after</h3></div>
-          <p class="ex-sub">Growth in clicks, percent</p>
+          <span class="ex1-num">Exhibit 1</span>
+          <h3>Organic clicks from Google Search, before and after</h3>
+          <p class="ex1-sub">Clicks in the period, before and after. Each client's two bars share one scale, so the Before bar shows how much of the After figure it was. The percentage is growth in clicks.</p>
         </figcaption>
-        <div class="ex-scroll">
-          <table class="ex-table">
-            <thead>
-              <tr><th scope="col">Client</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Period</th><th scope="col" class="barcell">Growth</th></tr>
-            </thead>
-            <tbody>
-              <tr><td class="client">Esterad<span>Electronics, Egypt</span></td><td class="num">1.61K</td><td class="num">12.7K</td><td class="num">3 months</td><td class="barcell"><div class="bar lead"><i style="--w:82%"></i><b>+689%</b></div></td></tr>
-              <tr><td class="client">Learning Oasis<span>Education, Saudi Arabia</span></td><td class="num">1,360</td><td class="num">2,860</td><td class="num">3 months</td><td class="barcell"><div class="bar"><i style="--w:13.1%"></i><b>+110%</b></div></td></tr>
-              <tr><td class="client">Max Gym<span>Fitness chain</span></td><td class="num">1,650</td><td class="num">3,050</td><td class="num">3 months</td><td class="barcell"><div class="bar"><i style="--w:10.1%"></i><b>+85%</b></div></td></tr>
-              <tr><td class="client">Shop No Skip<span>Fashion, Egypt</span></td><td class="num">111</td><td class="num">198</td><td class="num">30 days</td><td class="barcell"><div class="bar"><i style="--w:9.3%"></i><b>+78%</b></div></td></tr>
-              <tr><td class="client">KAZA Stores<span>Electronics, Egypt</span></td><td class="num">19.1K</td><td class="num">29.5K</td><td class="num">3 months</td><td class="barcell"><div class="bar"><i style="--w:6.4%"></i><b>+54%</b></div></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="source">Source: client Google Search Console data. Bars are drawn to scale.</p>
+        <ul class="ex1-list">
+          <li class="ex1-row">
+            <div class="ex1-head">
+              <div class="ex1-name">Esterad<span>Electronics, Egypt &middot; 3 months</span></div>
+              <div class="ex1-growth">+689%</div>
+            </div>
+            <div class="ex1-bars">
+              <div class="ex1-bar"><span class="ex1-lab">Before</span><span class="ex1-val">1.61K</span><span class="ex1-track" aria-hidden="true"><i style="--w:12.7%"></i></span></div>
+              <div class="ex1-bar is-after"><span class="ex1-lab">After</span><span class="ex1-val">12.7K</span><span class="ex1-track" aria-hidden="true"><i style="--w:100%"></i></span></div>
+            </div>
+          </li>
+          <li class="ex1-row">
+            <div class="ex1-head">
+              <div class="ex1-name">Learning Oasis<span>Education, Saudi Arabia &middot; 3 months</span></div>
+              <div class="ex1-growth">+110%</div>
+            </div>
+            <div class="ex1-bars">
+              <div class="ex1-bar"><span class="ex1-lab">Before</span><span class="ex1-val">1,360</span><span class="ex1-track" aria-hidden="true"><i style="--w:47.6%"></i></span></div>
+              <div class="ex1-bar is-after"><span class="ex1-lab">After</span><span class="ex1-val">2,860</span><span class="ex1-track" aria-hidden="true"><i style="--w:100%"></i></span></div>
+            </div>
+          </li>
+          <li class="ex1-row">
+            <div class="ex1-head">
+              <div class="ex1-name">Max Gym<span>Fitness chain &middot; 3 months</span></div>
+              <div class="ex1-growth">+85%</div>
+            </div>
+            <div class="ex1-bars">
+              <div class="ex1-bar"><span class="ex1-lab">Before</span><span class="ex1-val">1,650</span><span class="ex1-track" aria-hidden="true"><i style="--w:54.1%"></i></span></div>
+              <div class="ex1-bar is-after"><span class="ex1-lab">After</span><span class="ex1-val">3,050</span><span class="ex1-track" aria-hidden="true"><i style="--w:100%"></i></span></div>
+            </div>
+          </li>
+          <li class="ex1-row">
+            <div class="ex1-head">
+              <div class="ex1-name">Shop No Skip<span>Fashion, Egypt &middot; 30 days</span></div>
+              <div class="ex1-growth">+78%</div>
+            </div>
+            <div class="ex1-bars">
+              <div class="ex1-bar"><span class="ex1-lab">Before</span><span class="ex1-val">111</span><span class="ex1-track" aria-hidden="true"><i style="--w:56.1%"></i></span></div>
+              <div class="ex1-bar is-after"><span class="ex1-lab">After</span><span class="ex1-val">198</span><span class="ex1-track" aria-hidden="true"><i style="--w:100%"></i></span></div>
+            </div>
+          </li>
+          <li class="ex1-row">
+            <div class="ex1-head">
+              <div class="ex1-name">KAZA Stores<span>Electronics, Egypt &middot; 3 months</span></div>
+              <div class="ex1-growth">+54%</div>
+            </div>
+            <div class="ex1-bars">
+              <div class="ex1-bar"><span class="ex1-lab">Before</span><span class="ex1-val">19.1K</span><span class="ex1-track" aria-hidden="true"><i style="--w:64.7%"></i></span></div>
+              <div class="ex1-bar is-after"><span class="ex1-lab">After</span><span class="ex1-val">29.5K</span><span class="ex1-track" aria-hidden="true"><i style="--w:100%"></i></span></div>
+            </div>
+          </li>
+        </ul>
+        <p class="ex1-source">Source: client Google Search Console data.</p>
       </figure>
 
       <div class="ex-pair">
