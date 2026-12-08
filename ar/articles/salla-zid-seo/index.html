@@ -89,8 +89,12 @@
       <div class="layout">
         <aside class="side">
           <div class="sticky">
-            <h2>في هذا المقال</h2>
-            <ul>
+            <h2 class="toc-heading-static">في هذا المقال</h2>
+            <button class="toc-toggle" type="button" aria-expanded="false" aria-controls="article-toc">
+              <span>في هذا المقال</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18l6-6-6-6"></path></svg>
+            </button>
+            <ul id="article-toc" class="toc-list" hidden>
               <li><a href="#intro">المقدمة</a></li>
               <li><a href="#why">الفرق بين متجر يعمل ومتجر يظهر</a></li>
               <li><a href="#salla">لوحة سلة</a></li>
@@ -104,12 +108,7 @@
               <li><a href="#plan">خطة تسعين يومًا</a></li>
               <li><a href="#summary">خلاصة</a></li>
             </ul>
-            <h2>خدمات مرتبطة</h2>
-            <ul>
-              <li><a href="/ar/services/ecommerce-seo/">تحسين محركات البحث للمتاجر</a></li>
-              <li><a href="/ar/services/technical-seo/">السيو التقني</a></li>
-              <li><a href="/ar/case-studies/">دراسات الحالة</a></li>
-            </ul>
+            
           </div>
         </aside>
 
@@ -178,6 +177,18 @@
       </ul>
     </div>
   </div>
+
+
+  <section class="related" aria-labelledby="related-services-title">
+    <div class="wrap">
+      <h2 id="related-services-title">خدمات مرتبطة</h2>
+      <ul>
+              <li><a href="/ar/services/ecommerce-seo/">تحسين محركات البحث للمتاجر</a></li>
+              <li><a href="/ar/services/technical-seo/">السيو التقني</a></li>
+              <li><a href="/ar/case-studies/">دراسات الحالة</a></li>
+            </ul>
+    </div>
+  </section>
 </main>
 <footer class="site-foot">
   <div class="wrap">
