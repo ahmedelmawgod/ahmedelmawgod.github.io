@@ -11,7 +11,7 @@
       else visible.delete(entry.target);
     });
     fab.classList.toggle('is-hidden', visible.size > 0);
-  }, { rootMargin: '0px 0px -72px 0px', threshold: 0 });
+  }, { rootMargin: '0px', threshold: 0 });
 
   targets.forEach(function (target) { observer.observe(target); });
 })();
