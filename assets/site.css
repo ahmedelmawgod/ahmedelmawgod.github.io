@@ -223,7 +223,6 @@ section.alt .tag{background:var(--paper)}
   .steps li:nth-child(2)::after{display:none}
 }
 @media (max-width:640px){
-  .article-content{padding:12px 0}
 
   body{font-size:17px}
   .wrap{padding:0 20px}
@@ -453,3 +452,6 @@ section.alt .tag{background:var(--paper)}
 }
 
 @media print{.wa-fab{display:none}}
+
+
+@media (max-width:640px){.article-content{padding:12px 0}}
