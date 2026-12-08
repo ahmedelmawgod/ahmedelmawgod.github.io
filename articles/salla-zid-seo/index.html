@@ -88,8 +88,12 @@
       <div class="layout">
         <aside class="side">
           <div class="sticky">
-            <h2>On this page</h2>
-            <ul>
+            <h2 class="toc-heading-static">On this page</h2>
+            <button class="toc-toggle" type="button" aria-expanded="false" aria-controls="article-toc">
+              <span>On this page</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18l6-6-6-6"></path></svg>
+            </button>
+            <ul id="article-toc" class="toc-list" hidden>
               <li><a href="#intro">Introduction</a></li>
               <li><a href="#why">Working store vs. visible store</a></li>
               <li><a href="#salla">The Salla dashboard</a></li>
@@ -103,12 +107,7 @@
               <li><a href="#plan">A ninety-day plan</a></li>
               <li><a href="#summary">In short</a></li>
             </ul>
-            <h2>Related services</h2>
-            <ul>
-              <li><a href="/services/ecommerce-seo/">eCommerce SEO</a></li>
-              <li><a href="/services/technical-seo/">Technical SEO</a></li>
-              <li><a href="/case-studies/">Case studies</a></li>
-            </ul>
+            
           </div>
         </aside>
 
@@ -177,6 +176,18 @@
       </ul>
     </div>
   </div>
+
+
+  <section class="related" aria-labelledby="related-services-title">
+    <div class="wrap">
+      <h2 id="related-services-title">Related services</h2>
+      <ul>
+              <li><a href="/services/ecommerce-seo/">eCommerce SEO</a></li>
+              <li><a href="/services/technical-seo/">Technical SEO</a></li>
+              <li><a href="/case-studies/">Case studies</a></li>
+            </ul>
+    </div>
+  </section>
 </main>
 <footer class="site-foot">
   <div class="wrap">
