@@ -31,6 +31,8 @@
 [dir="rtl"] .prose h2{font-size:clamp(25px,3vw,34px);line-height:1.45;margin:2.2em 0 .7em}
 [dir="rtl"] .prose h3,[dir="rtl"] .case h3,[dir="rtl"] .row h3,[dir="rtl"] .cap h3{font-size:22px;line-height:1.6;font-weight:600}
 [dir="rtl"] .prose h4{font-size:19px;line-height:1.6;font-weight:600}
+[dir="rtl"] .case-full h3{font-size:22px;line-height:1.6;font-weight:600}
+[dir="rtl"] .sec-close p{font-size:18px;line-height:1.95;max-width:58ch}
 [dir="rtl"] .prose p,[dir="rtl"] .prose li{font-size:18px;line-height:1.95}
 [dir="rtl"] .prose li+li{margin-top:.5em}
 [dir="rtl"] .glance dt{font-size:30px;line-height:1.2;font-weight:700}
