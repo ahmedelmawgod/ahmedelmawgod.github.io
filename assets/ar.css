@@ -111,11 +111,12 @@
   [dir="rtl"] .sec-head h2,[dir="rtl"] .related h2{font-size:24px;line-height:1.45}
   [dir="rtl"] .prose h2{font-size:23px;line-height:1.5}
   [dir="rtl"] .prose h3{font-size:20px}
-  [dir="rtl"] .stat-table{font-size:15px;margin:18px 0 22px}
+  [dir="rtl"] .stat-table{font-size:14px;margin:18px 0 22px}
   [dir="rtl"] .stat-table thead th{font-size:13px;padding:0 0 9px 10px}
-  [dir="rtl"] .stat-table tbody th,[dir="rtl"] .stat-table tbody td{padding:12px 0 12px 10px}
-  [dir="rtl"] .stat-table .barcell{width:32%}
-  [dir="rtl"] .stat-table .opt{display:none}
+  [dir="rtl"] .stat-table tbody th,[dir="rtl"] .stat-table tbody td{padding:10px 0 10px 4px}
+  [dir="rtl"] .stat-table .barcell{width:26%}
+  [dir="rtl"] .stat-table tbody th{white-space:nowrap}
+  [dir="rtl"] .stat-table .bar i{display:none}
   [dir="rtl"] .layout{grid-template-columns:1fr;gap:28px}
   [dir="rtl"] .article-content .layout{gap:20px}
   [dir="rtl"] .layout > .side{order:1}
