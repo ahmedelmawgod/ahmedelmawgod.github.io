@@ -12,9 +12,12 @@
   .site-head .brand{max-width:calc(100% - 118px)}
 }
 
-/* English pages: the results table drops its period column on phones, the same
-   rule the Arabic layer applies in ar.css, so no table scrolls sideways */
+/* English pages: the results table keeps its period column on phones, so the
+   columns are tightened to keep the five inside the screen without sideways
+   scroll, the same way the Arabic layer does it in ar.css */
 @media (max-width:640px){
-  html[lang="en"] .stat-table{font-size:15px}
-  html[lang="en"] .stat-table .opt{display:none}
+  html[lang="en"] .stat-table{font-size:13px}
+  html[lang="en"] .stat-table thead th{font-size:12px}
+  html[lang="en"] .stat-table th,html[lang="en"] .stat-table td{padding:9px 8px 9px 0}
+  html[lang="en"] .stat-table .opt{white-space:nowrap;color:var(--muted)}
 }
