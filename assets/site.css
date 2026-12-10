@@ -66,6 +66,8 @@ section.alt{background:var(--mist)}
 .sec-label{font-size:16px;font-weight:600;color:var(--blue);padding-top:12px;border-top:2px solid var(--blue);align-self:start}
 .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.6vw,44px);line-height:1.14;letter-spacing:-.015em;color:var(--navy);margin:0 0 14px;max-width:20em}
 .sec-head p{margin:0;color:var(--muted);max-width:40em}
+.sec-close{margin:0;padding-top:26px;border-top:1px solid var(--rule)}
+.sec-close p{margin:0;font-size:19px;line-height:1.6;max-width:62ch}
 
 /* Exhibit */
 .exhibit{border-top:1px solid var(--navy);padding-top:18px}
@@ -162,7 +164,7 @@ section.alt .tag{background:var(--paper)}
 /* Small exhibits */
 .ex-pair{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;margin-top:64px}
 .ex-pair-even{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:0;margin-bottom:56px}
-.ex-pair .exhibit h3{font-size:19px}
+.exhibit h3{font-size:19px}
 .scale{position:relative;height:120px;margin:8px 6px 0}
 .scale .p1{position:absolute;left:0;top:28px;width:50%;height:36px;background:var(--mist)}
 .scale .p1 span,.scale .p2{position:absolute;top:8px;font-size:14px;color:var(--muted)}
@@ -374,7 +376,7 @@ section.alt .tag{background:var(--paper)}
 .page-hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-.02em;margin:0 0 22px;max-width:16em}
 .page-hero .lede{font-size:19px;line-height:1.6;color:#D3DDE4;max-width:38em;margin:0}
 .page-hero .actions{margin-top:32px}
-.page-body{padding:80px 0}
+.page-body{padding:96px 0}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:56px}
 .side{font-size:15px;color:var(--muted)}
 .side .sticky{position:sticky;top:96px}
@@ -394,7 +396,7 @@ section.alt .tag{background:var(--paper)}
 .prose .callout{margin:32px 0;padding:4px 0 4px 20px;border-left:4px solid var(--cyan);font-family:var(--serif);font-size:21px;line-height:1.5;color:var(--navy)}
 .case-full{padding:48px 0;border-top:1px solid var(--rule)}
 .case-full:first-of-type{border-top:2px solid var(--navy);padding-top:36px}
-.case-full h2{margin-top:0}
+.case-full h2{font-size:clamp(25px,2.6vw,28px);line-height:1.2;margin-top:0}
 .case-full .sector{color:var(--muted);margin:-6px 0 22px}
 .case-full .big{font-family:var(--serif);font-size:clamp(34px,4vw,46px);color:var(--blue);line-height:1;margin:0 0 6px}
 .case-full .big small{display:block;font-family:var(--sans);font-size:15px;color:var(--muted);margin-top:8px}
@@ -425,7 +427,7 @@ section.alt .tag{background:var(--paper)}
 }
 @media (max-width:640px){
   .page-hero .wrap{padding-top:44px;padding-bottom:52px}
-  .page-body{padding:56px 0}
+  .page-body{padding:68px 0}
 }
 
 
