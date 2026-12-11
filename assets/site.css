@@ -545,3 +545,7 @@ section.alt .tag{background:var(--paper)}
 .inbody a:hover{color:var(--blue)}
 .inbody span{display:block;font-weight:400;font-size:15px;color:var(--muted);margin-top:2px}
 @media(max-width:640px){.answer{font-size:16px;padding:12px 14px}.inbody{padding:16px 16px;margin:26px 0}}
+
+/* long Latin phrases inside Arabic copy wrap normally; short ones stay whole */
+[dir="rtl"] bdi.wrap{white-space:normal;overflow-wrap:break-word}
+[dir="rtl"] a[lang]:not(.lang-pill):not(.lang){unicode-bidi:isolate;white-space:normal;overflow-wrap:break-word}
