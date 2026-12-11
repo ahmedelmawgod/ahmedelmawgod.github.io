@@ -456,9 +456,13 @@ section.alt .tag{background:var(--paper)}
   .side .sticky > .toc-list{margin-bottom:18px}
   .wa-fab{inset-inline-end:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:10px 14px;font-size:14px;gap:8px}
   .wa-fab svg{width:18px;height:18px}
-  .prose{padding-bottom:76px}
-  .site-foot{padding-bottom:76px}
+  .prose{padding-bottom:112px}
+  .site-foot{padding-bottom:112px}
 }
+
+/* Inline Latin inside Arabic copy: keep the run in reading order and never
+   break it across a line, so "Search Console" cannot split and jump left. */
+[dir="rtl"] bdi{unicode-bidi:isolate;white-space:nowrap}
 
 @media print{.wa-fab{display:none}}
 
@@ -479,9 +483,9 @@ section.alt .tag{background:var(--paper)}
 .fit li{font-size:16px;line-height:1.7}
 .faq{margin:8px 0 4px;border-top:1px solid var(--rule)}
 .faq details{border-bottom:1px solid var(--rule)}
-.faq summary{cursor:pointer;list-style:none;display:flex;gap:16px;justify-content:space-between;align-items:baseline;padding:18px 0;font-weight:600;font-size:17px;color:var(--navy)}
+.faq summary{cursor:pointer;list-style:none;display:block;position:relative;padding:18px 0;padding-inline-end:30px;font-weight:600;font-size:17px;color:var(--navy)}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";flex:none;font-size:20px;line-height:1;color:var(--blue)}
+.faq summary::after{content:"+";position:absolute;inset-inline-end:0;top:16px;font-size:20px;line-height:1;color:var(--blue)}
 .faq details[open] summary::after{content:"\2013"}
 .faq p{margin:0 0 20px;color:var(--ink)}
 .slot{display:inline-block;padding:2px 10px;border:1px dashed #C08A00;background:#FFF8E6;color:#6E4E00;font-size:15px;font-weight:600;border-radius:4px}

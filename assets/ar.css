@@ -131,7 +131,7 @@
   .wa-fab{inset-inline-end:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:10px 14px;font-size:14px;gap:8px}
   .wa-fab svg{width:18px;height:18px}
   .wa-cta{padding:22px 18px}
-  [dir="rtl"] .site-foot{padding-bottom:76px}
+  [dir="rtl"] .site-foot{padding-bottom:112px}
 }
 
 @media print{
@@ -144,8 +144,8 @@
 
 /* Shared mobile TOC disclosure styles live in site.css. Keep language-specific page spacing. */
 @media (max-width:640px){
-  .prose{padding-bottom:76px}
-  .site-foot{padding-bottom:76px}
+  .prose{padding-bottom:112px}
+  .site-foot{padding-bottom:112px}
 }
 
 
