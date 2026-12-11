@@ -17,6 +17,18 @@
 - [Case studies](https://ahmedelmawgod.github.io/case-studies/): results for eight brands in Egypt and Saudi Arabia, each with the client's own Search Console or analytics figures.
 - [Rabeh](https://ahmedelmawgod.github.io/case-studies/rabeh/): organic clicks rose from 1.33K to 2.73K (+105%) in 28 days while impressions grew 4%, from the site's own Search Console.
 - [Professors Dental Clinic](https://ahmedelmawgod.github.io/case-studies/professors-dental-clinic/): organic clicks grew from 789 to 1.11K (+41%) and impressions 32% in 28 days, from the clinic's own Search Console.
+- [Esterad case study](https://ahmedelmawgod.github.io/case-studies/esterad/): Esterad: organic clicks from 1.61K to 12.7K (+689%) and impressions from 50K to 291K in three months, from the store's Search Console.
+- [Rakiza case study](https://ahmedelmawgod.github.io/case-studies/rakiza/): Rakiza: organic clicks from 13.9K to 25.4K and +89% organic revenue in three months, from the client's Search Console and analytics.
+- [KAZA Stores case study](https://ahmedelmawgod.github.io/case-studies/kaza-stores/): KAZA Stores: clicks from 19.1K to 29.5K (+54%) and CTR from 0.7% to 1.0% in three months.
+- [Max Gym case study](https://ahmedelmawgod.github.io/case-studies/max-gym/): Max Gym: clicks from 1,650 to 3,050, impressions from 69.4K to 170K, and 270 leads in one month from GA4.
+- [Learning Oasis International School case study](https://ahmedelmawgod.github.io/case-studies/learning-oasis/): Learning Oasis International School: clicks from 1,360 to 2,860 (+110%) and impressions from 36.3K to 72.9K in three months.
+- [SNS case study](https://ahmedelmawgod.github.io/case-studies/sns/): SNS: clicks from 111 to 198 (+78%) and the store's first organic sales in 30 days.
+- [دراسة حالة استراد (AR)](https://ahmedelmawgod.github.io/ar/case-studies/esterad/): استراد: النقرات من 1.61K إلى 12.7K و+689% في ثلاثة أشهر، من Search Console.
+- [دراسة حالة ركيزة (AR)](https://ahmedelmawgod.github.io/ar/case-studies/rakiza/): ركيزة: النقرات من 13.9K إلى 25.4K وإيراد عضوي +89% في ثلاثة أشهر.
+- [دراسة حالة كازا ستورز (AR)](https://ahmedelmawgod.github.io/ar/case-studies/kaza-stores/): كازا ستورز: النقرات من 19.1K إلى 29.5K و+54% ونسبة النقر 0.7% إلى 1.0%.
+- [دراسة حالة ماكس جيم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/max-gym/): ماكس جيم: النقرات من 1,650 إلى 3,050 و270 عميلًا محتملًا في شهر من GA4.
+- [دراسة حالة مدرسة واحة العلم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/learning-oasis/): مدرسة واحة العلم: النقرات من 1,360 إلى 2,860 و+110% في ثلاثة أشهر.
+- [دراسة حالة شوب نو سيب (AR)](https://ahmedelmawgod.github.io/ar/case-studies/sns/): شوب نو سيب: النقرات من 111 إلى 198 و+78% وأول مبيعات عضوية في 30 يومًا.
 
 ## Articles
 
