@@ -464,3 +464,47 @@ section.alt .tag{background:var(--paper)}
 
 
 @media (max-width:640px){.article-content{padding:12px 0}}
+
+/* --- Page patterns added for the buyer-intent service pages --- */
+.symptoms{list-style:none;margin:0 0 8px;padding:0;border-top:1px solid var(--rule)}
+.symptoms li{padding:16px 0;border-bottom:1px solid var(--rule);font-size:17px;line-height:1.75}
+.symptoms strong{display:block;color:var(--navy);font-weight:600;margin-bottom:2px}
+.symptoms .check{color:var(--ink)}
+.symptoms .check b{color:var(--navy)}
+.fit{display:grid;grid-template-columns:1fr 1fr;margin:26px 0 10px;border:1px solid var(--rule)}
+.fit>div{padding:22px 24px}
+.fit>div+div{border-inline-start:1px solid var(--rule);background:var(--mist)}
+.fit h3{margin:0 0 12px;font-size:18px;color:var(--navy)}
+.fit ul{margin:0;padding-inline-start:1.15em}
+.fit li{font-size:16px;line-height:1.7}
+.faq{margin:8px 0 4px;border-top:1px solid var(--rule)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{cursor:pointer;list-style:none;display:flex;gap:16px;justify-content:space-between;align-items:baseline;padding:18px 0;font-weight:600;font-size:17px;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:20px;line-height:1;color:var(--blue)}
+.faq details[open] summary::after{content:"\2013"}
+.faq p{margin:0 0 20px;color:var(--ink)}
+.slot{display:inline-block;padding:2px 10px;border:1px dashed #C08A00;background:#FFF8E6;color:#6E4E00;font-size:15px;font-weight:600;border-radius:4px}
+.offer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin:26px 0;border-top:2px solid var(--navy)}
+.offer>div{padding:20px 0;border-bottom:1px solid var(--rule)}
+.offer dt{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 6px}
+.offer dd{margin:0;font-size:17px;color:var(--navy);line-height:1.6}
+.dl-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:26px 0}
+.dl-card{border:1px solid var(--rule);padding:26px 24px;background:#fff}
+.dl-card h3{margin:0 0 8px;font-size:20px;color:var(--navy)}
+.dl-card p{margin:0 0 18px;font-size:16px;color:var(--ink)}
+.dl-card .btn{display:inline-block;background:var(--navy);border-color:var(--navy);color:#fff}
+.dl-card .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+@media (max-width:640px){
+  .fit{grid-template-columns:1fr}
+  .fit>div+div{border-inline-start:0;border-top:1px solid var(--rule)}
+  .offer{grid-template-columns:1fr}
+  .dl-cards{grid-template-columns:1fr}
+}
+
+/* Call-to-action block shared by the English pages (the Arabic layer restyles it) */
+.wa-cta{margin:44px 0;padding:28px 26px;background:var(--mist);border:1px solid var(--rule);border-inline-start:4px solid var(--cyan)}
+.wa-cta h2,.wa-cta h3{font-size:24px;line-height:1.35;color:var(--navy);margin:0 0 12px}
+.wa-cta p{margin:0 0 18px;font-size:17px;line-height:1.75;color:var(--ink)}
+.wa-cta .btn{background:var(--navy);border-color:var(--navy);color:#fff}
+.wa-cta .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}

@@ -10,6 +10,7 @@
 - [Technical SEO](https://ahmedelmawgod.github.io/services/technical-seo/): audits and fixes for crawling, indexing, Core Web Vitals, redirects and schema markup.
 - [eCommerce SEO](https://ahmedelmawgod.github.io/services/ecommerce-seo/): keyword mapping, product and collection pages, internal links and technical fixes for online stores.
 - [Local SEO](https://ahmedelmawgod.github.io/services/local-seo/): Google Business Profile setup, local pages, reviews and local links for gyms, schools, clinics and service businesses.
+- [Paid site audit](https://ahmedelmawgod.github.io/audit/): a one-off audit with a report ranked by effect on clicks and revenue, a 90-day plan and a walkthrough session.
 
 ## Case studies
 
@@ -28,6 +29,7 @@
 ## About and contact
 
 - [About](https://ahmedelmawgod.github.io/about/): his role at Rabeh Marketing, the client brands, and the markets he has worked in.
+- [CV](https://ahmedelmawgod.github.io/cv/): experience, education and training, tools, in Arabic and English PDFs.
 - [Contact](https://ahmedelmawgod.github.io/contact/): email, WhatsApp and LinkedIn. Open to full-time roles and freelance SEO projects in Arabic and English.
 
 ## Arabic pages
@@ -39,6 +41,7 @@ The same site in Arabic, at /ar/.
 - [السيو التقني](https://ahmedelmawgod.github.io/ar/services/technical-seo/): فحص وإصلاح مشكلات الزحف والفهرسة وسرعة الصفحة والتحويلات والبيانات المنظمة.
 - [سيو المتاجر الإلكترونية](https://ahmedelmawgod.github.io/ar/services/ecommerce-seo/): توزيع الكلمات، وصفحات التصنيفات والمنتجات، والروابط الداخلية، والإصلاحات التقنية.
 - [السيو المحلي](https://ahmedelmawgod.github.io/ar/services/local-seo/): ملف النشاط في خرائط جوجل، والصفحات المحلية، والمراجعات، والروابط المحلية.
+- [فحص موقع مدفوع](https://ahmedelmawgod.github.io/ar/audit/): فحص مرة واحدة بتقرير مرتب بالأولوية وخطة 90 يومًا وجلسة شرح.
 - [دراسات الحالة](https://ahmedelmawgod.github.io/ar/case-studies/): نتائج ثمانية عملاء من مصر والسعودية، كل رقم من Search Console أو تحليلات العميل.
 - [دراسة حالة رابح](https://ahmedelmawgod.github.io/ar/case-studies/rabeh/): النقرات من 1.33K إلى 2.73K (+105%) في 28 يومًا، والظهور +4% فقط، من بيانات الموقع.
 - [دراسة عيادة Professors](https://ahmedelmawgod.github.io/ar/case-studies/professors-dental-clinic/): النقرات من 789 إلى 1.11K (+41%) والظهور +32% في 28 يومًا، من Search Console للعيادة.
@@ -48,4 +51,5 @@ The same site in Arabic, at /ar/.
 - [كيف تختار خبير سيو](https://ahmedelmawgod.github.io/ar/articles/choose-seo-expert/): 12 سؤالًا قبل أن تدفع، وما يجب أن تراه في التقرير الشهري.
 - [سيو متجر سلة وزد](https://ahmedelmawgod.github.io/ar/articles/salla-zid-seo/): ما تضبطه في لوحة التحكم، وكيف تبني صفحات المنتجات والتصنيفات، وكيف تقيس النتيجة.
 - [نبذة عني](https://ahmedelmawgod.github.io/ar/about/): الدور في Rabeh Marketing، والعملاء، والأسواق.
+- [السيرة الذاتية](https://ahmedelmawgod.github.io/ar/cv/): الخبرة والتعليم والتدريب والأدوات، بنسختين عربية وإنجليزية.
 - [تواصل معي](https://ahmedelmawgod.github.io/ar/contact/): واتساب والبريد ولينكدإن، متاح للوظائف بدوام كامل والمشاريع الحرة.

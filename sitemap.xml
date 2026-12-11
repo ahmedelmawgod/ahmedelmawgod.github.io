@@ -290,4 +290,32 @@
     <loc>https://ahmedelmawgod.github.io/ar/sitemap.html</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/audit/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/ar/audit/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/audit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/ar/audit/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/audit/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/ar/audit/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/audit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/ar/audit/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/cv/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/ar/cv/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/cv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/ar/cv/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/cv/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/ar/cv/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/cv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/ar/cv/"/>
+  </url>
 </urlset>
