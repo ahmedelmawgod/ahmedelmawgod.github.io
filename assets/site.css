@@ -528,3 +528,6 @@ section.alt .tag{background:var(--paper)}
 .tier.rec .btn{background:var(--blue);border-color:var(--blue)}
 .tier .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
 @media (max-width:640px){.tiers{grid-template-columns:1fr}.tier .amount{font-size:28px}}
+
+/* case-study pages: static sidebar list is redundant on phones */
+@media(max-width:640px){.side.case-side{display:none}}
