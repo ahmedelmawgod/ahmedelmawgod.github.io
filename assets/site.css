@@ -508,3 +508,19 @@ section.alt .tag{background:var(--paper)}
 .wa-cta p{margin:0 0 18px;font-size:17px;line-height:1.75;color:var(--ink)}
 .wa-cta .btn{background:var(--navy);border-color:var(--navy);color:#fff}
 .wa-cta .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+
+/* Two-tier offer block on the paid audit page */
+.tiers{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:28px 0 12px}
+.tier{display:flex;flex-direction:column;position:relative;padding:28px 24px;border:1px solid var(--rule);background:#fff}
+.tier.rec{border:2px solid var(--navy);box-shadow:0 12px 32px rgba(5,28,44,.10)}
+.tier-badge{position:absolute;top:-13px;inset-inline-start:24px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;line-height:1;padding:6px 12px;border-radius:999px}
+.tier h3{margin:0 0 8px;font-size:20px;color:var(--navy)}
+.tier .amount{margin:0 0 6px;font-size:34px;font-weight:700;line-height:1.2;color:var(--navy)}
+.tier .amount small{font-size:15px;font-weight:400;color:var(--muted)}
+.tier p.lead{margin:0 0 18px;font-size:16px;line-height:1.7;color:var(--ink)}
+.tier ul{margin:0 0 22px;padding-inline-start:1.1em}
+.tier li{font-size:16px;line-height:1.7;margin-bottom:8px}
+.tier .btn{margin-top:auto;align-self:stretch;text-align:center;background:var(--navy);border-color:var(--navy);color:#fff}
+.tier.rec .btn{background:var(--blue);border-color:var(--blue)}
+.tier .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+@media (max-width:640px){.tiers{grid-template-columns:1fr}.tier .amount{font-size:28px}}
