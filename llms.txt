@@ -1,67 +1,63 @@
 # Ahmed Abd-Elmawgoud, SEO Specialist in Cairo
 
-> Ahmed Abd-Elmawgoud is an SEO Specialist at Rabeh Marketing in Cairo. He has worked on 20+ client brands in Egypt, Saudi Arabia, the UAE, the US and Canada, mostly eCommerce stores and service businesses. This site is his portfolio: services, case studies and articles. Every figure on it comes from a client's own Google Search Console or analytics, and the same pages exist in Arabic under /ar/.
-
-- [Home](https://ahmedelmawgod.github.io/): who he is, the results in short, and links to every other page.
+- [Home](https://ahmedelmawgod.github.io/)
 
 ## Services
 
-- [SEO Services](https://ahmedelmawgod.github.io/services/): technical SEO, eCommerce SEO and local SEO, measured in clicks, leads and revenue.
-- [Technical SEO](https://ahmedelmawgod.github.io/services/technical-seo/): audits and fixes for crawling, indexing, Core Web Vitals, redirects and schema markup.
-- [eCommerce SEO](https://ahmedelmawgod.github.io/services/ecommerce-seo/): keyword mapping, product and collection pages, internal links and technical fixes for online stores.
-- [Local SEO](https://ahmedelmawgod.github.io/services/local-seo/): Google Business Profile setup, local pages, reviews and local links for gyms, schools, clinics and service businesses.
-- [Paid site audit](https://ahmedelmawgod.github.io/audit/): a one-off audit with a report ranked by effect on clicks and revenue, a 90-day plan and a walkthrough session.
+- [SEO Services](https://ahmedelmawgod.github.io/services/)
+- [Technical SEO](https://ahmedelmawgod.github.io/services/technical-seo/)
+- [eCommerce SEO](https://ahmedelmawgod.github.io/services/ecommerce-seo/)
+- [Local SEO](https://ahmedelmawgod.github.io/services/local-seo/)
+- [Paid site audit](https://ahmedelmawgod.github.io/audit/)
 
 ## Case studies
 
-- [Case studies](https://ahmedelmawgod.github.io/case-studies/): results for eight brands in Egypt and Saudi Arabia, each with the client's own Search Console or analytics figures.
-- [Rabeh](https://ahmedelmawgod.github.io/case-studies/rabeh/): organic clicks rose from 1.33K to 2.73K (+105%) in 28 days while impressions grew 4%, from the site's own Search Console.
-- [Professors Dental Clinic](https://ahmedelmawgod.github.io/case-studies/professors-dental-clinic/): organic clicks grew from 789 to 1.11K (+41%) and impressions 32% in 28 days, from the clinic's own Search Console.
-- [Esterad case study](https://ahmedelmawgod.github.io/case-studies/esterad/): Esterad: organic clicks from 1.61K to 12.7K (+689%) and impressions from 50K to 291K in three months, from the store's Search Console.
-- [Rakiza case study](https://ahmedelmawgod.github.io/case-studies/rakiza/): Rakiza: organic clicks from 13.9K to 25.4K and +89% organic revenue in three months, from the client's Search Console and analytics.
-- [KAZA Stores case study](https://ahmedelmawgod.github.io/case-studies/kaza-stores/): KAZA Stores: clicks from 19.1K to 29.5K (+54%) and CTR from 0.7% to 1.0% in three months.
-- [Max Gym case study](https://ahmedelmawgod.github.io/case-studies/max-gym/): Max Gym: clicks from 1,650 to 3,050, impressions from 69.4K to 170K, and 270 leads in one month from GA4.
-- [Learning Oasis International School case study](https://ahmedelmawgod.github.io/case-studies/learning-oasis/): Learning Oasis International School: clicks from 1,360 to 2,860 (+110%) and impressions from 36.3K to 72.9K in three months.
-- [SNS case study](https://ahmedelmawgod.github.io/case-studies/sns/): SNS: clicks from 111 to 198 (+78%) and the store's first organic sales in 30 days.
-- [دراسة حالة استراد (AR)](https://ahmedelmawgod.github.io/ar/case-studies/esterad/): استراد: النقرات من 1.61K إلى 12.7K و+689% في ثلاثة أشهر، من Search Console.
-- [دراسة حالة ركيزة (AR)](https://ahmedelmawgod.github.io/ar/case-studies/rakiza/): ركيزة: النقرات من 13.9K إلى 25.4K وإيراد عضوي +89% في ثلاثة أشهر.
-- [دراسة حالة كازا ستورز (AR)](https://ahmedelmawgod.github.io/ar/case-studies/kaza-stores/): كازا ستورز: النقرات من 19.1K إلى 29.5K و+54% ونسبة النقر 0.7% إلى 1.0%.
-- [دراسة حالة ماكس جيم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/max-gym/): ماكس جيم: النقرات من 1,650 إلى 3,050 و270 عميلًا محتملًا في شهر من GA4.
-- [دراسة حالة مدرسة واحة العلم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/learning-oasis/): مدرسة واحة العلم: النقرات من 1,360 إلى 2,860 و+110% في ثلاثة أشهر.
-- [دراسة حالة شوب نو سيب (AR)](https://ahmedelmawgod.github.io/ar/case-studies/sns/): شوب نو سيب: النقرات من 111 إلى 198 و+78% وأول مبيعات عضوية في 30 يومًا.
+- [Case studies](https://ahmedelmawgod.github.io/case-studies/)
+- [Rabeh](https://ahmedelmawgod.github.io/case-studies/rabeh/)
+- [Professors Dental Clinic](https://ahmedelmawgod.github.io/case-studies/professors-dental-clinic/)
+- [Esterad case study](https://ahmedelmawgod.github.io/case-studies/esterad/)
+- [Rakiza case study](https://ahmedelmawgod.github.io/case-studies/rakiza/)
+- [KAZA Stores case study](https://ahmedelmawgod.github.io/case-studies/kaza-stores/)
+- [Max Gym case study](https://ahmedelmawgod.github.io/case-studies/max-gym/)
+- [Learning Oasis International School case study](https://ahmedelmawgod.github.io/case-studies/learning-oasis/)
+- [SNS case study](https://ahmedelmawgod.github.io/case-studies/sns/)
+- [دراسة حالة استراد (AR)](https://ahmedelmawgod.github.io/ar/case-studies/esterad/)
+- [دراسة حالة ركيزة (AR)](https://ahmedelmawgod.github.io/ar/case-studies/rakiza/)
+- [دراسة حالة كازا ستورز (AR)](https://ahmedelmawgod.github.io/ar/case-studies/kaza-stores/)
+- [دراسة حالة ماكس جيم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/max-gym/)
+- [دراسة حالة مدرسة واحة العلم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/learning-oasis/)
+- [دراسة حالة شوب نو سيب (AR)](https://ahmedelmawgod.github.io/ar/case-studies/sns/)
 
 ## Articles
 
-- [Articles](https://ahmedelmawgod.github.io/articles/): practical notes from client work on eCommerce SEO, local SEO, and how to judge an SEO expert.
-- [eCommerce SEO: A Working Guide for Online Stores](https://ahmedelmawgod.github.io/articles/ecommerce-seo-guide/): how to map keywords to categories and products, fix filter URLs, keep the crawl clean and check the work weekly in Search Console.
-- [Local SEO: How a Business Shows Up in Google Maps](https://ahmedelmawgod.github.io/articles/local-seo-guide/): the Google Business Profile, the primary category, reviews, local pages, and how to measure calls rather than rankings.
-- [How to Choose an SEO Expert: 12 Questions](https://ahmedelmawgod.github.io/articles/choose-seo-expert/): the questions that separate someone who works from data from someone who sells promises, and what a real monthly report contains.
-- [Salla and Zid SEO: A Practical Guide to Ranking Products in Google](https://ahmedelmawgod.github.io/articles/salla-zid-seo/): the settings that matter in the store dashboard, how to build product and category pages, and how to measure the result in Search Console.
+- [Articles](https://ahmedelmawgod.github.io/articles/)
+- [eCommerce SEO: A Working Guide for Online Stores](https://ahmedelmawgod.github.io/articles/ecommerce-seo-guide/)
+- [Local SEO: How a Business Shows Up in Google Maps](https://ahmedelmawgod.github.io/articles/local-seo-guide/)
+- [How to Choose an SEO Expert: 12 Questions](https://ahmedelmawgod.github.io/articles/choose-seo-expert/)
+- [Salla and Zid SEO: A Practical Guide to Ranking Products in Google](https://ahmedelmawgod.github.io/articles/salla-zid-seo/)
 
 ## About and contact
 
-- [About](https://ahmedelmawgod.github.io/about/): his role at Rabeh Marketing, the client brands, and the markets he has worked in.
-- [CV](https://ahmedelmawgod.github.io/cv/): experience, education and training, tools, in Arabic and English PDFs.
-- [Contact](https://ahmedelmawgod.github.io/contact/): email, WhatsApp and LinkedIn. Open to full-time roles and freelance SEO projects in Arabic and English.
+- [About](https://ahmedelmawgod.github.io/about/)
+- [CV](https://ahmedelmawgod.github.io/cv/)
+- [Contact](https://ahmedelmawgod.github.io/contact/)
 
 ## Arabic pages
 
-The same site in Arabic, at /ar/.
-
-- [الرئيسية](https://ahmedelmawgod.github.io/ar/): من هو، والنتائج باختصار، وروابط لكل صفحة.
-- [الخدمات](https://ahmedelmawgod.github.io/ar/services/): السيو التقني وسيو المتاجر والسيو المحلي، مقيسة بالنقرات والعملاء والإيراد.
-- [السيو التقني](https://ahmedelmawgod.github.io/ar/services/technical-seo/): فحص وإصلاح مشكلات الزحف والفهرسة وسرعة الصفحة والتحويلات والبيانات المنظمة.
-- [سيو المتاجر الإلكترونية](https://ahmedelmawgod.github.io/ar/services/ecommerce-seo/): توزيع الكلمات، وصفحات التصنيفات والمنتجات، والروابط الداخلية، والإصلاحات التقنية.
-- [السيو المحلي](https://ahmedelmawgod.github.io/ar/services/local-seo/): ملف النشاط في خرائط جوجل، والصفحات المحلية، والمراجعات، والروابط المحلية.
-- [فحص موقع مدفوع](https://ahmedelmawgod.github.io/ar/audit/): فحص مرة واحدة بتقرير مرتب بالأولوية وخطة 90 يومًا وجلسة شرح.
-- [دراسات الحالة](https://ahmedelmawgod.github.io/ar/case-studies/): نتائج ثمانية عملاء من مصر والسعودية، كل رقم من Search Console أو تحليلات العميل.
-- [دراسة حالة رابح](https://ahmedelmawgod.github.io/ar/case-studies/rabeh/): النقرات من 1.33K إلى 2.73K (+105%) في 28 يومًا، والظهور +4% فقط، من بيانات الموقع.
-- [دراسة عيادة Professors](https://ahmedelmawgod.github.io/ar/case-studies/professors-dental-clinic/): النقرات من 789 إلى 1.11K (+41%) والظهور +32% في 28 يومًا، من Search Console للعيادة.
-- [المقالات](https://ahmedelmawgod.github.io/ar/articles/): مقالات عملية عن سيو المتاجر والسيو المحلي وكيف تختار خبير سيو.
-- [دليل سيو المتاجر](https://ahmedelmawgod.github.io/ar/articles/ecommerce-seo-guide/): توزيع الكلمات على التصنيفات والمنتجات، وإصلاح صفحات الفلاتر، والقياس الأسبوعي.
-- [دليل السيو المحلي](https://ahmedelmawgod.github.io/ar/articles/local-seo-guide/): ملف النشاط والتصنيف الرئيسي والمراجعات والصفحات المحلية، والقياس في GA4.
-- [كيف تختار خبير سيو](https://ahmedelmawgod.github.io/ar/articles/choose-seo-expert/): 12 سؤالًا قبل أن تدفع، وما يجب أن تراه في التقرير الشهري.
-- [سيو متجر سلة وزد](https://ahmedelmawgod.github.io/ar/articles/salla-zid-seo/): ما تضبطه في لوحة التحكم، وكيف تبني صفحات المنتجات والتصنيفات، وكيف تقيس النتيجة.
-- [نبذة عني](https://ahmedelmawgod.github.io/ar/about/): الدور في Rabeh Marketing، والعملاء، والأسواق.
-- [السيرة الذاتية](https://ahmedelmawgod.github.io/ar/cv/): الخبرة والتعليم والتدريب والأدوات، بنسختين عربية وإنجليزية.
-- [تواصل معي](https://ahmedelmawgod.github.io/ar/contact/): واتساب والبريد ولينكدإن، متاح للوظائف بدوام كامل والمشاريع الحرة.
+- [الرئيسية](https://ahmedelmawgod.github.io/ar/)
+- [الخدمات](https://ahmedelmawgod.github.io/ar/services/)
+- [السيو التقني](https://ahmedelmawgod.github.io/ar/services/technical-seo/)
+- [سيو المتاجر الإلكترونية](https://ahmedelmawgod.github.io/ar/services/ecommerce-seo/)
+- [السيو المحلي](https://ahmedelmawgod.github.io/ar/services/local-seo/)
+- [فحص موقع مدفوع](https://ahmedelmawgod.github.io/ar/audit/)
+- [دراسات الحالة](https://ahmedelmawgod.github.io/ar/case-studies/)
+- [دراسة حالة رابح](https://ahmedelmawgod.github.io/ar/case-studies/rabeh/)
+- [دراسة عيادة Professors](https://ahmedelmawgod.github.io/ar/case-studies/professors-dental-clinic/)
+- [المقالات](https://ahmedelmawgod.github.io/ar/articles/)
+- [دليل سيو المتاجر](https://ahmedelmawgod.github.io/ar/articles/ecommerce-seo-guide/)
+- [دليل السيو المحلي](https://ahmedelmawgod.github.io/ar/articles/local-seo-guide/)
+- [كيف تختار خبير سيو](https://ahmedelmawgod.github.io/ar/articles/choose-seo-expert/)
+- [سيو متجر سلة وزد](https://ahmedelmawgod.github.io/ar/articles/salla-zid-seo/)
+- [نبذة عني](https://ahmedelmawgod.github.io/ar/about/)
+- [السيرة الذاتية](https://ahmedelmawgod.github.io/ar/cv/)
+- [تواصل معي](https://ahmedelmawgod.github.io/ar/contact/)
