@@ -573,3 +573,6 @@ section.alt .tag{background:var(--paper)}
 [dir="rtl"] .fit{direction:rtl}
 [dir="rtl"] .fit ul{padding-inline-start:1.15em;padding-left:0}
 [dir="rtl"] .fit li{text-align:right}
+
+/* Arabic comma between two isolated Latin runs: no space before, one after */
+.cm{unicode-bidi:isolate;direction:rtl}
