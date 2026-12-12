@@ -549,3 +549,27 @@ section.alt .tag{background:var(--paper)}
 /* long Latin phrases inside Arabic copy wrap normally; short ones stay whole */
 [dir="rtl"] bdi.wrap{white-space:normal;overflow-wrap:break-word}
 [dir="rtl"] a[lang]:not(.lang-pill):not(.lang){unicode-bidi:isolate;white-space:normal;overflow-wrap:break-word}
+
+/* RTL pass: logical properties so Arabic mirrors the English layout */
+.prose ul,.prose ol{padding-left:0;padding-inline-start:1.2em;padding-inline-end:0}
+[dir="rtl"] .prose li{text-align:right}
+.ex-table th{text-align:start}
+.stat-table th,.stat-table td{text-align:start}
+.stat-table td:last-child,.stat-table th:last-child{text-align:end}
+[dir="rtl"] .certs span{text-align:right}
+[dir="rtl"] .channels a{text-align:right}
+[dir="rtl"] .inbody a,[dir="rtl"] .inbody span{text-align:right}
+[dir="rtl"] .side li a{text-align:right}
+@media(max-width:640px){
+  [dir="rtl"] .certs span,[dir="rtl"] .channels a{text-align:right}
+}
+
+/* sitemap lists: explicit markers and alignment in both directions */
+.sitemap-list{list-style:disc;margin:0;padding-left:0;padding-inline-start:1.3em;padding-inline-end:0}
+[dir="rtl"] .sitemap-list{text-align:right}
+[dir="rtl"] .sitemap-list li::marker{color:var(--blue)}
+[dir="rtl"] .sitemap-group{text-align:right}
+/* two-column fit boxes follow the reading direction */
+[dir="rtl"] .fit{direction:rtl}
+[dir="rtl"] .fit ul{padding-inline-start:1.15em;padding-left:0}
+[dir="rtl"] .fit li{text-align:right}
