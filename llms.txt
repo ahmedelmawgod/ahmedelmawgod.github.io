@@ -35,6 +35,9 @@
 - [Local SEO: How a Business Shows Up in Google Maps](https://ahmedelmawgod.github.io/articles/local-seo-guide/)
 - [How to Choose an SEO Expert: 12 Questions](https://ahmedelmawgod.github.io/articles/choose-seo-expert/)
 - [Salla and Zid SEO: A Practical Guide to Ranking Products in Google](https://ahmedelmawgod.github.io/articles/salla-zid-seo/)
+- [SEO for Dental Clinics: What Actually Moves Local Visibility](https://ahmedelmawgod.github.io/articles/dental-clinic-seo/)
+- [A Suspended Google Business Profile: Causes and the Reinstatement Path](https://ahmedelmawgod.github.io/articles/google-business-profile-suspended/)
+- [Product Pages That Are Not Indexed: Diagnose, Then Fix in Order](https://ahmedelmawgod.github.io/articles/product-pages-not-indexed/)
 
 ## About and contact
 
@@ -61,6 +64,9 @@
 - [دليل السيو المحلي](https://ahmedelmawgod.github.io/ar/articles/local-seo-guide/)
 - [كيف تختار خبير سيو](https://ahmedelmawgod.github.io/ar/articles/choose-seo-expert/)
 - [سيو متجر سلة وزد](https://ahmedelmawgod.github.io/ar/articles/salla-zid-seo/)
+- [سيو عيادات الأسنان: ما يحرّك ظهور العيادة فعلًا](https://ahmedelmawgod.github.io/ar/articles/dental-clinic-seo/)
+- [ملف نشاط معلّق في جوجل: الأسباب وطريقة الاستعادة](https://ahmedelmawgod.github.io/ar/articles/google-business-profile-suspended/)
+- [صفحات المنتجات غير المفهرسة: التشخيص وترتيب الإصلاح](https://ahmedelmawgod.github.io/ar/articles/product-pages-not-indexed/)
 - [نبذة عني](https://ahmedelmawgod.github.io/ar/about/)
 - [السيرة الذاتية](https://ahmedelmawgod.github.io/ar/cv/)
 - [تواصل معي](https://ahmedelmawgod.github.io/ar/contact/)
