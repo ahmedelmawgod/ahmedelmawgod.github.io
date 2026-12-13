@@ -402,4 +402,19 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/case-studies/sns/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/case-studies/sns/"/>
   </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/seo-cairo/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/seo-cairo/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/seo-riyadh/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/seo-riyadh/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/seo-pricing/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/seo-pricing/"/>
+  </url>
 </urlset>
