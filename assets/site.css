@@ -576,3 +576,107 @@ section.alt .tag{background:var(--paper)}
 
 /* Arabic comma between two isolated Latin runs: no space before, one after */
 .cm{unicode-bidi:isolate;direction:rtl}
+
+/* ---------- Header and footer, December 2026 redesign ----------
+   Header: one row with the name and role, the main navigation, and the actions
+   (paid audit, the CV print button where it exists, the language switch).
+   Below 1100px the navigation folds into a panel opened from the menu button,
+   so the bar stays a single line on tablets and phones.
+   Footer: name, role and the three contact routes on one side, the site's links
+   grouped by what they are on the other, and the copyright with the language
+   switch underneath. Colours, rules and type sizes come from the variables above. */
+
+.site-head{position:sticky;top:0;z-index:6;background:rgba(255,255,255,.97);-webkit-backdrop-filter:saturate(1.3) blur(6px);backdrop-filter:saturate(1.3) blur(6px);border-bottom:1px solid var(--rule)}
+.site-head .wrap{position:relative;display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:20px;min-height:76px;padding-top:12px;padding-bottom:12px}
+
+.brand{display:flex;flex-direction:column;gap:4px;font-family:var(--serif);font-size:21px;line-height:1.15;letter-spacing:-.01em;color:var(--navy);text-decoration:none}
+.brand-name{display:block}
+.brand-role{display:block;font-family:var(--sans);font-size:11.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);line-height:1.3}
+
+.head-right{display:flex;align-items:center;gap:26px}
+.nav{display:flex;align-items:center;gap:22px;font-size:15px}
+.nav a{padding:6px 0}
+.head-actions{display:flex;align-items:center;gap:12px}
+.audit-cta{display:inline-block;font:600 14px/1 var(--sans);color:var(--navy);border:1px solid var(--navy);padding:11px 16px;text-decoration:none;white-space:nowrap;transition:background .15s ease,color .15s ease}
+.audit-cta:hover{background:var(--navy);color:#fff}
+
+.nav-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;padding:0;background:none;border:1px solid var(--rule);color:var(--navy);cursor:pointer}
+.nav-toggle:hover{border-color:var(--navy)}
+.nav-toggle-icon{display:flex;flex-direction:column;gap:4px;width:18px}
+.nav-toggle-icon i{display:block;height:2px;background:currentColor;transition:transform .18s ease,opacity .18s ease}
+.site-head.menu-open .nav-toggle-icon i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.site-head.menu-open .nav-toggle-icon i:nth-child(2){opacity:0}
+.site-head.menu-open .nav-toggle-icon i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media (prefers-reduced-motion:reduce){.nav-toggle-icon i{transition:none}}
+
+@media (max-width:1100px){
+  .site-head .wrap{min-height:64px;padding-top:10px;padding-bottom:10px;gap:12px}
+  .nav-toggle{display:inline-flex}
+  .head-right{position:absolute;top:100%;inset-inline:0;display:none;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);border:1px solid var(--rule);border-top:0;box-shadow:0 22px 34px rgba(5,28,44,.12);padding:4px 20px 20px;max-height:calc(100vh - 64px);overflow-y:auto}
+  .site-head.menu-open .head-right{display:flex}
+  .nav{flex-direction:column;align-items:stretch;gap:0;font-size:17px}
+  .nav a{padding:15px 0;border-bottom:1px solid var(--rule)}
+  .nav a:last-child{border-bottom:0}
+  .nav a.active{border-bottom-color:var(--rule);color:var(--blue);font-weight:600}
+  .head-actions{flex-direction:column;align-items:stretch;gap:10px;margin-top:14px;padding-top:16px;border-top:1px solid var(--rule)}
+  .head-actions .audit-cta,.head-actions .lang-pill,.head-actions .cv-btn{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 16px;font-size:15px}
+  .head-actions .cv-btn{width:100%}
+}
+@media (max-width:640px){
+  .brand{font-size:19px}
+  .brand-role{display:none}
+}
+
+.site-foot{background:var(--navy);color:#9FB3C2;font-size:15px;border-top:1px solid rgba(255,255,255,.12)}
+.site-foot .wrap{padding-top:60px;padding-bottom:28px}
+.foot-main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.9fr);gap:56px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.14)}
+.foot-name{margin:0 0 12px;padding-top:18px;border-top:2px solid var(--cyan);font-family:var(--serif);font-size:25px;line-height:1.2;color:#fff}
+.foot-name a{color:#fff;text-decoration:none}
+.foot-name a:hover{color:var(--cyan)}
+.foot-role{margin:0 0 26px;font-size:15px;line-height:1.65;color:#9FB3C2;max-width:30em}
+.foot-contact{list-style:none;margin:0;padding:0}
+.foot-contact li{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.foot-contact li:first-child{border-top:1px solid rgba(255,255,255,.12)}
+.foot-contact span{flex:none;font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#7E96A6;white-space:nowrap}
+.foot-contact a{color:#E4EAEE;text-decoration:none;text-align:end;overflow-wrap:anywhere}
+.foot-contact a:hover{color:#fff;text-decoration:underline}
+
+.foot-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+.foot-nav-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.foot-col{min-width:0}
+.foot-h{margin:0 0 12px;padding-top:14px;border-top:2px solid rgba(255,255,255,.22);font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#fff}
+.foot-col ul{list-style:none;margin:0;padding:0}
+.foot-col a{display:block;padding:7px 0;color:#C9D6DE;text-decoration:none;font-size:15px;line-height:1.4}
+.foot-col a:hover{color:#fff;text-decoration:underline}
+
+.foot-legal{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:22px;font-size:14px;color:#8AA0AF}
+.foot-legal p{margin:0}
+.foot-lang{display:inline-flex;align-items:center;font-weight:600;color:#D3DDE4;text-decoration:none;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 15px;font-size:14px}
+.foot-lang:hover{color:#fff;border-color:#fff}
+
+@media (max-width:960px){
+  .foot-main{grid-template-columns:1fr;gap:36px}
+  .foot-nav,.foot-nav-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 24px}
+}
+@media (max-width:640px){
+  .site-foot .wrap{padding-top:44px}
+  .foot-name{font-size:22px}
+  .foot-legal{flex-direction:column;align-items:flex-start;gap:14px}
+}
+
+/* Print: the CV keeps the header it had, so the printed page is unchanged:
+   the small role line and the menu button stay off the paper, and the header
+   keeps its navy rule and its tight spacing. */
+@media print{
+  .site-head{position:static;background:#fff;border-bottom:1.1pt solid var(--navy);-webkit-backdrop-filter:none;backdrop-filter:none}
+  .site-head .wrap{display:block;min-height:0;padding:0 0 5pt}
+  .brand{display:block;gap:0;font-size:17.8pt;line-height:1.42;letter-spacing:0}
+  .brand-role{display:none!important}
+  .nav-toggle{display:none!important}
+}
+
+/* Home page only: the "Save CV as PDF" button is the CV entry on desktop, so the
+   CV link in the navigation steps out there and comes back inside the menu panel
+   on smaller screens, where the button is out of the way. */
+@media (min-width:1101px){.nav a.nav-cv{display:none}}
+@media (max-width:1100px){.head-actions .cv-btn.head{display:none}}
