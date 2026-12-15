@@ -21,7 +21,7 @@
 - [Max Gym case study](https://ahmedelmawgod.github.io/case-studies/max-gym/)
 - [Learning Oasis International School case study](https://ahmedelmawgod.github.io/case-studies/learning-oasis/)
 - [SNS case study](https://ahmedelmawgod.github.io/case-studies/sns/)
-- [دراسة حالة استراد (AR)](https://ahmedelmawgod.github.io/ar/case-studies/esterad/)
+- [دراسة حالة استيراد (AR)](https://ahmedelmawgod.github.io/ar/case-studies/esterad/)
 - [دراسة حالة ركيزة (AR)](https://ahmedelmawgod.github.io/ar/case-studies/rakiza/)
 - [دراسة حالة كازا ستورز (AR)](https://ahmedelmawgod.github.io/ar/case-studies/kaza-stores/)
 - [دراسة حالة ماكس جيم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/max-gym/)
