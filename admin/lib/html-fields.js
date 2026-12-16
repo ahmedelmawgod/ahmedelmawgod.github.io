@@ -283,8 +283,8 @@ export function extractFields(str, opts = {}) {
       if (!inMain) continue;
       const route = routeText();
       if (route.chip) {
-        route.chip.cs = route.chip.cs == null ? tok.s : route.chip.cs;
-        route.chip.ce = tok.e;
+        // Nested tags separate text tokens, but are never part of the chip's label.
+        route.chip.text.push(raw);
         continue;
       }
       const f = route.f;
@@ -368,7 +368,7 @@ export function extractFields(str, opts = {}) {
           frame.field = f;
           const parentField = nearestField();
           if (parentField) {
-            const chip = { c: tok.name, cs: null, ce: null };
+            const chip = { c: tok.name, text: [] };
             f.chips.push(chip);
             parentField.parts.push({ c: tok.name, _chip: chip });
           }
@@ -376,7 +376,7 @@ export function extractFields(str, opts = {}) {
         } else if (CHIP_TAGS.has(tok.name)) {
           const parentField = nearestField();
           if (parentField && !nearestChip()) {
-            const chip = { c: tok.name, cs: null, ce: null };
+            const chip = { c: tok.name, text: [] };
             parentField.parts.push({ c: tok.name, _chip: chip });
             parentField.chips.push(chip);
             frame.chip = chip;
@@ -414,7 +414,6 @@ export function extractFields(str, opts = {}) {
       const frame = stack[idx];
       for (let i = stack.length - 1; i >= idx; i -= 1) {
         const fr = stack[i];
-        if (fr.chip && fr.chip.cs != null) fr.chip.ce = fr.chip.ce == null ? tok.s : fr.chip.ce;
         if (fr.field) finishField(fr.field, fr.tok);
       }
       stack.length = idx;
@@ -439,7 +438,7 @@ export function extractFields(str, opts = {}) {
     for (const p of f.parts) {
       if (p.t != null) bits.push(norm(str.slice(f.segs[p.t].cs, f.segs[p.t].ce)));
       else if (p.w != null) bits.push(' ');
-      else if (p.c != null && p._chip && p._chip.cs != null) bits.push(norm(str.slice(p._chip.cs, p._chip.ce)));
+      else if (p.c != null && p._chip) bits.push(norm(p._chip.text.join('')));
     }
     f.text = norm(bits.join(' '));
     for (const p of f.parts) delete p._chip;
@@ -512,7 +511,7 @@ export async function serializeField(str, bytes, byteMap, f, hash) {
     if (p.c != null) {
       const chip = f.chips[ci];
       ci += 1;
-      if (chip && chip.cs != null) parts[i].x = norm(str.slice(chip.cs, chip.ce)).slice(0, 120);
+      if (chip) parts[i].x = norm(chip.text.join('')).slice(0, 120);
     }
   }
   const entry = {

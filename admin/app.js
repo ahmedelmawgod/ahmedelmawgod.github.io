@@ -134,7 +134,7 @@ async function ghGet(path, ref) {
   return GH.getFile(REPO, path, ref || REPO.branch);
 }
 
-function cacheKey(k) { return 'v1:' + k; }
+function cacheKey(k) { return 'v2:' + k; }
 
 // A page's field map is only valid for the manifest generation that produced it,
 // so the cache key carries the generator's commit: regenerating the manifest
@@ -685,7 +685,10 @@ function previewDoc(html) {
 
 /* ---------- the page, as a document ---------- */
 
+const nativeFieldSizing = CSS.supports('field-sizing', 'content');
+
 function autoGrow(ta) {
+  if (nativeFieldSizing) return;
   ta.style.height = 'auto';
   ta.style.height = Math.max(38, ta.scrollHeight + 2) + 'px';
 }
@@ -1267,6 +1270,12 @@ async function init() {
   paintSidebar();
   paintBar();
   showList();
+}
+
+if (!nativeFieldSizing) {
+  window.addEventListener('resize', () => {
+    view().querySelectorAll('.box textarea').forEach(autoGrow);
+  });
 }
 
 init();
