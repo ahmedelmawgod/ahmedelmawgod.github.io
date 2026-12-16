@@ -67,6 +67,7 @@
 - [سيو عيادات الأسنان: ما يحرّك ظهور العيادة فعلًا](https://ahmedelmawgod.github.io/ar/articles/dental-clinic-seo/)
 - [ملف نشاط معلّق في جوجل: الأسباب وطريقة الاستعادة](https://ahmedelmawgod.github.io/ar/articles/google-business-profile-suspended/)
 - [صفحات المنتجات غير المفهرسة: التشخيص وترتيب الإصلاح](https://ahmedelmawgod.github.io/ar/articles/product-pages-not-indexed/)
+- [سيو المدارس: كيف تظهر مدرستك في جوجل قبل موسم القبول](https://ahmedelmawgod.github.io/ar/articles/school-seo/)
 - [نبذة عني](https://ahmedelmawgod.github.io/ar/about/)
 - [السيرة الذاتية](https://ahmedelmawgod.github.io/ar/cv/)
 - [تواصل معي](https://ahmedelmawgod.github.io/ar/contact/)
