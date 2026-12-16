@@ -1,7 +1,7 @@
 /* store.js — localStorage only. No cookies, no service worker, no IndexedDB.
-   The token lives under one key and is never rendered back into the page. */
+   The GitHub token is NOT kept here: it lives encrypted in lib/vault.js and
+   only in memory once unlocked. */
 
-const K_TOKEN = 'dash.token.v1';
 const K_DRAFT = 'dash.drafts.v1';
 const K_HIST = 'dash.history.v1';
 const K_CACHE = 'dash.cache.v1';
@@ -24,13 +24,8 @@ function write(key, value) {
 }
 
 /* ---------- token ---------- */
-
-export const token = {
-  get() { return localStorage.getItem(K_TOKEN) || ''; },
-  set(v) { localStorage.setItem(K_TOKEN, v); },
-  clear() { localStorage.removeItem(K_TOKEN); },
-  has() { return !!localStorage.getItem(K_TOKEN); },
-};
+/* moved out on purpose: the plaintext token must never touch localStorage.
+   See lib/vault.js — it stores only a salt, an IV and the ciphertext. */
 
 /* ---------- drafts: pageId -> { fields: {key: {segs: [text]}}, baseSha, ts } ---------- */
 

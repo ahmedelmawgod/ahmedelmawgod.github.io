@@ -5,6 +5,7 @@
 import * as F from './lib/html-fields.js';
 import * as GH from './lib/github.js';
 import * as Store from './lib/store.js';
+import * as Vault from './lib/vault.js';
 
 // the dashboard always runs on the site's own origin, and that is what the
 // preview rewrites asset paths to
@@ -301,7 +302,7 @@ async function doPublish() {
   const changes = changedList();
   const uploads = state.imageUploads || {};
   if (!changes.length && !Object.keys(uploads).length) return;
-  if (!Store.token.has()) { toast('النشر محتاج توكن', 'err'); return; }
+  if (!Vault.isUnlocked()) { toast('النشر محتاج توكن', 'err'); return; }
   if (state.busy) return;
   const ok = confirm('هنشر ' + changes.length + ' تعديل'
     + (Object.keys(uploads).length ? ' و' + Object.keys(uploads).length + ' صورة' : '')
@@ -524,7 +525,7 @@ async function reloadAfterPublish(pageId, keep) {
 }
 
 async function revertEntry(entry, onlyKey) {
-  if (!Store.token.has()) { toast('الرجوع محتاج توكن', 'err'); return; }
+  if (!Vault.isUnlocked()) { toast('الرجوع محتاج توكن', 'err'); return; }
   const items = entry.edits.filter((e) => !onlyKey || e.key === onlyKey);
   const status = $('#hist-status');
   const say = (msg, kind) => { if (status) status.replaceChildren(el('div', { class: 'status ' + kind, text: msg })); else toast(msg, kind === 'err' ? 'err' : undefined); };
@@ -896,7 +897,7 @@ function updateCounts() {
   }
   const btn = $('#pub-btn');
   if (btn) {
-    btn.disabled = (!n && !imgs) || !Store.token.has() || state.busy;
+    btn.disabled = (!n && !imgs) || !Vault.isUnlocked() || state.busy;
     btn.textContent = state.busy ? 'بننشر…' : 'انشر';
   }
   const last = $('#pub-last');
@@ -904,7 +905,7 @@ function updateCounts() {
     const hist = Store.history.all().find((h) => h.pageId === (state.page && state.page.id));
     last.textContent = hist ? 'آخر نشر: ' + arDate(hist.ts) : 'الصفحة دي ما اتنشرتش من هنا لسه';
   }
-  if (!Store.token.has()) {
+  if (!Vault.isUnlocked()) {
     const note = $('#pub-count');
     if (note && !n) note.textContent = 'عشان تنشر محتاج تحط التوكن الأول من «متقدم»';
   }
@@ -950,7 +951,7 @@ function paintSidebar() {
   const foot = $('#side-foot');
   if (foot) {
     foot.replaceChildren(
-      el('div', { class: 'small muted', text: Store.token.has() ? 'التوكن محفوظ في المتصفح' : 'من غير توكن: بتتفرج بس' }),
+      el('div', { class: 'small muted', text: Vault.isUnlocked() ? 'التوكن مفتوح في الجلسة دي بس' : 'اللوحة مقفولة' }),
       el('button', { class: 'btn sm wide', type: 'button', onclick: () => openAdvanced() }, 'متقدم'),
     );
   }
@@ -967,6 +968,7 @@ function paintBar() {
     bar.append(el('a', { class: 'btn sm only-wide', href: ORIGIN + page.url, target: '_blank', rel: 'noopener' }, 'افتح الصفحة'));
   }
   bar.append(el('button', { class: 'btn sm', type: 'button', onclick: () => (state.advOpen ? closeAdvanced() : openAdvanced()) }, state.advOpen ? 'اقفل متقدم' : 'متقدم'));
+  bar.append(el('button', { class: 'btn sm', type: 'button', onclick: lockNow }, 'اقفل'));
 }
 
 function showList() {
@@ -998,11 +1000,6 @@ function renderList() {
     el('p', { text: 'اختار صفحة من القايمة على الشمال، أو دوّر عليها. تعديلاتك بتتحفظ هنا في المتصفح لحد ما تنشر.' })));
   listBox.append(el('div', { class: 'pad muted small', text: 'اختار صفحة تبدأ تعدل فيها. تعديلاتك بتتحفظ هنا في المتصفح لحد ما تنشر.' }));
   wrap.append(listBox);
-  if (!Store.token.has()) {
-    wrap.append(el('div', { class: 'pad' }, el('div', { class: 'note' },
-      'عشان تنشر لازم تحط التوكن بتاع جيت هاب مرة واحدة. ',
-      el('button', { class: 'btn sm', type: 'button', onclick: () => openAdvanced('token') }, 'حط التوكن'))));
-  }
   if (state.view !== 'page') view().replaceChildren(wrap);
 }
 
@@ -1201,25 +1198,67 @@ function historyTab() {
 }
 
 function tokenTab() {
-  const has = Store.token.has();
+  const m = Vault.meta();
   const wrap = el('div', {});
   wrap.append(
-    el('p', { text: 'التوكن بيتحفظ في المتصفح ده بس، ومش بيتبعت لأي مكان غير api.github.com. لو مسحته، اللوحة بتفضل شغالة للقراءة بس.' }),
+    el('div', { class: 'status ok', text: 'التوكن مشفّر على الجهاز ده، ومفتوح في الجلسة الحالية بس. أي إعادة تحميل بتقفل اللوحة وتطلب اليوزر وكلمة السر تاني.' }),
+    el('p', { class: 'small muted', text: 'اليوزر المحفوظ: ' + (m ? m.user : '—') + ' · المفتاح متولّد بـ PBKDF2-SHA256 (' + (m ? Number(m.iters).toLocaleString('en-US') : '—') + ' دورة) والتوكن متشفّر بـ AES-GCM. مش موجود في الصفحة ولا في الرابط ولا في أي سجل.' }),
+    el('div', { class: 'field-row' },
+      el('button', { class: 'btn', type: 'button', onclick: lockNow }, 'اقفل اللوحة دلوقتي'),
+      el('button', { class: 'btn danger', type: 'button', onclick: () => wipeVault() }, 'امسح التوكن من الجهاز')),
+    el('div', { id: 'token-status' }),
+    el('h3', { text: 'تغيير اليوزر أو كلمة السر' }),
+    el('p', { class: 'small muted', text: 'من غير ما تلزق التوكن تاني: التوكن المفتوح في الجلسة بيتشفّر من جديد باليوزر وكلمة السر الجداد.' }),
+    changeForm(),
+    el('h3', { text: 'لو احتجت توكن جديد' }),
     el('ol', { class: 'setup-list' },
       el('li', { text: 'GitHub ← Settings ← Developer settings ← Personal access tokens ← Fine-grained tokens ← Generate new token.' }),
       el('li', {}, 'Repository access: ', el('code', { text: 'ahmedelmawgod.github.io' }), ' بس.'),
       el('li', {}, 'Permissions ← Contents: ', el('b', { text: 'Read and write' }), '. ولو عايز تشوف حالة النشر: Pages: Read.'),
       el('li', { text: 'Expiration: 90 يوم، وسجّل معاد تجديده.' }),
-      el('li', { text: 'الصق التوكن هنا.' })),
-    el('div', { class: 'field-row' },
-      el('input', { type: 'password', id: 'token-input', dir: 'ltr', autocomplete: 'off', spellcheck: 'false', placeholder: 'github_pat_...', 'aria-label': 'التوكن' }),
-      el('button', { class: 'btn primary', type: 'button', onclick: saveToken }, 'حفظ'),
-      has ? el('button', { class: 'btn danger', type: 'button', onclick: forgetToken }, 'امسح التوكن') : null),
-    el('div', { id: 'token-status' }),
-    el('div', { class: 'note', text: 'التوكن مش بيظهر في الصفحة ولا في الرابط ولا في أي سجل. تفاصيل الأمان في admin/README.md.' }),
+      el('li', { text: 'بعدها «امسح التوكن من الجهاز» وابدأ من الأول بالتوكن الجديد.' })),
+    el('div', { class: 'note', text: 'كلمة السر بتحمي التوكن المحفوظ على الجهاز ده — مش تسجيل دخول لسيرفر. تفاصيل الأمان في admin/README.md.' }),
   );
-  if (has) setTimeout(() => { const b = $('#token-status'); if (b && !b.childNodes.length) b.append(el('div', { class: 'status ok', text: 'فيه توكن محفوظ.' })); }, 0);
   return wrap;
+}
+
+function changeForm() {
+  const user = el('input', { id: 'rk-user', type: 'text', dir: 'ltr', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', 'aria-label': 'اليوزر الجديد' });
+  const pass = el('input', { id: 'rk-pass', type: 'password', dir: 'ltr', autocomplete: 'new-password', 'aria-label': 'كلمة السر الجديدة' });
+  const pass2 = el('input', { id: 'rk-pass2', type: 'password', dir: 'ltr', autocomplete: 'new-password', 'aria-label': 'تأكيد كلمة السر الجديدة' });
+  const msg = el('div', { class: 'status info', id: 'rk-msg', text: 'اليوزر الحالي بيتكتب من جديد لأن المفتاح متولّد منه هو ومن كلمة السر.' });
+  const go = el('button', { class: 'btn primary', type: 'button', onclick: submit }, 'احفظ اليوزر وكلمة السر');
+  const setMsg = (text, kind) => { msg.className = 'status ' + kind; msg.textContent = text; };
+
+  async function submit() {
+    const u = user.value.trim();
+    const p = pass.value;
+    if (u.length < 3) return setMsg('اليوزر لازم ٣ حروف على الأقل.', 'warn');
+    if (p.length < 8) return setMsg('كلمة السر لازم ٨ حروف على الأقل.', 'warn');
+    if (p !== pass2.value) return setMsg('كلمة السر والتأكيد مش زي بعض.', 'warn');
+    go.disabled = true;
+    go.textContent = 'بنشفّر…';
+    try {
+      await Vault.rekey(u, p);
+      pass.value = '';
+      pass2.value = '';
+      setMsg('اتغيّر. من المرة الجاية افتح اللوحة باليوزر وكلمة السر الجداد.', 'ok');
+      paintSidebar();
+    } catch (e) {
+      setMsg((e && e.message) || 'مش قادر أحفظ.', 'err');
+    } finally {
+      go.disabled = false;
+      go.textContent = 'احفظ اليوزر وكلمة السر';
+    }
+  }
+
+  return el('div', {},
+    el('div', { class: 'setup-grid' },
+      el('label', { class: 'lock-field' }, el('span', { class: 'k', text: 'اليوزر' }), user),
+      el('label', { class: 'lock-field' }, el('span', { class: 'k', text: 'كلمة السر الجديدة' }), pass),
+      el('label', { class: 'lock-field' }, el('span', { class: 'k', text: 'تأكيدها' }), pass2)),
+    el('div', { class: 'field-row' }, go),
+    msg);
 }
 
 function notesTab() {
@@ -1247,16 +1286,250 @@ function notesTab() {
     el('p', { class: 'small muted', text: 'النص الرمادي الفاتح اللي جوه بعض الصناديق هو جزء متنسّق من الصفحة (زي كلمة عريضة أو لينك جوه جملة) وبيتحفظ زي ما هو.' }));
 }
 
+/* ---------- القفل: أول حاجة على الصفحة ---------- */
+
+function lockCard(...kids) {
+  return el('div', { class: 'lock' },
+    el('div', { class: 'lock-card' },
+      el('div', { class: 'lock-head' },
+        el('span', { class: 'dot', 'aria-hidden': 'true' }),
+        el('b', { text: 'لوحة تعديل الموقع' })),
+      kids));
+}
+
+function lockField(label, input) {
+  return el('label', { class: 'lock-field' }, el('span', { class: 'k', text: label }), input);
+}
+
+function pwInput(id, autocomplete, label, placeholder) {
+  return el('input', {
+    id, type: 'password', dir: 'ltr', autocomplete, 'aria-label': label,
+    spellcheck: 'false', placeholder: placeholder || null,
+  });
+}
+
+function tokenSteps() {
+  return el('details', { class: 'lock-help' },
+    el('summary', { text: 'إزاي تجيب التوكن من جيت هاب' }),
+    el('ol', { class: 'setup-list' },
+      el('li', { text: 'GitHub ← Settings ← Developer settings ← Personal access tokens ← Fine-grained tokens ← Generate new token.' }),
+      el('li', {}, 'Repository access: ', el('code', { text: 'ahmedelmawgod.github.io' }), ' بس.'),
+      el('li', {}, 'Permissions ← Contents: ', el('b', { text: 'Read and write' }), '. ولو عايز تشوف حالة النشر: Pages: Read.'),
+      el('li', { text: 'Expiration: 90 يوم.' }),
+      el('li', { text: 'انسخ التوكن والصقه فوق مرة واحدة.' })));
+}
+
+/* شاشة القفل: بتظهر أول حاجة لما يكون فيه توكن مشفّر محفوظ على الجهاز */
+function renderLock() {
+  document.body.classList.add('locked');
+  document.body.classList.remove('page-open');
+  const t = $('#toast');
+  if (t) t.hidden = true;
+  closeAdvanced();
+
+  const user = el('input', { id: 'lk-user', type: 'text', dir: 'ltr', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', 'aria-label': 'اليوزر' });
+  const pass = pwInput('lk-pass', 'current-password', 'كلمة السر');
+  const msg = el('div', { class: 'status info', id: 'lk-msg', text: 'اكتب اليوزر وكلمة السر اللي اخترتهم.' });
+  const count = el('div', { class: 'lock-count small muted', id: 'lk-count' });
+  const go = el('button', { class: 'btn primary wide', type: 'button', onclick: submit }, 'افتح اللوحة');
+  let busy = false;
+  let timer = null;
+
+  const setMsg = (text, kind) => { msg.className = 'status ' + kind; msg.textContent = text; };
+
+  function paintCount() {
+    clearTimeout(timer);
+    const a = Vault.attempts();
+    const left = Math.ceil((a.until - Date.now()) / 1000);
+    count.textContent = 'المحاولات الفاشلة: ' + a.n + ' من ' + Vault.MAX_ATTEMPTS
+      + (left > 0 ? ' · استنى ' + left + ' ثانية' : '');
+    if (left > 0) {
+      go.disabled = true;
+      go.textContent = 'استنى ' + left + ' ثانية';
+      timer = setTimeout(paintCount, 1000);
+    } else {
+      go.disabled = busy;
+      go.textContent = busy ? 'بنفك القفل…' : 'افتح اللوحة';
+    }
+  }
+
+  async function submit() {
+    if (busy) return;
+    if (Vault.attempts().until > Date.now()) return;
+    const u = user.value.trim();
+    const p = pass.value;
+    if (!u || !p) { setMsg('اكتب اليوزر وكلمة السر الاتنين.', 'warn'); return; }
+    busy = true;
+    setMsg('بنفك القفل…', 'info');
+    paintCount();
+    try {
+      await Vault.unlock(u, p);
+      pass.value = '';
+      busy = false;
+      await startDashboard();
+    } catch (e) {
+      busy = false;
+      pass.value = '';
+      if (e && e.code === 'bad') {
+        Vault.noteFailure();
+        // one message for both fields on purpose: never say which one was wrong
+        setMsg('اليوزر أو كلمة السر غلط.', 'err');
+      } else {
+        setMsg((e && e.message) || 'حصلت مشكلة وأنا بفتح اللوحة.', 'err');
+      }
+      paintCount();
+      pass.focus();
+    }
+  }
+
+  for (const inp of [user, pass]) {
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
+  }
+
+  view().replaceChildren(lockCard(
+    el('p', { class: 'lock-lead', text: 'الصفحة دي مقفولة. كلمة السر هنا بتحمي التوكن بتاع جيت هاب المحفوظ على الجهاز ده — مش تسجيل دخول لسيرفر، ومفيش أي حاجة بتتبعت منه.' }),
+    lockField('اليوزر', user),
+    lockField('كلمة السر', pass),
+    go,
+    msg,
+    count,
+    el('div', { class: 'lock-foot' },
+      el('button', { class: 'btn sm', type: 'button', onclick: () => wipeVault() }, 'نسيت كلمة السر'),
+      el('span', { class: 'small muted', text: 'المسح معناه إنك هتلزق التوكن من جديد.' }))));
+  paintCount();
+  paintBar();
+  setTimeout(() => user.focus(), 30);
+}
+
+/* شاشة أول مرة: مفيش أي توكن محفوظ على الجهاز */
+function renderSetup(note) {
+  document.body.classList.add('locked');
+  document.body.classList.remove('page-open');
+  const t = $('#toast');
+  if (t) t.hidden = true;
+  closeAdvanced();
+
+  const user = el('input', { id: 'su-user', type: 'text', dir: 'ltr', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', 'aria-label': 'اليوزر' });
+  const pass = pwInput('su-pass', 'new-password', 'كلمة السر');
+  const pass2 = pwInput('su-pass2', 'new-password', 'تأكيد كلمة السر');
+  const tok = pwInput('su-token', 'off', 'التوكن', 'github_pat_...');
+  const msg = el('div', { class: 'status info', id: 'su-msg', text: note || 'اختار يوزر وكلمة سر، والصق التوكن مرة واحدة.' });
+  const go = el('button', { class: 'btn primary wide', type: 'button', onclick: submit }, 'احفظ وافتح اللوحة');
+  let busy = false;
+
+  const setMsg = (text, kind) => { msg.className = 'status ' + kind; msg.textContent = text; };
+
+  async function submit() {
+    if (busy) return;
+    const u = user.value.trim();
+    const p = pass.value;
+    const t = tok.value.trim();
+    if (u.length < 3) { setMsg('اليوزر لازم ٣ حروف على الأقل.', 'warn'); return; }
+    if (p.length < 8) { setMsg('كلمة السر لازم ٨ حروف على الأقل.', 'warn'); return; }
+    if (p !== pass2.value) { setMsg('كلمة السر والتأكيد مش زي بعض.', 'warn'); return; }
+    if (t.length < 20) { setMsg('التوكن شكله ناقص. الصقه كامل من جيت هاب.', 'warn'); return; }
+    busy = true;
+    go.disabled = true;
+    go.textContent = 'بنشفّر التوكن…';
+    try {
+      await Vault.create(u, p, t);
+      tok.value = '';
+      pass.value = '';
+      pass2.value = '';
+      busy = false;
+      await startDashboard();
+    } catch (e) {
+      busy = false;
+      go.disabled = false;
+      go.textContent = 'احفظ وافتح اللوحة';
+      setMsg((e && e.message) || 'مش قادر أحفظ التوكن.', 'err');
+    }
+  }
+
+  for (const inp of [user, pass, pass2, tok]) {
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
+  }
+
+  view().replaceChildren(lockCard(
+    el('p', { class: 'lock-lead', text: 'أول مرة على الجهاز ده: اختار يوزر وكلمة سر، والصق التوكن بتاع جيت هاب مرة واحدة. بعد كده كل مرة تفتح اللوحة هتكتب اليوزر وكلمة السر.' }),
+    el('div', { class: 'note', text: 'اللي بيتحفظ على الجهاز: اليوزر، وملح عشوائي، والتوكن مشفّر. كلمة السر نفسها مش بتتحفظ في أي مكان، ومفيش أي حاجة بتتبعت لأي جهة غير api.github.com.' }),
+    lockField('اليوزر (هتحتاجه كل مرة)', user),
+    lockField('كلمة السر (٨ حروف على الأقل)', pass),
+    lockField('تأكيد كلمة السر', pass2),
+    lockField('التوكن', tok),
+    go,
+    msg,
+    tokenSteps()));
+  paintBar();
+  setTimeout(() => user.focus(), 30);
+}
+
+/* ---------- قفل / مسح ---------- */
+
+function clearDashboardState() {
+  state.index = null;
+  state.page = null;
+  state.pageId = null;
+  state.fileBytes = null;
+  state.fileText = null;
+  state.draft = null;
+  state.imageUploads = {};
+  state.lastPublish = null;
+  const nav = $('#nav');
+  if (nav) nav.replaceChildren();
+  const foot = $('#side-foot');
+  if (foot) foot.replaceChildren();
+}
+
+function lockNow() {
+  Vault.lock();
+  GH.setToken(null);
+  clearDashboardState();
+  renderLock();
+  toast('اللوحة اتقفلت، والتوكن ممسوح من الذاكرة.');
+}
+
+function wipeVault() {
+  const ok = confirm('هنمسح التوكن المشفّر من الجهاز ده.\n\nبعد كده هتحتاج تلزق التوكن بتاع جيت هاب من جديد عشان تنشر من اللوحة. أي تعديل لسه ما اتنشرش هيفضل محفوظ هنا.\n\nنكمل؟');
+  if (!ok) return;
+  Vault.wipe();
+  GH.setToken(null);
+  clearDashboardState();
+  renderSetup('مسحنا التوكن المشفّر من الجهاز. عشان تنشر من هنا تاني، الصق التوكن مرة واحدة تحت.');
+}
+
+/* ---------- errors the GitHub client can hand back ---------- */
+
+function tokenErrorText(e) {
+  const kind = e && e.kind;
+  if (kind === 'auth') return 'جيت هاب رفض التوكن (401). غالباً انتهت صلاحيته أو اتلغى — امسحه وحط واحد جديد من «متقدم» ← «التوكن».';
+  if (kind === 'rate') return 'وصلنا لحد الطلبات المسموح بها من جيت هاب في الساعة. استنى شوية وجرب تاني.';
+  if (kind === 'forbidden') return 'التوكن مش عنده صلاحية كفاية على المستودع (403). محتاج Contents: Read and write.';
+  if (kind === 'missing') return 'جيت هاب مش لاقي الملف أو المستودع (404).';
+  if (kind === 'conflict') return 'فيه تعارض في الملف على جيت هاب (409). حدّث الصفحة وجرب تاني.';
+  return 'جيت هاب رجّع خطأ: ' + ((e && e.body && e.body.message) || (e && e.message) || 'مش معروف');
+}
+
 /* ---------- boot ---------- */
 
 async function init() {
-  GH.setToken(Store.token.get() || null);
+  // the old build kept the token in plain text; drop that key on every load
+  Vault.clearLegacyToken();
   state.imageUploads = {};
   const q = $('#q');
   if (q) q.addEventListener('input', () => { state.search = q.value; paintSidebar(); renderList(); });
   window.addEventListener('unhandledrejection', (e) => {
     toast('خطأ غير متوقع: ' + ((e.reason && e.reason.message) || e.reason), 'err');
   });
+  // nothing is loaded and nothing is requested until the lock is open
+  if (!Vault.has()) { renderSetup(); return; }
+  renderLock();
+}
+
+async function startDashboard() {
+  GH.setToken(Vault.token() || null);
+  document.body.classList.remove('locked');
+  state.imageUploads = {};
   view().replaceChildren(el('div', { class: 'pad muted', text: 'بنجهز اللوحة…' }));
   try {
     await loadIndex();
@@ -1264,7 +1537,7 @@ async function init() {
     view().replaceChildren(el('div', { class: 'pad' },
       el('h2', { text: 'مش قادر أحمّل قايمة الصفحات' }),
       el('div', { class: 'note err', text: e instanceof GH.GhError ? tokenErrorText(e) : String(e && e.message) }),
-      el('button', { class: 'btn', type: 'button', onclick: () => init() }, 'جرب تاني')));
+      el('button', { class: 'btn', type: 'button', onclick: () => startDashboard() }, 'جرب تاني')));
     return;
   }
   paintSidebar();
