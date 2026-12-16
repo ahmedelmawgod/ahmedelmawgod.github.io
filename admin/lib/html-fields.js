@@ -207,6 +207,7 @@ export function extractFields(str, opts = {}) {
   let headTitle = null;
   let metaDesc = null;
   let ldJson = null;
+  let scriptType = '';
   const counters = new Map();
 
   const nearestField = () => {
@@ -273,8 +274,8 @@ export function extractFields(str, opts = {}) {
       const raw = str.slice(tok.s, tok.e);
       if (tok.type === 'rawtext') {
         if (tok.parent === 'title') headTitle = { s: tok.s, e: tok.e, text: raw };
-        if (tok.parent === 'script') {
-          // JSON-LD handled after the walk; keep the last one seen in <head>
+        if (tok.parent === 'script' && scriptType === 'application/ld+json') {
+          // JSON-LD handled after the walk; keep the last ld+json block in <head>
           if (!inMain) ldJson = { s: tok.s, e: tok.e, text: raw };
         }
         continue;
@@ -303,6 +304,10 @@ export function extractFields(str, opts = {}) {
       const excluded = parentExcluded || isExcluded(tok);
       if (tok.name === 'main') inMain = true;
       const frame = { name: tok.name, excluded, field: null, chip: null, tok };
+      if (tok.name === 'script') {
+        const t = attrValue(str, tok, 'type');
+        scriptType = t ? t.value.trim().toLowerCase() : '';
+      }
       if (tok.name === 'meta' && !inMain) {
         const nm = (attrValue(str, tok, 'name') || { value: '' }).value.toLowerCase();
         const prop = (attrValue(str, tok, 'property') || { value: '' }).value.toLowerCase();
@@ -443,6 +448,7 @@ export function extractFields(str, opts = {}) {
   // header fields: <title> and the JSON-LD mirrors of the title and description
   const headFields = [];
   const addHead = (sh, s, e, text) => {
+    if (str.slice(s, e) !== text) return null;
     const f = { sh, tag: 'head', sec: -1, ord: 0, segs: [{ cs: s, ce: e }], parts: [{ t: 0 }], text, chips: [], done: true };
     headFields.push(f);
     return f;
@@ -456,8 +462,14 @@ export function extractFields(str, opts = {}) {
       const key = m[1];
       const rawVal = m[2];
       if (rawVal.includes('\\')) continue; // never touch an escaped value
-      const valStart = ldJson.s + m.index + m[0].indexOf('"', 1) + 1;
+      // m[0] is `"key":"value"`: the value's opening quote is the first quote
+      // after the key's closing quote.
+      const keyEnd = m[0].indexOf('"', 1);
+      const valQuote = m[0].indexOf('"', keyEnd + 1);
+      if (valQuote < 0) continue;
+      const valStart = ldJson.s + m.index + valQuote + 1;
       const valEnd = valStart + rawVal.length;
+      if (ldJson.text.slice(m.index + valQuote + 1, m.index + valQuote + 1 + rawVal.length) !== rawVal) continue;
       const isTitle = headTitle && rawVal === headTitle.text.trim();
       const isDesc = metaDesc && rawVal === metaDesc;
       let sh = null;
