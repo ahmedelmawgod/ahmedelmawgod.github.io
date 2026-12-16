@@ -870,6 +870,138 @@ function relocSegment(freshText, page, field, recorded) {
   return { ok: false, why: keep.length ? 'ambiguous' : 'missing' };
 }
 
+/* ---------- publish ---------- */
+
+async function doPublish() {
+  const changes = changedList();
+  const uploads = state.imageUploads || {};
+  if (!changes.length && !Object.keys(uploads).length) return;
+  if (!Store.token.has()) { toast('النشر محتاج توكن', 'err'); return; }
+  if (state.busy) return;
+  const ok = confirm('هنشر ' + changes.length + ' تعديل'
+    + (Object.keys(uploads).length ? ' و' + Object.keys(uploads).length + ' صورة' : '')
+    + ' في كوميت واحد على main.\n\n' + commitMessage(state.page, changes, uploads));
+  if (!ok) return;
+
+  state.busy = true;
+  updateCounts();
+  setPubStatus('بنراجع الملفات وبنجهز الكوميت…', 'info');
+  try {
+    const res = await publishChanges(state.page, changes, uploads);
+    const writtenChanges = changes.filter((c) => res.written.has(c.key));
+    Store.history.add({
+      id: 'p' + Date.now(),
+      ts: Date.now(),
+      commit: res.commit,
+      pageId: state.page.id,
+      pagePath: state.page.path,
+      pageUrl: state.page.url,
+      message: res.message,
+      edits: writtenChanges.map((c) => ({
+        key: c.key, sh: c.field.sh, sec: c.field.sec,
+        before: c.field.segs.map((_, i) => segOriginal(c.field, i)),
+        after: c.field.segs.map((_, i) => (c.segs.find((s) => s.i === i) || { text: segOriginal(c.field, i) }).text),
+      })),
+    });
+    const pageId = state.page.id;
+    // a refused field keeps its draft; everything that was written is cleared
+    const keep = {};
+    for (const r of res.refused) {
+      if (!r.key.startsWith('img:') && state.draft.fields[r.key]) keep[r.key] = state.draft.fields[r.key];
+    }
+    const refusedImages = new Set(res.refused.filter((r) => r.key.startsWith('img:')).map((r) => r.key.slice(4)));
+    state.imageUploads = Object.fromEntries(Object.entries(state.imageUploads || {}).filter(([path]) => refusedImages.has(path)));
+    state.draft = { baseSha: state.page.sha, fields: keep };
+    persistDraft();
+    state.lastPublish = res;
+    if (res.refused.length) {
+      setPubStatus('اتنشر ' + writtenChanges.length + ' حقل، و' + res.refused.length + ' حقل محتاج مراجعة (فضل في المسودة):', 'warn', refusedBox(res.refused));
+      toast('اتنشر جزء، وحقل محتاج مراجعة', 'err');
+    } else {
+      setPubStatus('اتنشر. الكوميت: ' + res.commit.slice(0, 7), 'ok', liveLinks(res));
+      toast('اتنشر بنجاح');
+    }
+    await reloadAfterPublish(pageId, keep);
+  } catch (e) {
+    if (e instanceof PublishConflict) {
+      setPubStatus('مرفوض: مفيش أي حاجة اتكتبت.', 'err', conflictDetail(e));
+      toast('النشر اترفض — مفيش أي حاجة اتكتبت', 'err');
+    } else {
+      const msg = e instanceof GH.GhError ? tokenErrorText(e) : (e && e.message) || 'خطأ';
+      setPubStatus('النشر فشل: ' + msg, 'err');
+      toast('النشر فشل', 'err');
+    }
+  } finally {
+    state.busy = false;
+    updateCounts();
+  }
+}
+
+function liveLinks(res) {
+  return el('div', { style: 'margin-top:6px' },
+    el('a', { href: 'https://github.com/' + REPO.owner + '/' + REPO.repo + '/commit/' + res.commit, target: '_blank', rel: 'noopener' }, 'شوف الكوميت'),
+    ' · ',
+    el('a', { href: ORIGIN + state.page.url, target: '_blank', rel: 'noopener' }, 'افتح الصفحة الحية'),
+    el('div', { class: 'small', style: 'margin-top:6px', text: 'جيت هاب بيبني الموقع في حدود ٣٠ ثانية. لو الصفحة لسه زي ما هي، استنى شوية واعمل تحديث.' }),
+    el('button', { class: 'btn sm', type: 'button', style: 'margin-top:6px', onclick: (e) => checkBuild(res.commit, e.target) }, 'اتأكد إن النشر خلص'),
+  );
+}
+
+async function checkBuild(commit, btn) {
+  btn.disabled = true;
+  btn.textContent = 'بنسأل جيت هاب…';
+  try {
+    const b = await GH.latestPagesBuild(REPO);
+    if (b.commit === commit) btn.textContent = 'الموقع اتبنى على الكوميت ده ✓';
+    else if (b.status === 'building') btn.textContent = 'لسه بيبني…';
+    else btn.textContent = 'آخر بناء للكوميت ' + String(b.commit || '').slice(0, 7);
+  } catch (e) {
+    btn.textContent = 'مش قادر أسأل عن حالة البناء (التوكن مش عنده صلاحية Pages)';
+  }
+}
+
+/** The refused fields, named, with the reason and the text they used to have. */
+function refusedBox(refused) {
+  const box = el('div', { style: 'margin-top:8px' });
+  for (const r of refused) {
+    const why = r.why === 'ambiguous'
+      ? 'النص بقى متكرر في القسم، مش آمن أختار واحد'
+      : r.why === 'image-moved' ? 'الصورة اتغيرت في المستودع' : 'النص مش موجود في الملف دلوقتي';
+    box.append(el('div', { class: 'small', style: 'margin-top:4px' },
+      el('b', { text: shapeInfo(r.field.sh).n + ' — ' + trim(r.field.x || '', 40) }),
+      el('div', { class: 'dl-b', text: why + ' · ' + trim(r.recorded || '', 80) })));
+  }
+  box.append(el('div', { class: 'small', style: 'margin-top:6px', text: 'الحقول دي لسه في المسودة. اضغط «حدّث من المستودع» وعدّلها من جديد.' }));
+  return box;
+}
+
+function conflictDetail(e) {
+  const box = el('div', { style: 'margin-top:8px' });
+  box.append(el('div', {
+    class: 'small',
+    text: e.fileMoved
+      ? 'الملف اتغيّر في المستودع بعد ما فتحته، ومقدرتش ألاقي الحقول دي فيه بشكل مؤكد:'
+      : 'الحقول دي اتغيّرت في المستودع بعد ما فتحتها:',
+  }));
+  for (const d of e.detail) {
+    const why = d.why === 'ambiguous'
+      ? 'النص ده بقى موجود في أكتر من مكان في القسم، فمش آمن أختار واحد.'
+      : d.why === 'image-moved'
+        ? 'الصورة اتغيرت في المستودع.'
+        : 'النص ده مش موجود في الملف دلوقتي.';
+    box.append(el('div', { class: 'small', style: 'margin-top:6px' },
+      el('b', { text: d.label }),
+      el('div', { class: 'dl-b', text: why }),
+      el('div', { class: 'dl-b', text: 'النص القديم: ' + trim(d.current || '(فاضي)', 160) }),
+      el('div', { class: 'dl-b', text: 'إنت كنت كاتب: ' + trim(d.wanted || '', 160) })));
+  }
+  box.append(el('button', {
+    class: 'btn sm', type: 'button', style: 'margin-top:8px',
+    onclick: () => openPage(state.page.id),
+  }, 'حمّل الصفحة من المستودع تاني (المسودة هتفضل)'));
+  return box;
+}
+
 /** One commit for every changed file, through the Git Data API.
     A field whose stored span no longer matches is re-located by its exact text
     in the freshly read file; if that text is not unique there, that field alone
