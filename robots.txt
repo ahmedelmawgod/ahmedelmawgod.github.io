@@ -1,5 +1,6 @@
 # robots.txt for https://ahmedelmawgod.github.io/
 User-agent: *
 Allow: /
+Disallow: /admin/
 
 Sitemap: https://ahmedelmawgod.github.io/sitemap.xml
