@@ -836,162 +836,109 @@ class PublishConflict extends Error {
   }
 }
 
-async function doPublish() {
-  const changes = changedList();
-  const uploads = state.imageUploads || {};
-  if (!changes.length && !Object.keys(uploads).length) return;
-  if (!Store.token.has()) { toast('النشر محتاج توكن', 'err'); return; }
-  if (state.busy) return;
-  const ok = confirm('هنشر ' + changes.length + ' تعديل'
-    + (Object.keys(uploads).length ? ' و' + Object.keys(uploads).length + ' صورة' : '')
-    + ' في كوميت واحد على main.\n\n' + commitMessage(state.page, changes, uploads));
-  if (!ok) return;
+/** Re-locate one segment in the freshly read file by the exact text it had when
+    the page was opened. A single occurrence is accepted as is; when the text
+    appears more than once, only occurrences that sit under this field's own
+    section heading are considered, and exactly one of those must match. */
+function relocSegment(freshText, page, field, recorded) {
+  if (!recorded) return { ok: false, why: 'missing' };
+  const occ = [];
+  let i = freshText.indexOf(recorded);
+  while (i >= 0 && occ.length < 200) {
+    occ.push(i);
+    i = freshText.indexOf(recorded, i + 1);
+  }
+  if (!occ.length) return { ok: false, why: 'missing' };
+  const bm = F.buildByteOffsets(freshText);
+  const hit = (at) => ({ ok: true, s: bm[at], e: bm[at + recorded.length] });
+  if (occ.length === 1) return hit(occ[0]);
 
-  state.busy = true;
-  updateCounts();
-  setPubStatus('بنراجع الملفات وبنجهز الكوميت…', 'info');
-  try {
-    const res = await publishChanges(state.page, changes, uploads);
-    Store.history.add({
-      id: 'p' + Date.now(),
-      ts: Date.now(),
-      commit: res.commit,
-      pageId: state.page.id,
-      pagePath: state.page.path,
-      pageUrl: state.page.url,
-      message: res.message,
-      edits: changes.map((c) => ({
-        key: c.key, sh: c.field.sh, sec: c.field.sec,
-        before: c.field.segs.map((_, i) => segOriginal(c.field, i)),
-        after: c.field.segs.map((_, i) => (c.segs.find((s) => s.i === i) || { text: segOriginal(c.field, i) }).text),
-      })),
-    });
-    const pageId = state.page.id;
-    state.draft = emptyDraft(state.page);
-    state.imageUploads = {};
-    Store.drafts.clear(pageId);
-    state.lastPublish = res;
-    setPubStatus('اتنشر. الكوميت: ' + res.commit.slice(0, 7), 'ok', liveLinks(res));
-    await reloadAfterPublish(pageId);
-    toast('اتنشر بنجاح');
-  } catch (e) {
-    if (e instanceof PublishConflict) {
-      setPubStatus('مرفوض: الملف اتغيّر تحت إيدك، ومفيش أي حاجة اتكتبت.', 'err', conflictDetail(e));
-      toast('النشر اترفض — مفيش أي حاجة اتكتبت', 'err');
-    } else {
-      const msg = e instanceof GH.GhError ? tokenErrorText(e) : (e && e.message) || 'خطأ';
-      setPubStatus('النشر فشل: ' + msg, 'err');
-      toast('النشر فشل', 'err');
+  const sec = page.sections && field.sec > 0 ? page.sections[field.sec] : null;
+  if (!sec || !sec.n) return { ok: false, why: 'ambiguous' };
+  const keep = occ.filter((at) => {
+    const h = freshText.lastIndexOf(sec.n, at);
+    if (h < 0) return false;
+    for (let k = field.sec + 1; k < page.sections.length; k += 1) {
+      const nn = page.sections[k] && page.sections[k].n;
+      if (!nn) continue;
+      const j = freshText.indexOf(nn, h);
+      if (j >= 0 && j < at) return false;
     }
-  } finally {
-    state.busy = false;
-    updateCounts();
-  }
+    return true;
+  });
+  if (keep.length === 1) return hit(keep[0]);
+  return { ok: false, why: keep.length ? 'ambiguous' : 'missing' };
 }
 
-function liveLinks(res) {
-  const wrap = el('div', { style: 'margin-top:6px' },
-    el('a', { href: 'https://github.com/' + REPO.owner + '/' + REPO.repo + '/commit/' + res.commit, target: '_blank', rel: 'noopener' }, 'شوف الكوميت'),
-    ' · ',
-    el('a', { href: ORIGIN + state.page.url, target: '_blank', rel: 'noopener' }, 'افتح الصفحة الحية'),
-    el('div', { class: 'small', style: 'margin-top:6px', text: 'جيت هاب بيبني الموقع في حدود ٣٠ ثانية. لو الصفحة لسه زي ما هي، استنى شوية واعمل تحديث.' }),
-    el('button', { class: 'btn sm', type: 'button', style: 'margin-top:6px', onclick: (e) => checkBuild(res.commit, e.target) }, 'اتأكد إن النشر خلص'),
-  );
-  return wrap;
-}
-
-async function checkBuild(commit, btn) {
-  btn.disabled = true;
-  btn.textContent = 'بنسأل جيت هاب…';
-  try {
-    const b = await GH.latestPagesBuild(REPO);
-    if (b.commit === commit) btn.textContent = 'الموقع اتبنى على الكوميت ده ✓';
-    else if (b.status === 'building') btn.textContent = 'لسه بيبني…';
-    else btn.textContent = 'آخر بناء للكوميت ' + String(b.commit || '').slice(0, 7);
-  } catch (e) {
-    btn.textContent = 'مش قادر أسأل عن حالة البناء (التوكن مش عنده صلاحية Pages)';
-  }
-}
-
-function conflictDetail(e) {
-  const box = el('div', { style: 'margin-top:8px' });
-  box.append(el('div', {
-    class: 'small',
-    text: e.fileMoved
-      ? 'الملف اتغيّر في المستودع بعد ما فتحته. دي النصوص الحالية جوه الملف:'
-      : 'الحقل ده اتغيّر في المستودع بعد ما فتحته. دي النصوص الحالية:',
-  }));
-  for (const d of e.detail) {
-    box.append(el('div', { class: 'small', style: 'margin-top:6px' },
-      el('b', { text: d.label }),
-      el('div', { class: 'dl-b', text: 'دلوقتي في الملف: ' + trim(d.current || '(فاضي)', 160) }),
-      el('div', { class: 'dl-b', text: 'إنت كنت كاتب: ' + trim(d.wanted || '', 160) })));
-  }
-  box.append(el('button', {
-    class: 'btn sm', type: 'button', style: 'margin-top:8px',
-    onclick: () => openPage(state.page.id),
-  }, 'حمّل الصفحة من المستودع تاني (المسودة هتفضل)'));
-  return box;
-}
-
-/** One commit for every changed file, through the Git Data API. */
+/** One commit for every changed file, through the Git Data API.
+    A field whose stored span no longer matches is re-located by its exact text
+    in the freshly read file; if that text is not unique there, that field alone
+    is refused and the rest of the page still publishes. */
 async function publishChanges(page, changes, uploads) {
   const ref = await GH.getRef(REPO, REPO.branch);
   const head = await GH.getCommit(REPO, ref.sha);
   const entries = [];
+  const refused = [];
+  const written = new Set();
+  let fileMoved = false;
 
   if (changes.length) {
     const file = await ghGet(page.path, ref.sha);
-    const mismatched = [];
-    for (const c of changes) {
-      for (const s of c.segs) {
-        const span = c.field.segs[s.i];
-        if (span.e > file.bytes.length) { mismatched.push({ c, s, current: '' }); continue; }
-        const cur = file.bytes.subarray(span.s, span.e);
-        if ((await F.sha256Hex(cur)) !== span.h) {
-          mismatched.push({ c, s, current: F.dec(cur) });
-        }
-      }
-    }
-    if (file.sha !== page.sha || mismatched.length) {
-      const fresh = await relocate(page.id);
-      const detail = changes.map((c) => {
-        const now = fresh.page.fields.find((f) => f.k === c.key);
-        return {
-          label: shapeInfo(c.field.sh).n + ' — ' + trim(c.field.x, 40),
-          current: now ? now.x : 'الحقل مش موجود في الملف الحالي',
-          wanted: c.segs.map((s) => s.text).join(' / '),
-        };
-      });
-      throw new PublishConflict(detail, file.sha !== page.sha);
-    }
+    fileMoved = file.sha !== page.sha;
+    const freshText = F.dec(file.bytes);
     const edits = [];
     for (const c of changes) {
       for (const s of c.segs) {
         const span = c.field.segs[s.i];
-        edits.push({ s: span.s, e: span.e, data: F.enc(s.text) });
+        let target = null;
+        const inRange = span.e <= file.bytes.length;
+        if (inRange && (await F.sha256Hex(file.bytes.subarray(span.s, span.e))) === span.h) {
+          target = { s: span.s, e: span.e };
+        } else {
+          const recorded = segOriginal(c.field, s.i);
+          const r = relocSegment(freshText, page, c.field, recorded);
+          if (r.ok) target = { s: r.s, e: r.e };
+          else refused.push({ key: c.key, field: c.field, why: r.why, recorded, wanted: s.text });
+        }
+        if (target) {
+          edits.push({ s: target.s, e: target.e, data: F.enc(s.text) });
+          written.add(c.key);
+        }
       }
     }
-    const newBytes = F.spliceBytes(file.bytes, edits);
-    const sha = await GH.createBlob(REPO, newBytes);
-    entries.push({ path: page.path, mode: '100644', type: 'blob', sha });
+    if (edits.length) {
+      const newBytes = F.spliceBytes(file.bytes, edits);
+      const sha = await GH.createBlob(REPO, newBytes);
+      entries.push({ path: page.path, mode: '100644', type: 'blob', sha });
+    }
   }
 
   for (const [path, up] of Object.entries(uploads || {})) {
     const cur = await ghGet(path, ref.sha);
     const known = (page.assets || {})[path];
     if (!known || known.sha !== cur.sha) {
-      throw new PublishConflict([{ label: 'الصورة: ' + path, current: 'الصورة اتغيرت في المستودع', wanted: up.name }], true);
+      refused.push({ key: 'img:' + path, field: { sh: 'img.file', x: path, sec: -1 }, why: 'image-moved', recorded: '', wanted: up.name });
+      continue;
     }
     const sha = await GH.createBlob(REPO, up.bytes);
     entries.push({ path, mode: '100644', type: 'blob', sha });
+    written.add('img:' + path);
+  }
+
+  if (!entries.length) {
+    throw new PublishConflict(refused.map((r) => ({
+      label: shapeInfo(r.field.sh).n + ' — ' + trim(r.field.x || '', 40),
+      current: r.recorded || 'الحقل مش موجود في الملف الحالي',
+      wanted: r.wanted,
+      why: r.why,
+    })), fileMoved);
   }
 
   const tree = await GH.createTree(REPO, head.tree, entries);
-  const message = commitMessage(page, changes, uploads);
+  const message = commitMessage(page, changes.filter((c) => written.has(c.key)), uploads);
   const commit = await GH.createCommit(REPO, message, tree, [head.sha]);
   await GH.updateRef(REPO, REPO.branch, commit);
-  return { commit, message, entries };
+  return { commit, message, entries, refused, written, fileMoved };
 }
 
 function commitMessage(page, changes, uploads) {
@@ -1005,13 +952,14 @@ function commitMessage(page, changes, uploads) {
   return 'Dashboard: ' + page.url + ' - ' + (fields || 'تحديث');
 }
 
-async function reloadAfterPublish(pageId) {
+async function reloadAfterPublish(pageId, keep) {
   const r = await relocate(pageId);
   if (state.page && state.page.id === pageId) {
     state.page = r.page;
     state.fileBytes = r.bytes;
     state.fileText = r.text;
-    state.draft = emptyDraft(r.page);
+    state.draft = { baseSha: r.page.sha, fields: keep || {} };
+    persistDraft();
     paintFields();
     paintSide();
   }
