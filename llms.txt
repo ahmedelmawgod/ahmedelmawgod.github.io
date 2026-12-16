@@ -23,7 +23,7 @@
 - [SNS case study](https://ahmedelmawgod.github.io/case-studies/sns/)
 - [دراسة حالة استيراد (AR)](https://ahmedelmawgod.github.io/ar/case-studies/esterad/)
 - [دراسة حالة ركيزة (AR)](https://ahmedelmawgod.github.io/ar/case-studies/rakiza/)
-- [دراسة حالة كازا ستورز (AR)](https://ahmedelmawgod.github.io/ar/case-studies/kaza-stores/)
+- [دراسة حالة كذا ستورز (AR)](https://ahmedelmawgod.github.io/ar/case-studies/kaza-stores/)
 - [دراسة حالة ماكس جيم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/max-gym/)
 - [دراسة حالة مدرسة واحة العلم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/learning-oasis/)
 - [دراسة حالة شوب نو سيب (AR)](https://ahmedelmawgod.github.io/ar/case-studies/sns/)
