@@ -32,6 +32,7 @@ const blobSha = (bytes) => crypto.createHash('sha1')
 
 const args = process.argv.slice(2);
 const check = args.includes('--check');
+const ifChanged = args.includes('--if-changed');
 const onlyArg = args.find((a) => a.startsWith('--only=')) || (args.includes('--only') ? args[args.indexOf('--only') + 1] : null);
 const only = onlyArg ? onlyArg.split(',').map((s) => s.trim()).filter(Boolean) : null;
 
@@ -169,7 +170,14 @@ for (const p of target) {
 
 const commit = execSync('git rev-parse HEAD', { cwd: ROOT }).toString().trim();
 
+// A digest of everything that is not a timestamp: the workflow uses it to tell
+// a real change from a re-run, so regenerating never loops.
+const digest = crypto.createHash('sha256')
+  .update(JSON.stringify(manifestPages.map((p) => [p.id, p.path, p.sha, p.sections, p.fields])))
+  .digest('hex').slice(0, 16);
+
 const index = {
+  digest,
   generatedAt: new Date().toISOString(),
   commit,
   repo: { owner: OWNER, repo: REPO, branch: BRANCH, origin: ORIGIN },
@@ -182,6 +190,19 @@ const index = {
 
 const outDir = path.join(ADMIN, 'manifest');
 const pagesDir = path.join(outDir, 'pages');
+
+let unchanged = false;
+if (ifChanged) {
+  try {
+    const prev = JSON.parse(await fs.readFile(path.join(outDir, 'index.json'), 'utf8'));
+    unchanged = prev.digest === digest;
+  } catch { unchanged = false; }
+  if (unchanged) {
+    console.log(`manifest unchanged (digest ${digest}), nothing written`);
+    process.exit(0);
+  }
+}
+
 if (!check) {
   await fs.mkdir(pagesDir, { recursive: true });
   await fs.writeFile(path.join(outDir, 'index.json'), JSON.stringify(index, null, 0) + '\n');

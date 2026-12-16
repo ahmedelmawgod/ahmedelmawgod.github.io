@@ -1,0 +1,43 @@
+name: Regenerate dashboard manifest
+
+# The dashboard edits by byte span, so any commit that touches a page moves the
+# spans in admin/manifest/. Regenerating on every push to main keeps the field
+# map current without anyone remembering to run the generator.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard-manifest
+  cancel-in-progress: false
+
+jobs:
+  manifest:
+    # never react to the commit this job itself pushes
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Regenerate the field manifest
+        run: node admin/tools/generate-manifest.mjs --if-changed
+      - name: Commit only when the field map really changed
+        run: |
+          if [ -z "$(git status --porcelain admin/manifest)" ]; then
+            echo "manifest already current"
+            exit 0
+          fi
+          git config user.name "dashboard-manifest"
+          git config user.email "dashboard-manifest@users.noreply.github.com"
+          git add admin/manifest
+          git commit -m "Regenerate dashboard manifest [skip ci]"
+          git push
