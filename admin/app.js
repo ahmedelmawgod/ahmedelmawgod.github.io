@@ -286,14 +286,18 @@ async function saveToken() {
   const value = (inp.value || '').trim();
   if (!value) { setTokenStatus('اكتب التوكن الأول.', 'err'); return; }
   if (!/^[A-Za-z0-9_\-]{20,}$/.test(value)) { setTokenStatus('الشكل مش شكل توكن جيت هاب.', 'err'); return; }
-  Store.token.set(value);
   inp.value = '';
-  GH.setToken(value);
   setTokenStatus('بنختبر التوكن…', 'info');
-  const res = await checkToken();
+  // A token is only stored once GitHub has accepted it: a bad paste must not
+  // sit in localStorage pretending to be a working credential.
+  const res = await checkToken(value);
   if (res.ok) {
+    Store.token.set(value);
+    GH.setToken(value);
     toast('التوكن شغال');
     go('list');
+  } else {
+    GH.setToken(Store.token.get() || null);
   }
 }
 
@@ -310,9 +314,10 @@ function forgetToken() {
   renderSetup();
 }
 
-async function checkToken() {
-  if (!Store.token.has()) return { ok: false, reason: 'none' };
-  GH.setToken(Store.token.get());
+async function checkToken(value) {
+  const t = value || Store.token.get();
+  if (!t) return { ok: false, reason: 'none' };
+  GH.setToken(t);
   try {
     const repo = await GH.getRepo(REPO);
     if (repo.permissions && repo.permissions.push === false) {
