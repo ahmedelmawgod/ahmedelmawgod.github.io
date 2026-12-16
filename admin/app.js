@@ -957,7 +957,8 @@ function paintBar() {
   const bar = $('#bar');
   if (!bar) return;
   const page = state.page;
-  bar.replaceChildren(el('button', { class: 'btn sm only-phone', type: 'button', id: 'back', onclick: showList }, '→ الصفحات'));
+  bar.replaceChildren();
+  if (page) bar.append(el('button', { class: 'btn sm only-phone', type: 'button', id: 'back', onclick: showList }, '→ الصفحات'));
   bar.append(el('div', { class: 'bartitle', dir: 'auto', text: page ? (page.h1 || page.title || page.url) : 'موقعي' }));
   if (page) {
     bar.append(el('a', { class: 'btn sm only-wide', href: ORIGIN + page.url, target: '_blank', rel: 'noopener' }, 'افتح الصفحة'));
