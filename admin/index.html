@@ -10,31 +10,22 @@
 </head>
 <body>
 <a class="skip" href="#view">تخطي إلى المحتوى</a>
-<header class="topbar">
-  <div class="topbar-in">
-    <div class="brand">
-      <span class="dot" aria-hidden="true"></span>
-      <span>لوحة تعديل الموقع</span>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="sidehead"><span class="dot" aria-hidden="true"></span><b>موقعي</b></div>
+    <div class="sidesearch">
+      <input id="q" type="search" placeholder="دوّر على صفحة…" aria-label="بحث في الصفحات" autocomplete="off">
     </div>
-    <div class="topbar-actions">
-      <button type="button" class="btn ghost sm" id="nav-list">كل الصفحات</button>
-      <button type="button" class="btn ghost sm" id="nav-history">آخر النشرات</button>
-      <button type="button" class="btn ghost sm" id="nav-help">إيه اللي مش موجود</button>
-      <button type="button" class="btn ghost sm" id="nav-token">التوكن</button>
-    </div>
+    <nav id="nav" class="nav"></nav>
+    <div class="sidefoot" id="side-foot"></div>
+  </aside>
+  <div class="main">
+    <header class="bar" id="bar"></header>
+    <main id="view" tabindex="-1"></main>
   </div>
-</header>
-
-<div id="banner" class="banner" hidden></div>
-
-<main id="view" tabindex="-1"></main>
-
+</div>
+<div id="adv" class="adv" hidden></div>
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-
-<footer class="foot">
-  <span>الصفحة دي بتكتب في المستودع مباشرة. مفيش توكن ولا بيانات شخصية محفوظة في الملفات.</span>
-</footer>
-
 <script type="module" src="app.js"></script>
 </body>
 </html>
