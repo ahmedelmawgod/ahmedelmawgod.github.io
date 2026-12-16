@@ -133,6 +133,13 @@ async function ghGet(path, ref) {
 
 function cacheKey(k) { return 'v1:' + k; }
 
+// A page's field map is only valid for the manifest generation that produced it,
+// so the cache key carries the generator's commit: regenerating the manifest
+// retires every cached page map at once.
+function pageCacheKey(id) {
+  return cacheKey('page:' + id + '@' + (state.index ? state.index.commit : ''));
+}
+
 async function loadIndex(force = false) {
   if (!force) {
     const c = Store.cache.get(cacheKey('index'));
@@ -147,17 +154,17 @@ async function loadIndex(force = false) {
 
 async function loadPageManifest(pageId, force = false) {
   if (!force) {
-    const c = Store.cache.get(cacheKey('page:' + pageId));
+    const c = Store.cache.get(pageCacheKey(pageId));
     if (c && c.fields) return c;
   }
   const file = await ghGet(ADMIN_PREFIX + 'manifest/pages/' + pageId + '.json');
   const page = JSON.parse(F.dec(file.bytes));
-  Store.cache.set(cacheKey('page:' + pageId), page);
+  Store.cache.set(pageCacheKey(pageId), page);
   return page;
 }
 
 function cachePage(page) {
-  Store.cache.set(cacheKey('page:' + page.id), page);
+  Store.cache.set(pageCacheKey(page.id), page);
 }
 
 /** Re-read a page from the repo and rebuild its field map from the live bytes.
