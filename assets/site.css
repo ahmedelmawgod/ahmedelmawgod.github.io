@@ -680,3 +680,18 @@ section.alt .tag{background:var(--paper)}
    on smaller screens, where the button is out of the way. */
 @media (min-width:1101px){.nav a.nav-cv{display:none}}
 @media (max-width:1100px){.head-actions .cv-btn.head{display:none}}
+
+/* Articles hub (EN + AR): each entry shows the article's cover beside its title
+   and description. The thumbnail keeps the cover's 1200x630 ratio, and width and
+   height are set in the markup, so the list does not shift while images load. */
+.related ul.art-list{grid-template-columns:1fr;gap:0}
+.related ul.art-list li a{display:grid;grid-template-columns:236px minmax(0,1fr);gap:26px;align-items:center;padding:22px 0}
+.related ul.art-list .art-thumb{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px;background:var(--mist)}
+.related ul.art-list .art-title{display:block;font-weight:600;font-size:19px;line-height:1.35;color:var(--navy);margin:0}
+.related ul.art-list .art-desc{display:block;font-weight:400;font-size:15px;line-height:1.55;color:var(--muted);margin-top:6px}
+.related ul.art-list li a:hover .art-title{color:var(--blue)}
+@media (max-width:700px){
+  .related ul.art-list li a{grid-template-columns:1fr;gap:12px;padding:18px 0}
+  .related ul.art-list .art-title{font-size:18px}
+  .related ul.art-list .art-desc{font-size:15px;line-height:1.5;margin-top:4px}
+}
