@@ -697,10 +697,13 @@ section.alt .tag{background:var(--paper)}
 }
 
 /* Brand mark: new logo art (2026-12-18) */
-.brand-logo{display:block;height:48px;width:auto;max-width:100%;align-self:flex-start}
+.brand{display:grid;grid-template-columns:auto auto;column-gap:10px;row-gap:4px;align-items:center;flex:0 0 auto}
+.brand-mark{grid-column:1;grid-row:1/3;display:block;height:36px;width:auto;align-self:center}
+.brand-name{grid-column:2;grid-row:1}
+.brand-role{grid-column:2;grid-row:2}
 .foot-name{line-height:0}
 .foot-name a{display:inline-block;line-height:0}
-.foot-logo-plate{display:inline-block;background:#fff;border-radius:10px;padding:12px 16px;line-height:0}
-.foot-logo{display:block;height:44px;width:auto}
-@media (max-width:1100px){.brand-logo{height:38px}}
-@media (max-width:640px){.foot-logo{height:36px}}
+.foot-logo{display:block;height:90px;width:auto}
+@media (max-width:640px){.brand-mark{height:32px;grid-row:1}.foot-logo{height:76px}}
+@media (max-width:359px){.brand-mark{display:none}}
+@media print{.brand{display:block}.brand-mark{display:none}}
