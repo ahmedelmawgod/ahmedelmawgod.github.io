@@ -695,3 +695,12 @@ section.alt .tag{background:var(--paper)}
   .related ul.art-list .art-title{font-size:18px}
   .related ul.art-list .art-desc{font-size:15px;line-height:1.5;margin-top:4px}
 }
+
+/* Brand mark: new logo art (2026-12-18) */
+.brand-logo{display:block;height:48px;width:auto;max-width:100%;align-self:flex-start}
+.foot-name{line-height:0}
+.foot-name a{display:inline-block;line-height:0}
+.foot-logo-plate{display:inline-block;background:#fff;border-radius:10px;padding:12px 16px;line-height:0}
+.foot-logo{display:block;height:44px;width:auto}
+@media (max-width:1100px){.brand-logo{height:38px}}
+@media (max-width:640px){.foot-logo{height:36px}}
