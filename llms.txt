@@ -68,6 +68,7 @@
 - [ملف نشاط معلّق في جوجل: الأسباب وطريقة الاستعادة](https://ahmedelmawgod.github.io/ar/articles/google-business-profile-suspended/)
 - [صفحات المنتجات غير المفهرسة: التشخيص وترتيب الإصلاح](https://ahmedelmawgod.github.io/ar/articles/product-pages-not-indexed/)
 - [SEO متجر سلة: إزاي توزّع الكلمات على المنتجات والتصنيفات](https://ahmedelmawgod.github.io/ar/articles/salla-seo-keywords/)
+- [SEO شوبيفاي: إيه اللي المنصة بتظبطه، وإيه اللي بتسيبه مكسور](https://ahmedelmawgod.github.io/ar/articles/shopify-seo/)
 - [سيو المدارس: كيف تظهر مدرستك في جوجل قبل موسم القبول](https://ahmedelmawgod.github.io/ar/articles/school-seo/)
 - [نبذة عني](https://ahmedelmawgod.github.io/ar/about/)
 - [السيرة الذاتية](https://ahmedelmawgod.github.io/ar/cv/)
