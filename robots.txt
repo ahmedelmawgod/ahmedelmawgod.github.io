@@ -1,6 +1,10 @@
 # robots.txt for https://ahmedelmawgod.github.io/
 User-agent: *
 Allow: /
-Disallow: /admin/
+
+# /admin/ is deliberately NOT disallowed here. The page carries
+# <meta name="robots" content="noindex, nofollow">, and a Disallow would stop
+# crawlers before they ever read that noindex, leaving the URL eligible to
+# appear in results with no way to remove it.
 
 Sitemap: https://ahmedelmawgod.github.io/sitemap.xml
