@@ -529,6 +529,13 @@ section.alt .tag{background:var(--paper)}
 .tier .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
 @media (max-width:640px){.tiers{grid-template-columns:1fr}.tier .amount{font-size:28px}}
 
+/* Free three-problem check: the lead block above the paid tiers */
+.lead-check{margin:0 0 32px}
+.lead-check-actions{display:flex;flex-wrap:wrap;gap:12px;margin:2px 0 0}
+.lead-check-actions .btn{flex:1 1 auto;text-align:center;margin:0}
+.lead-check-actions .btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.lead-check-actions .btn.primary:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+
 /* case-study pages: static sidebar list is redundant on phones */
 @media(max-width:640px){.side.case-side{display:none}}
 
