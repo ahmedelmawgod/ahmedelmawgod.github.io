@@ -117,6 +117,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/services/technical-seo/"/>
   </url>
   <url>
+    <loc>https://ahmedelmawgod.github.io/services/geo/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/services/geo/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/services/geo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/services/geo/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/services/geo/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/services/geo/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/services/geo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/services/geo/"/>
+  </url>
+  <url>
     <loc>https://ahmedelmawgod.github.io/services/ecommerce-seo/</loc>
     <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/services/ecommerce-seo/"/>
