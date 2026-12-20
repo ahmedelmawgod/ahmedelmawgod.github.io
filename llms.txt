@@ -8,6 +8,7 @@
 - [Technical SEO](https://ahmedelmawgod.github.io/services/technical-seo/)
 - [eCommerce SEO](https://ahmedelmawgod.github.io/services/ecommerce-seo/)
 - [Local SEO](https://ahmedelmawgod.github.io/services/local-seo/)
+- [GEO (AI search)](https://ahmedelmawgod.github.io/services/geo/)
 - [Paid site audit](https://ahmedelmawgod.github.io/audit/)
 
 ## Case studies
@@ -52,6 +53,7 @@
 - [السيو التقني](https://ahmedelmawgod.github.io/ar/services/technical-seo/)
 - [سيو المتاجر الإلكترونية](https://ahmedelmawgod.github.io/ar/services/ecommerce-seo/)
 - [السيو المحلي](https://ahmedelmawgod.github.io/ar/services/local-seo/)
+- [GEO (بحث الذكاء الاصطناعي)](https://ahmedelmawgod.github.io/ar/services/geo/)
 - [سيو القاهرة](https://ahmedelmawgod.github.io/ar/seo-cairo/)
 - [سيو الرياض](https://ahmedelmawgod.github.io/ar/seo-riyadh/)
 - [سعر السيو في مصر](https://ahmedelmawgod.github.io/ar/seo-pricing/)
