@@ -17,17 +17,7 @@
 - [Rabeh](https://ahmedelmawgod.github.io/case-studies/rabeh/)
 - [Professors Dental Clinic](https://ahmedelmawgod.github.io/case-studies/professors-dental-clinic/)
 - [Esterad case study](https://ahmedelmawgod.github.io/case-studies/esterad/)
-- [Rakiza case study](https://ahmedelmawgod.github.io/case-studies/rakiza/)
-- [KAZA Stores case study](https://ahmedelmawgod.github.io/case-studies/kaza-stores/)
-- [Max Gym case study](https://ahmedelmawgod.github.io/case-studies/max-gym/)
-- [Learning Oasis International School case study](https://ahmedelmawgod.github.io/case-studies/learning-oasis/)
-- [SNS case study](https://ahmedelmawgod.github.io/case-studies/sns/)
 - [دراسة حالة استيراد (AR)](https://ahmedelmawgod.github.io/ar/case-studies/esterad/)
-- [دراسة حالة ركيزة (AR)](https://ahmedelmawgod.github.io/ar/case-studies/rakiza/)
-- [دراسة حالة كذا ستورز (AR)](https://ahmedelmawgod.github.io/ar/case-studies/kaza-stores/)
-- [دراسة حالة ماكس جيم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/max-gym/)
-- [دراسة حالة مدرسة واحة العلم (AR)](https://ahmedelmawgod.github.io/ar/case-studies/learning-oasis/)
-- [دراسة حالة شوب نو سيب (AR)](https://ahmedelmawgod.github.io/ar/case-studies/sns/)
 
 ## Articles
 
