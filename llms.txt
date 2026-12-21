@@ -10,6 +10,7 @@
 - [Local SEO](https://ahmedelmawgod.github.io/services/local-seo/)
 - [GEO (AI search)](https://ahmedelmawgod.github.io/services/geo/)
 - [Paid site audit](https://ahmedelmawgod.github.io/audit/)
+- [FAQ: prices, timelines, results](https://ahmedelmawgod.github.io/faq/)
 
 ## Case studies
 
@@ -48,6 +49,7 @@
 - [سيو الرياض](https://ahmedelmawgod.github.io/ar/seo-riyadh/)
 - [سعر السيو في مصر](https://ahmedelmawgod.github.io/ar/seo-pricing/)
 - [فحص موقع مدفوع](https://ahmedelmawgod.github.io/ar/audit/)
+- [الأسئلة الشائعة: السعر والمدة والنتائج](https://ahmedelmawgod.github.io/ar/faq/)
 - [دراسات الحالة](https://ahmedelmawgod.github.io/ar/case-studies/)
 - [دراسة حالة رابح](https://ahmedelmawgod.github.io/ar/case-studies/rabeh/)
 - [دراسة عيادة Professors](https://ahmedelmawgod.github.io/ar/case-studies/professors-dental-clinic/)
