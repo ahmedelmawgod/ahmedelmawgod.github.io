@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shopify SEO: what Shopify handles and what it leaves broken | Ahmed Abd-Elmawgoud</title>
+<meta name="description" content="Shopify sets the canonical and the sitemap by itself. What stays broken: tag pages, products split by colour, descriptions that are not in the HTML, and apps that add noindex.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ahmedelmawgod.github.io/articles/shopify-seo/">
+<link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/shopify-seo/">
+<link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/shopify-seo/">
+<link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/shopify-seo/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ahmed Abd-Elmawgoud">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://ahmedelmawgod.github.io/articles/shopify-seo/">
+<meta property="og:title" content="Shopify SEO: what the platform handles, and what it leaves broken">
+<meta property="og:description" content="The failures specific to Shopify: tag pages, variants, themes, apps, and how the keyword map turns into collections.">
+<meta property="og:image" content="https://ahmedelmawgod.github.io/assets/img/shopify-seo-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Title card for the guide Shopify SEO: what the platform handles, and what it leaves broken, by Ahmed Abd-Elmawgoud.">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shopify SEO: what the platform handles, and what it leaves broken">
+<meta name="twitter:description" content="The failures specific to Shopify: tag pages, variants, themes, apps, and how the keyword map turns into collections.">
+<meta name="twitter:image" content="https://ahmedelmawgod.github.io/assets/img/shopify-seo-en.png">
+<meta name="twitter:image:alt" content="Title card for the guide Shopify SEO: what the platform handles, and what it leaves broken, by Ahmed Abd-Elmawgoud.">
+<meta name="theme-color" content="#051C2C">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=c0fc88df">
+<link rel="stylesheet" href="/assets/lang.css?v=f5dce031">
+<style>
+.article-cta{margin:34px 0}
+.article-cta .btn{background:var(--navy);border:1px solid var(--navy);color:#fff;font-weight:600;padding:12px 24px}
+.article-cta .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://ahmedelmawgod.github.io/articles/shopify-seo/#article","headline":"Shopify SEO: what the platform handles, and what it leaves broken","description":"Shopify sets canonical, sitemap and robots by itself. What stays broken: tag pages, products split by colour, product descriptions that are not in the HTML, and apps that add noindex. Diagnosis and fix in order.","inLanguage":"en","image":"https://ahmedelmawgod.github.io/assets/img/shopify-seo-en.png","datePublished":"2026-12-18","dateModified":"2026-12-23","author":{"@id":"https://ahmedelmawgod.github.io/#person"},"publisher":{"@id":"https://ahmedelmawgod.github.io/#organization"},"mainEntityOfPage":"https://ahmedelmawgod.github.io/articles/shopify-seo/","about":[{"@type":"Thing","name":"Shopify SEO"},{"@type":"Thing","name":"Shopify collections"},{"@type":"Thing","name":"Shopify tag pages"}],"isPartOf":{"@id":"https://ahmedelmawgod.github.io/#website"}},{"@type":"Person","@id":"https://ahmedelmawgod.github.io/#person","name":"Ahmed Abd-Elmawgoud","url":"https://ahmedelmawgod.github.io/","jobTitle":"SEO Specialist","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"email":"mailto:ahmedelmawgod@gmail.com","telephone":"+201146441648","knowsLanguage":["ar","en"],"sameAs":["https://www.linkedin.com/in/ahmedelmawgod/","https://github.com/ahmedelmawgod","https://himalayas.app/@ahmedabd-elmawgoud","https://dev.to/ahmedelmawgod","https://medium.com/@ahmedelmawgod","https://substack.com/@ahmedabdelmawgoud3","https://www.pinterest.com/elmawgodai/","https://wuzzuf.net/me/Ahmed-abdelmawgod-ceefeee315","https://writeupcafe.com/author/ahmedabdelmawgoudahmed_elmawgo"],"alternateName":["أحمد عبد الموجود","Ahmed Elmawgoud"]},{"@type":"Organization","@id":"https://ahmedelmawgod.github.io/#organization","name":"Ahmed Abd-Elmawgoud","alternateName":["Ahmed Elmawgoud","أحمد عبد الموجود"],"url":"https://ahmedelmawgod.github.io/","logo":{"@type":"ImageObject","url":"https://ahmedelmawgod.github.io/icon-512.png","width":512,"height":512},"image":"https://ahmedelmawgod.github.io/icon-512.png","email":"mailto:ahmedelmawgod@gmail.com","telephone":"+201146441648","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/ahmedelmawgod/"],"founder":{"@id":"https://ahmedelmawgod.github.io/#person"}},{"@type":"WebSite","@id":"https://ahmedelmawgod.github.io/#website","url":"https://ahmedelmawgod.github.io/","name":"Ahmed Abd-Elmawgoud","alternateName":["Ahmed Abd-Elmawgoud SEO","Ahmed Elmawgoud","ahmedelmawgod"],"inLanguage":"en","publisher":{"@id":"https://ahmedelmawgod.github.io/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmedelmawgod.github.io/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://ahmedelmawgod.github.io/articles/"},{"@type":"ListItem","position":3,"name":"Shopify SEO","item":"https://ahmedelmawgod.github.io/articles/shopify-seo/"}]}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is Shopify good for SEO with no work at all?","acceptedAnswer":{"@type":"Answer","text":"The basics are set: canonical, sitemap, robots and product schema. What is not set is the content: nobody writes your collection title and description, nobody blocks tag pages, and nobody reviews the apps. That is work, not settings."}},{"@type":"Question","name":"Should I noindex every tag page?","acceptedAnswer":{"@type":"Answer","text":"No. A tag with demand becomes a real collection, an internal tag gets a noindex, and one that already redirects is left alone. Noindex on everything removes pages that may be your nearest opportunity."}},{"@type":"Question","name":"Should I make a collection for every keyword?","acceptedAnswer":{"@type":"Answer","text":"Every keyword needs its own intent, and six or seven different products. A keyword without enough products belongs in an article or a page, not an empty collection."}},{"@type":"Question","name":"How do I know an app broke the page?","acceptedAnswer":{"@type":"Answer","text":"Open the page view-source and look for noindex and canonical. If the theme is clean and the page has noindex, it is an app. Compare a normal product page with the broken one, disable the suspected app, and test again."}}]}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/img/mark-ahmed-elmawgoud.svg" alt="" width="512" height="512" fetchpriority="high"><span class="brand-name">Ahmed Abd-Elmawgoud</span><span class="brand-role">SEO Specialist, Cairo, Egypt</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <div class="head-right">
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/#results">Results</a>
+        <a href="/case-studies/">Case studies</a>
+        <a href="/services/">Services</a>
+        <a href="/about/">About</a>
+        <a href="/cv/">CV</a>
+        <a href="/articles/" class="active" aria-current="page">Articles</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-actions">
+        <a class="audit-cta" href="/audit/">Paid audit</a>
+        <a class="lang-pill" href="/ar/articles/shopify-seo/" hreflang="ar" lang="ar">العربية</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/articles/">Articles</a></li><li aria-current="page">Shopify SEO</li></ol></nav>
+      <h1>Shopify SEO: what the platform handles, and what it leaves broken</h1>
+      <p class="source"><a href="/about/">By Ahmed Abd-Elmawgoud</a> &middot; Published December 18, 2026</p>
+      <p class="lede">Every Shopify SEO checklist in Arabic tells you the same thing: fix the duplicate URLs and set the canonical. Shopify already does both. What stays broken in the stores I audit is something else: tag pages that duplicate the collections, a product split into one product per colour, a product description that is not in the HTML, and a single app that returns the whole store as noindex.</p>
+      <p class="answer"><strong>Quick answer:</strong> Shopify sets the basics: canonical, sitemap, robots, product schema. The failures come from the store's own choices: a collection for every tag, a product for every colour, a theme that keeps the description out of the HTML, and an app that blocks indexing. The order is collections first, then tags, then the theme, then the apps.</p>
+    </div>
+  </div>
+
+  <div style="background:#fff;border-block-end:1px solid #D5DADD">
+    <div class="wrap" style="padding-top:26px;padding-bottom:26px">
+      <figure style="margin:0">
+        <img src="/assets/img/shopify-seo-en.webp" width="1200" height="630" alt="Title card for the guide Shopify SEO: what the platform handles, and what it leaves broken, by Ahmed Abd-Elmawgoud." decoding="async" style="display:block;width:100%;max-width:760px;height:auto;margin-inline:auto;border-radius:14px;box-shadow:0 12px 34px rgba(5,28,44,.14)">
+      </figure>
+    </div>
+  </div>
+
+  <section class="article-content">
+    <div class="wrap">
+      <div class="layout">
+        <aside class="side">
+          <div class="sticky">
+            <h2 class="toc-heading-static">On this page</h2>
+            <button class="toc-toggle" type="button" aria-expanded="false" aria-controls="article-toc">
+              <span>On this page</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18l6-6-6-6"></path></svg>
+            </button>
+            <ul id="article-toc" class="toc-list" hidden>
+              <li><a href="#what">What Shopify already handles</a></li>
+              <li><a href="#tags">Tag pages</a></li>
+              <li><a href="#variants">Variants</a></li>
+              <li><a href="#collections">Collections are not categories</a></li>
+              <li><a href="#templates">Themes and the HTML</a></li>
+              <li><a href="#apps">Apps and noindex</a></li>
+              <li><a href="#map">The keyword map</a></li>
+              <li><a href="#measure">Measurement</a></li>
+              <li><a href="#plan">A two-week plan</a></li>
+              <li><a href="#mistakes">Mistakes that waste the work</a></li>
+            </ul>
+            
+          </div>
+        </aside>
+
+        <div class="prose">
+<h2 id="what">What Shopify already handles: do not spend time there</h2>
+          <p>Before you change anything, know what the platform does on its own. Shopify puts a canonical on every page, generates sitemap.xml and robots.txt, and the official themes output product schema with the title and description. And if the sitemap itself comes back broken or empty in Search Console, <a href="/articles/sitemap/">diagnosing the sitemap file step by step</a> starts from the file itself.</p>
+          <p>I tested these on live Shopify stores before writing this, and the result was:</p>
+          <ul>
+<li>A product opened from inside a collection (/collections/{collection}/products/{product}) has a canonical pointing at /products/{product}, and in some stores that URL 301s straight away.</li>
+<li>A variant URL (?variant=) has a canonical that goes back to the product page without the variant.</li>
+<li>Filters and sort (?filter and ?sort_by) have a canonical that goes back to the clean collection.</li>
+<li>A pagination page (?page=2) has a canonical pointing at itself, which is correct, and it should not be noindexed.</li>
+</ul>
+          <p>Shopify's default robots.txt already blocks sorting, combining two filters, and theme preview links. So if the checklist you are reading tells you to do those things, you are fixing something that is already fixed.</p>
+          <p>What stays broken is what the platform cannot see: you name the collection, you add the tags, you choose the theme and the apps. Every section below is that work.</p>
+
+          <h2 id="tags">Tag pages: where the crawl leaks most</h2>
+          <p>A tag in Shopify has its own URL inside the collection: /collections/all/{tag}. That URL is not part of the page, it is a full page: it returns 200, it draws a product grid, its canonical points at itself, and nothing noindexes it. I checked this on a live Shopify store: /collections/all/merch returned a full page and its canonical was the same URL.</p>
+          <p>A tag that no product uses is redirected by Shopify to the collection without the tag. I tried a tag that does not exist and was sent back to /collections/all. That test splits the list for you quickly: a tag that opens a page is a page, and a tag that redirects is not a problem at all.</p>
+          <p>The result is that each of your collections can have ten pages showing the same products in the same order, with one line of difference. Google crawls them, sometimes indexes them, and while that happens the real collection page is competing with copies of itself.</p>
+          <p>And these pages multiply faster than you expect: one tag creates a URL inside every collection that has a tagged product, plus another inside /collections/all. Ten collections using the same tag means eleven pages with the same products. All of them are generated from the tags field on the product page, with nobody intending it.</p>
+          <p>Pull the list before you decide: in Search Console open Pages and filter on the word tag in the URL, or export them with a crawler. Do not sit testing a hundred collections one at a time.</p>
+          <p>The fix is not a noindex on everything. Split them three ways:</p>
+          <ul>
+<li>A tag with real demand, like &ldquo;men&rsquo;s perfume&rdquo;: turn it into a real collection with a title, a description, a URL and internal links. That is what takes the keyword, not the tag page.</li>
+<li>An internal tag, like a batch name, an old season or a supplier code: noindex from the theme. In Liquid that is a condition on current_tags inside the collection template.</li>
+<li>A tag that already redirects: leave it, there is nothing to do.</li>
+</ul>
+          <p>And note that noindex on tags is not noindex on collections. One wrong condition removes your real collection from search. After any theme change, open a normal collection and confirm it is still indexed.</p>
+
+          <h2 id="variants">Variants: when it is another product and when it is the same page</h2>
+          <p>The variant URL itself is not the problem. ?variant=123 has a canonical that goes back to the product page without the variant, so Google will not index that copy. The problem is the decision made before it.</p>
+          <p>When you create a separate product for every colour, you get six products with the same description and almost the same images, and six pages competing for &ldquo;men&rsquo;s shirt&rdquo;. This is not a rare case: in the product feeds of large Shopify stores you find the same model registered as separate products with names like -mist and -jet-black.</p>
+          <p>The rule: if the difference is colour or size, it is one product with variants. If the difference is material, use, or a different price band, it is two products, each with its own text.</p>
+          <p>And one detail gets forgotten: internal links. If you link from an article or a menu to a URL with ?variant=, you are sending page strength to a URL that tells Google &ldquo;I am not the page&rdquo;. Keep every link on /products/{product}.</p>
+          <p>The case that gets confusing: a variant removed from the product. The old variant URL returns a not-found page, and the product itself still works. Do nothing with that URL, but make sure your internal links do not point at it.</p>
+          <p>And a product you stopped selling: do not leave its URL returning 404. Redirect it 301 to the nearest collection from Online Store &rarr; Navigation &rarr; URL Redirects.</p>
+
+          <h2 id="collections">Collections are not categories: the keyword map changes</h2>
+          <p>In Salla and WooCommerce you have a category tree, and the URL inherits the tree. Shopify is not like that: collections, tags and menus, and every collection has a flat URL, /collections/{collection}. There is no parent in the path.</p>
+          <p>So a keyword map built on &ldquo;category &rarr; subcategory&rdquo; does not move across as it is. In Shopify the hierarchy is built in the menu, the breadcrumb and the internal links, not in the URL.</p>
+          <p>Two results on the ground:</p>
+          <ul>
+<li>A sub-collection is an independent collection with its own URL, and each one has its own keyword, title and description.</li>
+<li>/collections/all is a real collection and appears in the sitemap like any other. If you leave it as it is, it becomes a page showing every product you sell, competing with your main collection for the same words. Give it a role: a general browse page, a noindex, or let it be the page that receives a very broad term.</li>
+</ul>
+          <p>Automatic collections are generated from a condition: tag, price or vendor. A broad condition produces near-empty collections nobody meant to create. Review them before you count them as SEO pages.</p>
+          <p>And one practical thing about URLs: keep the collection handle in Latin characters. Shopify accepts Arabic, but the URL then shows in results and reports in a form nobody can read, and it sometimes breaks when someone copies it.</p>
+          <p>If you need the hierarchy in the URL itself, there are sub-collection apps that create paths, but before you add an app ask: does this path change anything? Google reads the hierarchy from the menu and the breadcrumb well enough.</p>
+          <p>The practical limit: a collection needs six or seven genuinely different products. Below that, write an article or a page instead of a collection, because a collection with two products will not rank for a term with competition.</p>
+
+          <h2 id="templates">Themes: when the content is not in the HTML</h2>
+          <p>Shopify builds the page from the theme, and the theme can keep text out of the HTML and draw it with JavaScript. A product description inside a tab is the most famous example, and the most common reason a product page does not rank.</p>
+          <p>The test is one line: replace yourstore.com with your store, {product} with the product handle, and the sentence with a sentence from your own description.</p>
+          <p><code style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:#EDF1F4;padding:.1em .38em;border-radius:4px">curl -s https://yourstore.com/products/{product} | grep -o "a sentence from your description"</code></p>
+          <p>If the sentence is not there, the description is not on the page Google reads.</p>
+          <p>Other things that repeat across Shopify themes:</p>
+          <ul>
+<li>The collection description sits under the product grid or inside an accordion, and in some themes it does not show on the second page at all.</li>
+<li>Infinite scroll removes the links to the pages after it, so old products cannot be reached by the crawl.</li>
+<li>Two H1s on the same page: one from the theme and one from a section.</li>
+<li>The page title takes the store name automatically, eating into the sixty characters you have.</li>
+<li>Images with no alt text. Shopify does not write it for you, and nobody else does either.</li>
+</ul>
+          <p>Speed is part of the same problem: the hero image and the first row of product images are what decide the loading experience. If the theme loads a large image before it paints the title, that shows in the measurement, and it is not fixed from the settings, it is fixed in the theme.</p>
+          <p>And if you cannot fix the theme, the fastest solution: the product description in a plain text block, the detailed description in a section below it, and not inside a tabs app.</p>
+
+          <h2 id="apps">Apps that add noindex without telling you</h2>
+          <p>Apps are the fastest way to break a Shopify store without touching code. The types that do it:</p>
+          <ul>
+<li>A &ldquo;coming soon&rdquo;, age-gate or hide-price app: it puts noindex on the store or on the products, and it is forgotten for months.</li>
+<li>A page builder that makes a landing page with the same content as the home page and leaves both of them indexed.</li>
+<li>A currency or language app that creates copies of the pages without hreflang, so you now have two versions in the same language.</li>
+<li>A reviews app that puts the content in an iframe, so the ratings are neither on the page nor in the schema.</li>
+</ul>
+          <p>Diagnosis: in Search Console open Pages and look for &ldquo;Excluded by noindex tag&rdquo;, and see whether product or collection URLs are in there. If they are, open the page view-source, look for noindex, and compare the canonical with the URL you opened. If the theme is clean, an app wrote it.</p>
+          <p>And the rule: for every app you add, ask whether it writes anything in the head. And when you disable an app, open the pages it was responsible for and confirm they came back to normal. Product pages that are not indexed have a longer diagnosis in <a href="/articles/product-pages-not-indexed/">an article of their own</a>.</p>
+
+          <h2 id="map">The keyword map on collections</h2>
+          <p>Now the real work: every keyword gets one page, and in Shopify that page is a collection, a product or an article. The table has six columns: the URL, the page type, the primary keyword, the close keywords, the intent, and the number of products.</p>
+          <p>A perfume store as an example:</p>
+          <ul>
+<li>/collections/perfumes &larr; &ldquo;perfumes&rdquo;: browse intent, 40 products.</li>
+<li>/collections/mens-perfumes &larr; &ldquo;men&rsquo;s perfume&rdquo;: purchase intent, 18 products.</li>
+<li>/collections/oud &larr; &ldquo;oud perfume&rdquo;: purchase intent, 9 products.</li>
+<li>/products/oud-cambodi-50ml &larr; &ldquo;Cambodian oud perfume 50 ml&rdquo;: a specific purchase.</li>
+<li>/blogs/news/perfume-longevity &larr; &ldquo;how to make perfume last all day&rdquo;: a question before buying.</li>
+</ul>
+          <p>And if you have a hundred collections, do not start with the one you like. Order them by two things: the impressions each collection gets now in Search Console, and its value in sales. The collection that shows for a hundred queries and takes no clicks is your nearest opportunity. And the collection with no impressions and no sales is not an optimisation decision, it is a merge or noindex decision.</p>
+          <p>Watch for the tag that will catch you: if you have a men tag on the men&rsquo;s products, there will be a /collections/all/men showing the same products as the men&rsquo;s collection. That is the page that becomes a collection or gets a noindex, not one you leave alone.</p>
+          <p>And the links complete the map: from every article to the collection with the products, from the collection to the article that answers the buying question, from the product to the parent collection. In Shopify the breadcrumb is part of the theme, so turn it on, because it makes up for the tree that is missing from the URL.</p>
+
+          <h2 id="measure">How to know the work landed</h2>
+          <p>In Search Console, three exclusion reasons belong to Shopify:</p>
+          <ul>
+<li>&ldquo;Excluded by noindex tag&rdquo; on product pages: an app.</li>
+<li>&ldquo;Duplicate, Google chose different canonical&rdquo; on URLs with ?variant= or ?filter=: internal links pointing at dirty URLs.</li>
+<li>&ldquo;Crawled - currently not indexed&rdquo; on tag pages: the page was crawled and has nothing worth keeping.</li>
+</ul>
+          <p>And &ldquo;Alternate page with proper canonical tag&rdquo; is not a problem, it is Shopify working correctly. Do not spend time on it.</p>
+          <p>In Crawl stats, compare the number of pages Google crawled in the month with your real page count. If the gap is large, tags and filters are the cause in most cases, and that is what you remove in the second week.</p>
+          <p>The metric that matters: impressions for the exact keyword after 14 days and after 21 days. If the keyword is still at zero, the problem is the page itself (the title, the content, or the collection being empty), not the links.</p>
+          <p>Numbers from real work: at an electronics store in Egypt, keyword mapping and one search per page raised clicks 689% and average position from 13.9 to 7.6 in three months. At another store in Egypt, titles, descriptions and less wasted crawl raised the click-through rate from 0.7% to 1.0%, which is 43% more clicks from the same impressions.</p>
+
+          <h2 id="plan">A two-week plan</h2>
+          <p>Week one: list every tag URL that opens a page, and split them three ways. Build the mapping table and give every collection its keyword. Run the description test on five products and five collections. Do not edit a single page this week.</p>
+          <p>Week two: start with the collections (title, description, text above the products, and empty collections removed). Then the tags (noindex for the internal ones, a real collection for the ones with demand). Then the theme (the description in the HTML, pagination with real links). Then the apps, one at a time, with a week of monitoring each.</p>
+          <p>And do not change fifty pages in a day. If everything changed at once, you will not know what worked.</p>
+
+          <h2 id="mistakes">Mistakes that waste the work</h2>
+          <ul>
+<li>Fixing the canonical, which the platform already sets.</li>
+<li>Noindex on pagination pages that are working correctly.</li>
+<li>Noindex on every tag when one of them has a keyword with real demand.</li>
+<li>A separate product for every colour.</li>
+<li>A collection named exactly like a product.</li>
+<li>Leaving /collections/all to compete with your main collection.</li>
+<li>Assuming every SEO app improves SEO when it is writing noindex.</li>
+</ul>
+        </div>
+      </div>
+    <h2>Questions people ask</h2>
+<div class="faq">
+<details><summary>Is Shopify good for SEO with no work at all?</summary><p>The basics are set: canonical, sitemap, robots and product schema. What is not set is the content: nobody writes your collection title and description, nobody blocks tag pages, and nobody reviews the apps. That is work, not settings.</p></details>
+<details><summary>Should I noindex every tag page?</summary><p>No. A tag with demand becomes a real collection, an internal tag gets a noindex, and one that already redirects is left alone. Noindex on everything removes pages that may be your nearest opportunity.</p></details>
+<details><summary>Should I make a collection for every keyword?</summary><p>Every keyword needs its own intent, and six or seven different products. A keyword without enough products belongs in an article or a page, not an empty collection.</p></details>
+<details><summary>How do I know an app broke the page?</summary><p>Open the page view-source and look for noindex and canonical. If the theme is clean and the page has noindex, it is an app. Compare a normal product page with the broken one, disable the suspected app, and test again.</p></details>
+</div>
+</div>
+  </section>
+
+  <div class="related">
+    <div class="wrap">
+      <h2>Read next</h2>
+      <ul>
+        <li><a href="/articles/salla-zid-seo/">Salla and Zid SEO<span>Platform settings, products and categories</span></a></li>
+        <li><a href="/articles/product-pages-not-indexed/">Product pages not indexed<span>When the page exists and Google ignores it</span></a></li>
+        <li><a href="/services/ecommerce-seo/">eCommerce SEO service<span>What I do on online stores</span></a></li>
+      </ul>
+    </div>
+  </div>
+
+
+  <section class="related" aria-labelledby="related-services-title">
+    <div class="wrap">
+      <h2 id="related-services-title">Related services</h2>
+      <ul>
+              <li><a href="/services/ecommerce-seo/">eCommerce SEO</a></li>
+              <li><a href="/services/technical-seo/">Technical SEO</a></li>
+              <li><a href="/case-studies/">Case studies</a></li>
+            </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <div class="foot-brand">
+        <p class="foot-name"><a href="/"><img class="foot-logo" src="/assets/img/logo-ahmed-elmawgoud-reversed.svg" onerror="this.onerror=null;this.src='/assets/img/logo-ahmed-elmawgoud-reversed.png'" alt="Ahmed Elmawgoud, SEO specialist" width="1024" height="509" loading="lazy"></a></p>
+        <p class="foot-role">Technical, eCommerce and local SEO for online stores and service brands in Egypt, Saudi Arabia and the UAE.</p>
+        <ul class="foot-contact">
+          <li><span>Email</span><a href="mailto:ahmedelmawgod@gmail.com"><bdi dir="ltr">ahmedelmawgod@gmail.com</bdi></a></li>
+          <li><span>WhatsApp</span><a href="https://wa.me/201146441648" rel="noopener"><bdi dir="ltr">+20 114 644 1648</bdi></a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ahmedelmawgod/" rel="noopener">in/ahmedelmawgod</a></li>
+        </ul>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <div class="foot-col">
+          <h2 class="foot-h">Services</h2>
+          <ul>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/ecommerce-seo/">eCommerce SEO</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/geo/">GEO (AI search)</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Work</h2>
+          <ul>
+            <li><a href="/case-studies/">Case studies</a></li>
+            <li><a href="/articles/">Articles</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Site</h2>
+          <ul>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/cv/">CV</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/audit/">Paid audit</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="/sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-legal">
+      <p>© <bdi>2026</bdi> Ahmed Abd-Elmawgoud, Cairo, Egypt</p>
+      <a class="foot-lang" href="/ar/articles/shopify-seo/" hreflang="ar" lang="ar">العربية</a>
+    </div>
+  </div>
+</footer>
+<a class="wa-fab" href="https://wa.me/201146441648?text=Hi%20Ahmed%2C%20my%20store%20is%20on%20Shopify%20and%20I%27d%20like%20you%20to%20review%20its%20structure." rel="noopener" aria-label="Talk to me on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.74 13.6L3 21l4.5-1.19A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.62 12.99l-.42-.23-2.3.61.62-2.22-.24-.43A7 7 0 0 1 12 5zm-2.6 3.2c-.2 0-.5.07-.72.35-.23.28-.86.85-.86 2.06 0 1.22.88 2.4 1 2.56.12.17 1.7 2.72 4.19 3.7 2.07.82 2.49.66 2.94.62.45-.04 1.45-.6 1.65-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.46-.28-.24-.12-1.45-.72-1.68-.8-.22-.09-.39-.13-.55.12-.16.24-.63.8-.77.96-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.42-1.34-1.66-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.75-1.82-.2-.48-.4-.41-.55-.42h-.3z"/></svg><span>WhatsApp</span>
+</a>
+  <script src="/assets/wa.js" defer></script>
+<script src="/assets/nav.js?v=38a2ff6c" defer></script>
+</body>
+</html>

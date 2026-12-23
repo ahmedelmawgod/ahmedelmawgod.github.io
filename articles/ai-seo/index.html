@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI search optimization: what works and what does not | Ahmed Abd-Elmawgoud</title>
+<meta name="description" content="Google says there are no extra requirements for AI Overviews and AI Mode. What decides whether you are quoted: an indexed page, content with numbers and limits, and coverage of the sub-questions.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ahmedelmawgod.github.io/articles/ai-seo/">
+<link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/ai-seo/">
+<link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/ai-seo/">
+<link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/ai-seo/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ahmed Abd-Elmawgoud">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://ahmedelmawgod.github.io/articles/ai-seo/">
+<meta property="og:title" content="AI search optimization: what actually moves, and what wastes your time">
+<meta property="og:description" content="Retrieval and query fan-out, the pages that get quoted, and the work that changes nothing: llms.txt, chunking and AI-only schema.">
+<meta property="og:image" content="https://ahmedelmawgod.github.io/assets/img/ai-seo-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Title card for the guide AI search optimization: what actually moves, and what wastes your time, by Ahmed Abd-Elmawgoud.">
+<meta property="article:published_time" content="2026-12-19">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI search optimization: what actually moves, and what wastes your time">
+<meta name="twitter:description" content="Retrieval and query fan-out, the pages that get quoted, and the work that changes nothing: llms.txt, chunking and AI-only schema.">
+<meta name="twitter:image" content="https://ahmedelmawgod.github.io/assets/img/ai-seo-en.png">
+<meta name="twitter:image:alt" content="Title card for the guide AI search optimization: what actually moves, and what wastes your time, by Ahmed Abd-Elmawgoud.">
+<meta name="theme-color" content="#051C2C">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=c0fc88df">
+<link rel="stylesheet" href="/assets/lang.css?v=f5dce031">
+<style>
+.article-cta{margin:34px 0}
+.article-cta .btn{background:var(--navy);border:1px solid var(--navy);color:#fff;font-weight:600;padding:12px 24px}
+.article-cta .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://ahmedelmawgod.github.io/articles/ai-seo/#article","headline":"AI search optimization: what actually moves, and what wastes your time","description":"There is no separate AI SEO. Google's features retrieve from the same search index and split the question into sub-questions. What decides being quoted: an indexed page allowed a snippet, content with experience, numbers and limits, sub-questions covered on the same page, and structured data that states the entity. What changes nothing: llms.txt, chunking, special schema and invented forum mentions.","inLanguage":"en","image":"https://ahmedelmawgod.github.io/assets/img/ai-seo-en.png","datePublished":"2026-12-19","dateModified":"2026-12-23","author":{"@id":"https://ahmedelmawgod.github.io/#person"},"publisher":{"@id":"https://ahmedelmawgod.github.io/#organization"},"mainEntityOfPage":"https://ahmedelmawgod.github.io/articles/ai-seo/","about":[{"@type":"Thing","name":"AI search optimization"},{"@type":"Thing","name":"AI Overviews"},{"@type":"Thing","name":"GEO and AEO"}],"isPartOf":{"@id":"https://ahmedelmawgod.github.io/#website"}},{"@type":"Person","@id":"https://ahmedelmawgod.github.io/#person","name":"Ahmed Abd-Elmawgoud","url":"https://ahmedelmawgod.github.io/","jobTitle":"SEO Specialist","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"email":"mailto:ahmedelmawgod@gmail.com","telephone":"+201146441648","knowsLanguage":["ar","en"],"sameAs":["https://www.linkedin.com/in/ahmedelmawgod/","https://github.com/ahmedelmawgod","https://himalayas.app/@ahmedabd-elmawgoud","https://dev.to/ahmedelmawgod","https://medium.com/@ahmedelmawgod","https://substack.com/@ahmedabdelmawgoud3","https://www.pinterest.com/elmawgodai/","https://wuzzuf.net/me/Ahmed-abdelmawgod-ceefeee315","https://writeupcafe.com/author/ahmedabdelmawgoudahmed_elmawgo"],"alternateName":["أحمد عبد الموجود","Ahmed Elmawgoud"]},{"@type":"Organization","@id":"https://ahmedelmawgod.github.io/#organization","name":"Ahmed Abd-Elmawgoud","alternateName":["Ahmed Elmawgoud","أحمد عبد الموجود"],"url":"https://ahmedelmawgod.github.io/","logo":{"@type":"ImageObject","url":"https://ahmedelmawgod.github.io/icon-512.png","width":512,"height":512},"image":"https://ahmedelmawgod.github.io/icon-512.png","email":"mailto:ahmedelmawgod@gmail.com","telephone":"+201146441648","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/ahmedelmawgod/"],"founder":{"@id":"https://ahmedelmawgod.github.io/#person"}},{"@type":"WebSite","@id":"https://ahmedelmawgod.github.io/#website","url":"https://ahmedelmawgod.github.io/","name":"Ahmed Abd-Elmawgoud","alternateName":["Ahmed Abd-Elmawgoud SEO","Ahmed Elmawgoud","ahmedelmawgod"],"inLanguage":"en","publisher":{"@id":"https://ahmedelmawgod.github.io/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmedelmawgod.github.io/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://ahmedelmawgod.github.io/articles/"},{"@type":"ListItem","position":3,"name":"AI search optimization","item":"https://ahmedelmawgod.github.io/articles/ai-seo/"}]}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do I need an llms.txt file to appear in AI answers?","acceptedAnswer":{"@type":"Answer","text":"No. Google says it ignores the file, and that it neither helps nor hurts in Google Search. What matters is that your pages are indexed, understood, and carry content worth quoting."}},{"@type":"Question","name":"Does AI replace SEO?","acceptedAnswer":{"@type":"Answer","text":"No. These features retrieve from the same search index and use the same ranking systems. What changed is that the answer is written from several sources, so a page with specific information has a bigger chance."}},{"@type":"Question","name":"Is AI-written content banned?","acceptedAnswer":{"@type":"Answer","text":"Not in itself, but it has to meet the search quality standards and the spam policies. Generated content that is not reviewed fails on accuracy and on added value, and both lower the chance of being quoted."}},{"@type":"Question","name":"How do I know my pages appear in AI overviews?","acceptedAnswer":{"@type":"Answer","text":"From the impressions and clicks data and the question groups in Search Console, and from a regular manual check of your customers' questions. Ranking alone tells you nothing about being quoted."}}]}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/img/mark-ahmed-elmawgoud.svg" alt="" width="512" height="512" fetchpriority="high"><span class="brand-name">Ahmed Abd-Elmawgoud</span><span class="brand-role">SEO Specialist, Cairo, Egypt</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <div class="head-right">
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/#results">Results</a>
+        <a href="/case-studies/">Case studies</a>
+        <a href="/services/">Services</a>
+        <a href="/about/">About</a>
+        <a href="/cv/">CV</a>
+        <a href="/articles/" class="active" aria-current="page">Articles</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-actions">
+        <a class="audit-cta" href="/audit/">Paid audit</a>
+        <a class="lang-pill" href="/ar/articles/ai-seo/" hreflang="ar" lang="ar">العربية</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/articles/">Articles</a></li><li aria-current="page">AI search optimization</li></ol></nav>
+      <h1>AI search optimization: what actually moves, and what wastes your time</h1>
+      <p class="source"><a href="/about/">By Ahmed Abd-Elmawgoud</a> &middot; Published December 19, 2026</p>
+      <p class="lede">Search for AI SEO in Arabic and you find the same things every time: tool lists, &ldquo;hacks&rdquo; for showing up in ChatGPT, and talk about an llms.txt file. Google&rsquo;s own guide says there are no additional requirements for appearing in AI Overviews and AI Mode, and that what matters is the same SEO. The real difference is that the answer is built from pages that get quoted, and what gets quoted is usually a page with a price, a model or first-hand experience, not a general article.</p>
+      <p class="answer"><strong>Quick answer:</strong> There is no AI SEO separate from SEO. Google&rsquo;s features retrieve from the same search index and split the question into sub-questions. What moves the needle: an indexed page that is allowed to be quoted, content with experience, numbers and limits, the sub-questions covered on the same page, and structured data that states the entity. What does not: llms.txt, chunking the text, AI-only schema, and invented mentions in forums. You measure it in Search Console and with a manual check every two weeks.</p>
+    </div>
+  </div>
+
+  <div style="background:#fff;border-block-end:1px solid #D5DADD">
+    <div class="wrap" style="padding-top:26px;padding-bottom:26px">
+      <figure style="margin:0">
+        <img src="/assets/img/ai-seo-en.webp" width="1200" height="630" alt="Title card for the guide AI search optimization: what actually moves, and what wastes your time, by Ahmed Abd-Elmawgoud." decoding="async" style="display:block;width:100%;max-width:760px;height:auto;margin-inline:auto;border-radius:14px;box-shadow:0 12px 34px rgba(5,28,44,.14)">
+      </figure>
+    </div>
+  </div>
+
+  <section class="article-content">
+    <div class="wrap">
+      <div class="layout">
+        <aside class="side">
+          <div class="sticky">
+            <h2 class="toc-heading-static">On this page</h2>
+            <button class="toc-toggle" type="button" aria-expanded="false" aria-controls="article-toc">
+              <span>On this page</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18l6-6-6-6"></path></svg>
+            </button>
+            <ul id="article-toc" class="toc-list" hidden>
+              <li><a href="#what">What Google says itself</a></li>
+              <li><a href="#build">How the answer is built</a></li>
+              <li><a href="#assistants">Google and the other assistants</a></li>
+              <li><a href="#quotable">First condition: a page that can be quoted</a></li>
+              <li><a href="#content">The content that gets quoted</a></li>
+              <li><a href="#subq">Sub-questions without duplicate pages</a></li>
+              <li><a href="#schema">Structured data and the entity</a></li>
+              <li><a href="#local">Stores and local businesses</a></li>
+              <li><a href="#waste">Work that changes nothing</a></li>
+              <li><a href="#measure">How to measure AI visibility</a></li>
+              <li><a href="#plan">A 30-day plan</a></li>
+              <li><a href="#mistakes">Mistakes that waste the work</a></li>
+            </ul>
+            
+          </div>
+        </aside>
+
+        <div class="prose">
+<h2 id="what">What Google says itself: there is no special optimisation</h2>
+          <p>Before any tool or package, read the source. Google&rsquo;s guide, &ldquo;Your site and AI features&rdquo;, has an explicit line: the SEO best practices apply to these features, there are no additional requirements, and there is nothing extra to do.</p>
+          <p>The same guide has a section on two terms you hear a lot: AEO and GEO. Google says they describe work on visibility in AI search, and that from Google Search&rsquo;s point of view this is ordinary SEO. It adds a practical piece of advice: if someone is selling you an AEO or GEO service, review how you evaluate third-party SEO advice.</p>
+          <p>So the person selling you an &ldquo;AEO package&rdquo; is not necessarily selling something wrong, but ask one question: what will you do that is not SEO? If the answer is &ldquo;we will write better content, fix the pages and measure&rdquo;, that is SEO itself under a new name.</p>
+
+          <h2 id="build">How the answer is built: retrieval, then a split question</h2>
+          <p>The answer is not generated from the model&rsquo;s memory of your site. Google explains two mechanisms:</p>
+          <ul>
+<li>Retrieval (RAG): the system uses the search ranking systems to bring recent pages relevant to the question out of the index, then reads the useful part of them and writes the answer, and it shows links to the sources it used.</li>
+<li>Query fan-out: one question becomes several parallel searches. Google&rsquo;s own example is about lawn care; its Arabic example for an air conditioner: &ldquo;best split AC&rdquo; can split into &ldquo;price of an 18,000 BTU AC&rdquo;, &ldquo;the difference between inverter and standard&rdquo;, &ldquo;electricity consumption&rdquo;, and &ldquo;warranty in Saudi Arabia&rdquo;.</li>
+</ul>
+          <p>The practical result of both: a page that answers one question is a weak source, because the system is looking for what covers the branches. And a page with the answer, the numbers, the limits and the comparison is quoted more.</p>
+          <p>I tested this before writing: I asked Google in Arabic about &ldquo;best oud perfume&rdquo; and about &ldquo;best split AC&rdquo;, and the overview appeared on both. The first source in the first was a store page (FACES KSA) showing models and prices, and in the second a comparison page listing each model&rsquo;s price and cooling capacity. Not a &ldquo;top 10&rdquo; article, and not an explainer about SEO.</p>
+          <p>That is why most of the Arabic pages ranking for this keyword are either tool lists, or a service page promising visibility in &ldquo;AI answers&rdquo; without saying how it will be measured. Neither gives the reader something to do today. The difference built here is that every step has a test and a number.</p>
+
+          <h2 id="assistants">Google and the other assistants: the same logic</h2>
+          <p>Someone asking about &ldquo;showing up in ChatGPT&rdquo; imagines a different game with secret rules. What happens is that the assistant searches for sources and quotes them, and what gets quoted is a page with specific information and a clear source. Which means the same work: understandable content, a fast page, and text that is present in the HTML.</p>
+          <p>The difference is that each platform has its own index and its own way of choosing sources, and there is no guarantee that a page visible in one will appear in the other. So measurement is per platform, and the investment goes into the basics that serve all of them: content, structure and entity.</p>
+          <p>And what is said about &ldquo;optimisation specific to each platform&rdquo; is mostly guesswork. Google published its guide, and what is not published is personal experience, so if someone sells it to you as a fixed rule, ask for their source.</p>
+
+          <h2 id="quotable">First condition: a page that can be quoted at all</h2>
+          <p>If the page is not indexed, no answer will reach it. And if it is indexed but not allowed a snippet, then no as well. Both conditions live in Search Console and in the page code, and neither is fixed by better content.</p>
+          <ul>
+<li>Indexing: open Search Console &rarr; Pages and confirm the page is Indexed. If it says Excluded by noindex, there is a tag on the page telling Google not to show it.</li>
+<li>The snippet: max-snippet:0 or data-nosnippet on the content stops the text being quoted, even when the page appears in the results.</li>
+<li>Content in the HTML: if the product description or the answer sits inside a tab loaded by JavaScript, Google sometimes sees the page without the text. A quick test: open view-source and search for a sentence from your text. If it is not there, there is nothing to quote.</li>
+<li>Duplicate pages: filter, sort and parameter URLs create many copies of the same content and spread the retrieval. The canonical solves part of it, and reducing the copies solves the rest.</li>
+<li>Page experience: a slow load and huge images lower the chance of appearing. Google puts it in the same list of best practices.</li>
+</ul>
+          <p>There is another test that saves time: take the page that is getting queries, and ask Google the question that page is supposed to answer. If it appears in the normal results and does not appear as a source in the overview, the problem is not indexing, it is that the page says nothing specific.</p>
+          <p>What gets forgotten: a robots.txt blocking a whole folder, or a noindex left over from the development stage. Both happen more than you expect, and they land on the most important pages. The details are in <a href="/articles/product-pages-not-indexed/">product pages that are not indexed</a>.</p>
+
+          <h2 id="content">The content that gets quoted: experience first, not a summary</h2>
+          <p>Google calls this difference &ldquo;non-commodity&rdquo; content: content built on experience or information that is not in every other article. It gives the example of a first-hand review from someone who used the product, against a summary repeating what already exists.</p>
+          <p>On the ground, that means four things:</p>
+          <ul>
+<li>A number, not a description. &ldquo;The page shows for a hundred queries and takes 12 clicks&rdquo; is stronger than &ldquo;the page is optimised&rdquo;. The number gives the system something to quote.</li>
+<li>Clear limits: when the solution fits and when it does not. An answer with a condition is clearer than one promising everything.</li>
+<li>A source and a date: who said it, and when you last checked it. Google says the accuracy and freshness of information affect how you are presented.</li>
+<li>Understandable structure: a heading that states the question, a paragraph that answers in its first line, and a table for the comparison instead of five paragraphs.</li>
+</ul>
+          <p>An example from daily work: a sentence like &ldquo;we care about SEO and help you appear&rdquo; cannot be quoted, because it says nothing. The alternative: &ldquo;a perfume store in Jeddah was showing for a hundred keywords with 3 clicks a month, and after mapping keywords to 14 collections and moving the product descriptions into the HTML, impressions reached 12,000 and the keywords bringing clicks became 40&rdquo;. The second sentence has a number, a cause and a result, and that is the one that gets quoted.</p>
+          <p>And something that matters in Arabic specifically: the direct answer in the first paragraph. The visitor asking &ldquo;what is the difference between inverter and standard&rdquo; wants the first sentence, and the model reading the page is looking for the same thing.</p>
+
+          <h2 id="subq">Covering the sub-questions without duplicate pages</h2>
+          <p>Once you know the question gets split, the first reaction is to make a page for every branch. That is wrong, and Google warns about it by name: creating content for every variation of a question in order to influence ranking or AI answers falls under the scaled content abuse policy.</p>
+          <p>The right way: one page covers the branches as sections. The product page answers sizes, use and warranty. The service page answers price, duration and what is not included. The article answers the main question and its branches in the same place.</p>
+          <p>And the rule that separates the two: if the branch has an independent intent and a different visitor (like &ldquo;AC maintenance in Riyadh&rdquo; against &ldquo;best split AC&rdquo;), it is a page. If it is the same visitor continuing to read, it is a section on the same page.</p>
+          <p>Before you write, make a two-column table: the question you hear from customers, and the page or section that answers it. If you find a question with no place, that is the content worth writing. And if you find two sections answering the same question, that is duplication worth merging.</p>
+
+          <h2 id="schema">Structured data and the entity: help, not a condition</h2>
+          <p>Google is clear here as well: schema is not required for the AI features, and there is no special schema to write. But continuing to use it is useful for rich results in normal search.</p>
+          <p>What actually matters is that schema states the entity: who owns the site, what the business is, the official account links (sameAs), and the name written the same way everywhere. A clear entity helps the system connect the page to the name, and that is what repeats in answers about people and companies.</p>
+          <p>And one rule: never put in schema something that is not on the page. Schema with prices that are not written, or ratings that are not shown, is a violation and it costs trust.</p>
+
+          <h2 id="local">Stores and local businesses: the nearest practical opportunity</h2>
+          <p>Google says AI answers can include products and local businesses, and that Merchant Center and Google Business Profile feed your data into these features. This is the part most people reading about &ldquo;AI SEO&rdquo; work on without doing.</p>
+          <p>For a store: an up-to-date product feed (name, price, stock, images), product pages with the sizes and the use, and a written shipping and returns policy. If the feed is old, the answer will be old, or it will not exist.</p>
+          <p>For a local business: a complete profile with services, photos and opening hours, recent reviews, and a page for each core service on the site itself. Google connects the profile to the site, and the two complete each other.</p>
+          <p>And if you work on local SEO, the details of the profile are in <a href="/articles/local-seo-guide/">the local SEO guide</a>.</p>
+
+          <h2 id="waste">Work that takes time and changes nothing</h2>
+          <p>This is Google&rsquo;s own list, not my opinion:</p>
+          <ul>
+<li>An llms.txt file: Google says it ignores it, and that creating it or not has no effect on your visibility in Google Search. John Mueller said earlier that no AI system uses it, and Google clarified in the guide update that it neither helps nor hurts. If you want one for other tools, fine, but do not count it as a plan.</li>
+<li>Chunking content into small pieces: not required. Google&rsquo;s systems understand a page with more than one topic and show the relevant part.</li>
+<li>AI-specific schema: there is no such thing.</li>
+<li>Rewriting content in an &ldquo;AI-friendly&rdquo; style: not required, and the model understands synonyms.</li>
+<li>Invented mentions in forums and blogs: Google says this does not help, and its spam systems prevent it.</li>
+</ul>
+          <p>The result is that half the money spent on &ldquo;AI SEO tools&rdquo; goes in a direction that does not exist. The tool you actually need is called Search Console.</p>
+
+          <h2 id="measure">How to measure visibility in AI answers</h2>
+          <p>Google says Search Console now carries data for clicks and impressions that come from AI Overviews and AI Mode. What to look for:</p>
+          <ul>
+<li>Impressions for the keyword: compare the keyword before and after the work, at 14 days and at 21 days. Impressions are the first metric here, not ranking.</li>
+<li>Impression share: how much of the answers to a set of questions included a link to your site. A low share on a topic that is core to your work is a message that the content needs updating or wider coverage.</li>
+<li>Question groups in the Insights report: they show the questions that made you appear in these features, and those are the next content ideas.</li>
+<li>Pages with a high click-through rate: read them and see what is different, then repeat it on other pages.</li>
+</ul>
+          <p>Beside the numbers, a simple manual check every two weeks: write five real questions from your customers in Arabic, and record in a table whether an overview appeared, whether your site is one of the sources, and who the other sources are. The change in the last two columns is what tells you the work is going right.</p>
+          <p>The table you open every two weeks has four columns: the keyword, the impressions, whether the overview appeared, and whether your site is a source. If impressions are rising and the overview is not appearing, the work is technical or the content is not specific enough. And if the overview appears and your site is not a source, look at which sources repeat and read their pages: you will find what they have and you do not, a price, a model, experience, or a comparison table.</p>
+
+          <h2 id="plan">A 30-day plan</h2>
+          <p>Week one: measure and check. List the ten pages that bring in queries, and check their indexing and their snippet in Search Console. Write five real buying questions and record the state of the answer to them today.</p>
+          <p>Week two: technical fixes. Remove noindex from important pages, get the text out of JavaScript, and reduce the duplicate pages coming from filters and parameters. Do not touch the content this week.</p>
+          <p>Week three: content. Add the sections that answer the sub-questions, put a number or an experience in every section, and update the date and the old information. Start with the pages that take impressions and no clicks.</p>
+          <p>Week four: data and entity. Review the schema, update the business profile or the product feed, run the second manual check, and compare it with the first table. Do not change fifty pages in a day, because you will not know what worked.</p>
+          <p>And the realistic expectation in the first month: no jump in clicks. What you will find is that pages which were not indexed now show, that impressions for the keywords they answer are rising, and that the sources being quoted now include your name on certain questions. The real work starts after the first measurement, when you know which question your customers ask and nobody answers in Arabic.</p>
+
+          <h2 id="mistakes">Mistakes that waste the work</h2>
+          <ul>
+<li>Paying for an &ldquo;AI SEO&rdquo; tool before confirming your pages are indexed.</li>
+<li>Creating an llms.txt and treating the task as finished.</li>
+<li>Making a page for every variation of a question, and walking into scaled content.</li>
+<li>Putting noindex on the blog or the product pages and then waiting to be quoted.</li>
+<li>Publishing generated content without reviewing its numbers and its sources.</li>
+<li>Measuring ranking alone, which is the weakest signal here.</li>
+<li>Deciding the answer is wrong because it does not mention you, when the reason is that the page has nothing to quote.</li>
+</ul>
+        </div>
+      </div>
+    <h2>Questions people ask</h2>
+<div class="faq">
+<details><summary>Do I need an llms.txt file to appear in AI answers?</summary><p>No. Google says it ignores the file, and that it neither helps nor hurts in Google Search. What matters is that your pages are indexed, understood, and carry content worth quoting.</p></details>
+<details><summary>Does AI replace SEO?</summary><p>No. These features retrieve from the same search index and use the same ranking systems. What changed is that the answer is written from several sources, so a page with specific information has a bigger chance.</p></details>
+<details><summary>Is AI-written content banned?</summary><p>Not in itself, but it has to meet the search quality standards and the spam policies. Generated content that is not reviewed fails on accuracy and on added value, and both lower the chance of being quoted.</p></details>
+<details><summary>How do I know my pages appear in AI overviews?</summary><p>From the impressions and clicks data and the question groups in Search Console, and from a regular manual check of your customers' questions. Ranking alone tells you nothing about being quoted.</p></details>
+</div>
+</div>
+  </section>
+
+  <div class="related">
+    <div class="wrap">
+      <h2>Read next</h2>
+      <ul>
+        <li><a href="/articles/product-pages-not-indexed/">Product pages not indexed<span>When the page exists and Google ignores it</span></a></li>
+        <li><a href="/articles/shopify-seo/">Shopify SEO<span>Platform failures and how to fix them</span></a></li>
+        <li><a href="/services/geo/">GEO (AI search)<span>What is measured, and what is not</span></a></li>
+      </ul>
+    </div>
+  </div>
+
+
+  <section class="related" aria-labelledby="related-services-title">
+    <div class="wrap">
+      <h2 id="related-services-title">Related services</h2>
+      <ul>
+              <li><a href="/services/geo/">GEO (AI search)</a></li>
+              <li><a href="/services/technical-seo/">Technical SEO</a></li>
+              <li><a href="/audit/">Paid audit</a></li>
+            </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <div class="foot-brand">
+        <p class="foot-name"><a href="/"><img class="foot-logo" src="/assets/img/logo-ahmed-elmawgoud-reversed.svg" onerror="this.onerror=null;this.src='/assets/img/logo-ahmed-elmawgoud-reversed.png'" alt="Ahmed Elmawgoud, SEO specialist" width="1024" height="509" loading="lazy"></a></p>
+        <p class="foot-role">Technical, eCommerce and local SEO for online stores and service brands in Egypt, Saudi Arabia and the UAE.</p>
+        <ul class="foot-contact">
+          <li><span>Email</span><a href="mailto:ahmedelmawgod@gmail.com"><bdi dir="ltr">ahmedelmawgod@gmail.com</bdi></a></li>
+          <li><span>WhatsApp</span><a href="https://wa.me/201146441648" rel="noopener"><bdi dir="ltr">+20 114 644 1648</bdi></a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ahmedelmawgod/" rel="noopener">in/ahmedelmawgod</a></li>
+        </ul>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <div class="foot-col">
+          <h2 class="foot-h">Services</h2>
+          <ul>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/ecommerce-seo/">eCommerce SEO</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/geo/">GEO (AI search)</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Work</h2>
+          <ul>
+            <li><a href="/case-studies/">Case studies</a></li>
+            <li><a href="/articles/">Articles</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Site</h2>
+          <ul>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/cv/">CV</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/audit/">Paid audit</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="/sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-legal">
+      <p>© <bdi>2026</bdi> Ahmed Abd-Elmawgoud, Cairo, Egypt</p>
+      <a class="foot-lang" href="/ar/articles/ai-seo/" hreflang="ar" lang="ar">العربية</a>
+    </div>
+  </div>
+</footer>
+<a class="wa-fab" href="https://wa.me/201146441648?text=Hi%20Ahmed%2C%20I%27d%20like%20to%20know%20whether%20my%20pages%20can%20be%20quoted%20in%20AI%20answers%2C%20and%20what%20to%20fix%20first." rel="noopener" aria-label="Talk to me on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.74 13.6L3 21l4.5-1.19A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.62 12.99l-.42-.23-2.3.61.62-2.22-.24-.43A7 7 0 0 1 12 5zm-2.6 3.2c-.2 0-.5.07-.72.35-.23.28-.86.85-.86 2.06 0 1.22.88 2.4 1 2.56.12.17 1.7 2.72 4.19 3.7 2.07.82 2.49.66 2.94.62.45-.04 1.45-.6 1.65-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.46-.28-.24-.12-1.45-.72-1.68-.8-.22-.09-.39-.13-.55.12-.16.24-.63.8-.77.96-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.42-1.34-1.66-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.75-1.82-.2-.48-.4-.41-.55-.42h-.3z"/></svg><span>WhatsApp</span>
+</a>
+  <script src="/assets/wa.js" defer></script>
+<script src="/assets/nav.js?v=38a2ff6c" defer></script>
+</body>
+</html>
