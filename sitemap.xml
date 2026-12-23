@@ -478,4 +478,12 @@
       <image:title>SEO شوبيفاي: إيه اللي المنصة بتظبطه، وإيه اللي بتسيبه مكسور</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/articles/sitemap/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/sitemap-ar.png</image:loc>
+      <image:title>خريطة الموقع: إزاي تعرف إنها شغالة، وإيه اللي تصلحه لما تقف</image:title>
+    </image:image>
+  </url>
 </urlset>

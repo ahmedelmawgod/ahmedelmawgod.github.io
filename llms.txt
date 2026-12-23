@@ -65,6 +65,7 @@
 - [SEO شوبيفاي: إيه اللي المنصة بتظبطه، وإيه اللي بتسيبه مكسور](https://ahmedelmawgod.github.io/ar/articles/shopify-seo/)
 - [تحسين محركات البحث بالذكاء الاصطناعي: اللي بيفرق واللي بتضيع فيه وقتك](https://ahmedelmawgod.github.io/ar/articles/ai-seo/)
 - [سيو المدارس: كيف تظهر مدرستك في جوجل قبل موسم القبول](https://ahmedelmawgod.github.io/ar/articles/school-seo/)
+- [خريطة الموقع: إزاي تعرف إنها شغالة وإيه اللي تصلحه لما تقف](https://ahmedelmawgod.github.io/ar/articles/sitemap/)
 - [نبذة عني](https://ahmedelmawgod.github.io/ar/about/)
 - [السيرة الذاتية](https://ahmedelmawgod.github.io/ar/cv/)
 - [تواصل معي](https://ahmedelmawgod.github.io/ar/contact/)
