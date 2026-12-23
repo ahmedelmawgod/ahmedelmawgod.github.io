@@ -481,9 +481,23 @@
   <url>
     <loc>https://ahmedelmawgod.github.io/ar/articles/sitemap/</loc>
     <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/sitemap/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/sitemap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/sitemap/"/>
     <image:image>
       <image:loc>https://ahmedelmawgod.github.io/assets/img/sitemap-ar.png</image:loc>
       <image:title>خريطة الموقع: إزاي تعرف إنها شغالة، وإيه اللي تصلحه لما تقف</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/articles/sitemap/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/sitemap/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/sitemap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/sitemap/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/sitemap-en.png</image:loc>
+      <image:title>Sitemap not working: six failure states, and how to tell them apart</image:title>
     </image:image>
   </url>
 </urlset>

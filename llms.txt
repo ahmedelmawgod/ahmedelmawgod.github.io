@@ -30,6 +30,7 @@
 - [SEO for Dental Clinics: What Actually Moves Local Visibility](https://ahmedelmawgod.github.io/articles/dental-clinic-seo/)
 - [A Suspended Google Business Profile: Causes and the Reinstatement Path](https://ahmedelmawgod.github.io/articles/google-business-profile-suspended/)
 - [Product Pages That Are Not Indexed: Diagnose, Then Fix in Order](https://ahmedelmawgod.github.io/articles/product-pages-not-indexed/)
+- [Sitemap Not Working: Six Failure States, and How to Tell Them Apart](https://ahmedelmawgod.github.io/articles/sitemap/)
 
 ## About and contact
 
