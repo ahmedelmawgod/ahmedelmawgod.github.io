@@ -385,7 +385,7 @@ section.alt .tag{background:var(--paper)}
 .side li{border-bottom:1px solid var(--rule)}
 .side li a{display:block;padding:10px 0;color:var(--ink);text-decoration:none}
 .side li a:hover{color:var(--blue)}
-.prose{max-width:44em}
+.prose{max-width:44em;overflow-wrap:break-word}
 .prose h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,34px);line-height:1.18;color:var(--navy);margin:56px 0 16px;letter-spacing:-.01em}
 .prose h2:first-child{margin-top:0}
 .prose h3{font-size:20px;color:var(--navy);margin:34px 0 8px}
@@ -420,7 +420,7 @@ section.alt .tag{background:var(--paper)}
 .foot-links a:hover{color:#fff;text-decoration:underline}
 .lang{font-weight:600}
 @media (max-width:960px){
-  .layout{grid-template-columns:1fr;gap:32px}
+  .layout{grid-template-columns:minmax(0,1fr);gap:32px}
   .side .sticky{position:static}
   .related ul{grid-template-columns:1fr}
   .svc-list li{grid-template-columns:1fr;gap:12px}
