@@ -714,3 +714,14 @@ section.alt .tag{background:var(--paper)}
 @media (max-width:640px){.brand-mark{height:32px;grid-row:1}.foot-logo{height:76px}}
 @media (max-width:359px){.brand-mark{display:none}}
 @media print{.brand{display:block}.brand-mark{display:none}}
+
+/* Home: free tools block */
+.home-tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;border-top:1px solid var(--navy)}
+.home-tools li{border-bottom:1px solid var(--rule)}
+.home-tools a{display:block;padding:18px 0;text-decoration:none;color:var(--navy);font-weight:600}
+.home-tools a span{display:block;font-weight:400;color:var(--muted);font-size:15px;margin-top:4px}
+.home-tools a:hover{color:var(--blue)}
+.home-tools-more{margin:26px 0 0}
+@media (max-width:960px){.home-tools{grid-template-columns:1fr}}
+/* one more nav link (Free tools): keep the header on one line just above the menu breakpoint */
+@media (min-width:1101px) and (max-width:1219px){.nav{gap:4px 18px}.site-head .wrap{column-gap:24px}.head-actions .cv-btn.head{display:none}}
