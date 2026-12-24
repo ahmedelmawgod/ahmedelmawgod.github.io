@@ -1,6 +1,6 @@
 # Drafts (branch `claude/scheduled-articles` only — never merged to main)
 
-Ahmed's decision (24 Dec 2026): all remaining plan articles are written this week;
+Ahmed's decisions (24 Dec 2026): all remaining plan articles are written at up to 10 a day (writing only);
 the site publishes **at most 5 articles a week** (one a day, Sunday–Thursday, Cairo time),
 starting Sunday 27 Dec 2026. 8 articles already went live on 24 Dec.
 
@@ -11,3 +11,10 @@ starting Sunday 27 Dec 2026. 8 articles already went live on 24 Dec.
 
 Publishing one draft: `_drafts/tools/publish_draft.sh` (takes the lowest-numbered spec).
 sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet.
+
+## Google Docs and the master sheet (Ahmed, 24 Dec)
+- Every article also gets its own Google Doc (data table + Arabic + English), built with
+  `_drafts/tools/doc.py <spec> <out.html> "<status>" <ID>` and uploaded as text/html into the Drive folder
+  1ZBelGL_KVPNWpQMOOH7ARgq83VFLroSt (shared: anyone with the link can view; Instinct can edit).
+- Master sheet of all 48: spreadsheet 1kIzf9U137Iy9rj-Otz1QYPom412hbx_viUg2aIPSFkE (column B = ID).
+  Update the row's status (O), publish date (P), live URLs (Q, R) and Doc link (S).
