@@ -18,3 +18,10 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
   1ZBelGL_KVPNWpQMOOH7ARgq83VFLroSt (shared: anyone with the link can view; Instinct can edit).
 - Master sheet of all 48: spreadsheet 1kIzf9U137Iy9rj-Otz1QYPom412hbx_viUg2aIPSFkE (column B = ID).
   Update the row's status (O), publish date (P), live URLs (Q, R) and Doc link (S).
+
+## Next up (24 Dec, end of day)
+- Written so far: 8 published + 02_google_search_console (A01) + 03_website_speed (A02) = 10 of 48.
+- FIRST on 25 Dec: write `01_seo_expert.py` (C02, /seo-expert/, a commercial page, not an article).
+  It must exist before Sun 27 Dec, because publish_draft.sh publishes the lowest number first.
+- `_drafts/tools/draft.sh <spec> <ID>` runs the throwaway-worktree check, commits the spec here, and builds the doc HTML.
+  Note that its paths point at the session scratchpad, so adjust them in a fresh clone.
