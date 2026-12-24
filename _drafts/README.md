@@ -20,9 +20,9 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
   Update the row's status (O), publish date (P), live URLs (Q, R) and Doc link (S).
 
 ## Next up (24 Dec, end of day)
-- Written so far (24 Dec, 21:10 UTC): 8 published + drafts 01-32 = 40 of 100. 24 Dec (Cairo) reached its 40 (Ahmed raised the pace to 40 a day that night).
-  Drafts 13-32: A19, A22, A23, A25, A28, A42, A43, A44, A45, A21, A24, A26, A27, A29, A30, A31, A32, A33, A34, A35.
-  Next in calendar order: A36 youtube-seo (33), A37 seo-strategy, A38 seo-report, A39 seo-checklist, A40, A41, A46, A47, then B02, B08, B03, B14, B04, B01 and on in the master-sheet order.
+- Written so far (25 Dec, 00:45 Cairo): 8 published + drafts 01-38 = 46 of 100. Day count: 24 Dec = 40, 25 Dec = 6 (limit 40 per Cairo day).
+  Drafts 33-38: A36, A37, A38, A39, A40, A41.
+  Next in calendar order: A46 ahrefs-guide (39), A47 surfer-seo (40), then B02, B08, B03, B14, B04, B01, B06, B07, B05, B13 and on in the master-sheet order (rows 48+).
   How: write a compact source file and run `python3 _drafts/tools/mk.py <source> _drafts/specs` (format at the top of mk.py), then `_drafts/tools/checkall.py <new specs>`
   (for more than 3, in parallel shards: SHARD=1 ... & SHARD=2 ... & wait). Links may only point to live pages or lower-numbered drafts.
   Prices in A25 (Semrush, Ahrefs) are from Dec 2026: recheck them on the day it is published (planned 13 Jan or later).
