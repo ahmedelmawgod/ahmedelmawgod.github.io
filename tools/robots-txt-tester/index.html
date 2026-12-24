@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>robots.txt Tester: Check if Googlebot or GPTBot Can Crawl a URL</title>
+<meta name="description" content="Free robots.txt tester: paste your file, enter a URL, and see whether Googlebot, Bingbot, GPTBot, ClaudeBot or PerplexityBot can crawl it, and which rule decides.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ahmedelmawgod.github.io/tools/robots-txt-tester/">
+<link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/tools/robots-txt-tester/">
+<link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/tools/robots-txt-tester/">
+<link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/tools/robots-txt-tester/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahmed Abd-Elmawgoud">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://ahmedelmawgod.github.io/tools/robots-txt-tester/">
+<meta property="og:title" content="Free robots.txt tester, with AI crawlers">
+<meta property="og:description" content="Free robots.txt tester: paste your file, enter a URL, and see whether Googlebot, Bingbot, GPTBot, ClaudeBot or PerplexityBot can crawl it, and which rule decides.">
+<meta property="og:image" content="https://ahmedelmawgod.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free robots.txt tester, with AI crawlers">
+<meta name="twitter:description" content="Free robots.txt tester: paste your file, enter a URL, and see whether Googlebot, Bingbot, GPTBot, ClaudeBot or PerplexityBot can crawl it, and which rule decides.">
+<meta name="twitter:image" content="https://ahmedelmawgod.github.io/assets/og-image.png">
+<meta name="theme-color" content="#051C2C">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=e8d1381e">
+<link rel="stylesheet" href="/assets/lang.css?v=f5dce031">
+<link rel="stylesheet" href="/assets/tools.css?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://ahmedelmawgod.github.io/tools/robots-txt-tester/#app","name":"robots.txt tester","description":"Free robots.txt tester: paste your file, enter a URL, and see whether Googlebot, Bingbot, GPTBot, ClaudeBot or PerplexityBot can crawl it, and which rule decides.","url":"https://ahmedelmawgod.github.io/tools/robots-txt-tester/","applicationCategory":"DeveloperApplication","operatingSystem":"Any (runs in the browser)","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@id":"https://ahmedelmawgod.github.io/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmedelmawgod.github.io/"},{"@type":"ListItem","position":2,"name":"Free SEO tools","item":"https://ahmedelmawgod.github.io/tools/"},{"@type":"ListItem","position":3,"name":"robots.txt tester"}]},{"@type":"Person","@id":"https://ahmedelmawgod.github.io/#person","name":"Ahmed Abd-Elmawgoud","url":"https://ahmedelmawgod.github.io/","jobTitle":"SEO Specialist"},{"@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does Disallow remove a page from Google?","acceptedAnswer":{"@type":"Answer","text":"No. It stops crawling, not indexing. A blocked page can still appear if other pages link to it. To remove a page, allow crawling and add a noindex tag."}},{"@type":"Question","name":"Is robots.txt case-sensitive?","acceptedAnswer":{"@type":"Answer","text":"Paths are. /Cart/ and /cart/ are different. User-agent names are not."}},{"@type":"Question","name":"Should I block AI crawlers?","acceptedAnswer":{"@type":"Answer","text":"Block training crawlers if you do not want your content used for training. Keep search crawlers such as OAI-SearchBot and PerplexityBot allowed if you want to be cited in AI answers."}}]}]}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/img/mark-ahmed-elmawgoud.svg" alt="" width="512" height="512" fetchpriority="high"><span class="brand-name">Ahmed Abd-Elmawgoud</span><span class="brand-role">SEO Specialist, Cairo, Egypt</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <div class="head-right">
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/#results">Results</a>
+        <a href="/case-studies/">Case studies</a>
+        <a href="/services/">Services</a>
+        <a href="/articles/">Articles</a>
+        <a href="/about/">About</a>
+        <a href="/cv/">CV</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-actions">
+        <a class="audit-cta" href="/audit/">Paid audit</a>
+        <a class="lang-pill" href="/ar/tools/robots-txt-tester/" hreflang="ar" lang="ar">العربية</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Free SEO tools</a></li><li aria-current="page">robots.txt tester</li></ol></nav>
+      <h1>robots.txt tester</h1>
+      <p class="lede">Google removed its old robots.txt tester from Search Console. This one follows the same matching rules, and it also covers the AI crawlers that decide whether ChatGPT, Claude, Perplexity and Gemini can read your pages.</p>
+      <p class="answer"><strong>Quick answer:</strong> the crawler follows the most specific User-agent group that names it, otherwise the * group. Inside that group the longest matching rule wins, and if an Allow and a Disallow are the same length, Allow wins.</p>
+    </div>
+  </div>
+
+  <div class="tool">
+    <div class="wrap">
+      <div class="tool-box">
+        <div class="tool-grid">
+          <div>
+            <div class="field"><label for="rb-txt">robots.txt content <span class="hint">paste the whole file</span></label>
+              <textarea id="rb-txt" class="code" rows="14" spellcheck="false">User-agent: *
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /*?sort=
+Allow: /cart/help/
+
+User-agent: Googlebot-Image
+Disallow: /private-images/
+
+Sitemap: https://example.com/sitemap.xml</textarea></div>
+          </div>
+          <div>
+            <div class="field"><label for="rb-url">URL or path to test</label>
+              <input type="text" id="rb-url" dir="ltr" value="/products/shoes?sort=price"></div>
+            <div class="field"><label for="rb-ua">Crawler</label>
+              <select id="rb-ua">
+                <option value="googlebot">Googlebot</option>
+                <option value="googlebot-image">Googlebot-Image</option>
+                <option value="googlebot-news">Googlebot-News</option>
+                <option value="bingbot">Bingbot</option>
+                <option value="gptbot">GPTBot (OpenAI)</option>
+                <option value="oai-searchbot">OAI-SearchBot (ChatGPT search)</option>
+                <option value="claudebot">ClaudeBot (Anthropic)</option>
+                <option value="perplexitybot">PerplexityBot</option>
+                <option value="google-extended">Google-Extended (Gemini)</option>
+                <option value="*">Any other crawler (*)</option>
+                <option value="custom">Other, type it</option>
+              </select>
+              <input type="text" id="rb-ua-custom" dir="ltr" placeholder="AhrefsBot" hidden style="margin-top:8px"></div>
+            <button type="button" class="tbtn" id="rb-test">Test</button>
+            <div aria-live="polite" style="margin-top:18px">
+              <p class="verdict" id="rb-verdict"></p>
+              <p class="status" id="rb-why"></p>
+            </div>
+            <ul class="msgs" id="rb-msgs"></ul>
+            <p class="notice">Matching follows Google's rules: the most specific User-agent group applies, the longest matching rule wins, and Allow wins a tie. * and $ are supported. Runs entirely in your browser. Nothing you type is sent or stored.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="how">How to use it</h2>
+        <ol>
+          <li>Open <code>yoursite.com/robots.txt</code>, copy everything and paste it in the box.</li>
+          <li>Enter a full URL or just the path, such as <code>/cart/</code> or <code>/products/?color=red</code>.</li>
+          <li>Pick a crawler. The verdict shows the line that decided it.</li>
+        </ol>
+        <h2 id="ai">AI crawlers</h2>
+        <p>GPTBot and ClaudeBot collect pages for training; OAI-SearchBot and PerplexityBot fetch pages to answer live searches. Blocking the search crawlers keeps you out of those answers. Google-Extended only controls Gemini training and does not affect Google Search. More in <a href="/articles/ai-seo/">SEO for AI search</a>.</p>
+        <p>The full guide to writing the file is in <a href="/articles/robots-txt/">robots.txt explained</a>.</p>
+        <h2 id="faq">Questions</h2>
+        <div class="faq"><details><summary>Does Disallow remove a page from Google?</summary><p>No. It stops crawling, not indexing. A blocked page can still appear if other pages link to it. To remove a page, allow crawling and add a noindex tag.</p></details><details><summary>Is robots.txt case-sensitive?</summary><p>Paths are. /Cart/ and /cart/ are different. User-agent names are not.</p></details><details><summary>Should I block AI crawlers?</summary><p>Block training crawlers if you do not want your content used for training. Keep search crawlers such as OAI-SearchBot and PerplexityBot allowed if you want to be cited in AI answers.</p></details></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="related">
+    <div class="wrap">
+      <h2>Read next</h2>
+      <ul>
+        <li><a href="/articles/robots-txt/">robots.txt explained<span>Write the file without blocking what matters</span></a></li>
+        <li><a href="/articles/ai-seo/">SEO for AI search<span>Getting cited in ChatGPT and Gemini</span></a></li>
+        <li><a href="/articles/sitemap/">XML sitemaps<span>The file robots.txt points to</span></a></li>
+      </ul>
+    </div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <div class="foot-brand">
+        <p class="foot-name"><a href="/"><img class="foot-logo" src="/assets/img/logo-ahmed-elmawgoud-reversed.svg" onerror="this.onerror=null;this.src='/assets/img/logo-ahmed-elmawgoud-reversed.png'" alt="Ahmed Elmawgoud, SEO specialist" width="1024" height="509" loading="lazy"></a></p>
+        <p class="foot-role">Technical, eCommerce and local SEO for online stores and service brands in Egypt, Saudi Arabia and the UAE.</p>
+        <ul class="foot-contact">
+          <li><span>Email</span><a href="mailto:ahmedelmawgod@gmail.com"><bdi dir="ltr">ahmedelmawgod@gmail.com</bdi></a></li>
+          <li><span>WhatsApp</span><a href="https://wa.me/201146441648" rel="noopener"><bdi dir="ltr">+20 114 644 1648</bdi></a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ahmedelmawgod/" rel="noopener">in/ahmedelmawgod</a></li>
+        </ul>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <div class="foot-col">
+          <h2 class="foot-h">Services</h2>
+          <ul>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/ecommerce-seo/">eCommerce SEO</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/geo/">GEO (AI search)</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Work</h2>
+          <ul>
+            <li><a href="/case-studies/">Case studies</a></li>
+            <li><a href="/articles/">Articles</a></li>
+            <li><a href="/tools/">Free SEO tools</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Site</h2>
+          <ul>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/cv/">CV</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/audit/">Paid audit</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="/sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-legal">
+      <p>© 2026 Ahmed Abd-Elmawgoud, Cairo, Egypt</p>
+      <a class="foot-lang" href="/ar/tools/robots-txt-tester/" hreflang="ar" lang="ar">العربية</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/nav.js?v=38a2ff6c" defer></script>
+<script src="/assets/tools.js?v=1" defer></script>
+</body>
+</html>
