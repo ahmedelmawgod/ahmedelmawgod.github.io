@@ -28,3 +28,8 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
 - Also live outside the cap: /articles/ecommerce-seo-data/ (data asset, PR #25, 24 Dec).
 - `_drafts/tools/draft.sh <spec> <ID>` runs the throwaway-worktree check, commits the spec here, and builds the doc HTML.
   Note that its paths point at the session scratchpad, so adjust them in a fresh clone.
+
+## Free tools links (Ahmed, 24 Dec)
+- Header nav and footer link the free tools (/tools/, /ar/tools/) on main (PR #28); gen.py copies both from /articles/sitemap/, so new articles inherit them.
+- gen.py adds a "Free tools" box before the FAQ of every new article: the closest tool or template picked from the slug (TOOL_BY_WORD), plus the hub.
+  Override in a spec with SPEC["tools"] = ["schema-generator", "tpl:keyword-plan"] (max 2), or [] for no box. Skipped if the body already links /tools/.

@@ -26,6 +26,66 @@ def ar_punct(t):
         out.append(re.sub(r'(?<![\u2060\s])([،؟:.])(?=\s|$|<)', W + r'\1', part) if False else part)
     return ''.join(out)
 
+# Free tools box (Ahmed, 24 Dec): every new article links the free tools section.
+# A spec may set SPEC['tools'] = ['schema-generator', ...] (tool slugs or 'tpl:<template>');
+# otherwise the slug picks the closest tool, and the hub link is always added.
+TOOL_INFO = {
+    'serp-preview': (('Free tool: Google result preview', 'Check the pixel width of your title and description'),
+                     ('أداة مجانية: معاينة نتيجة جوجل', 'افحص عرض العنوان والوصف بالبكسل')),
+    'robots-txt-tester': (('Free tool: robots.txt tester', 'See whether Googlebot or AI crawlers can reach a URL'),
+                          ('أداة مجانية: اختبار robots.txt', 'اعرف هل يستطيع Googlebot أو زواحف الذكاء الاصطناعي الوصول إلى رابط')),
+    'schema-generator': (('Free tool: schema markup generator', 'JSON-LD for FAQ, local business, product and more'),
+                         ('أداة مجانية: مولّد ترميز Schema', 'كود JSON-LD للأسئلة والنشاط المحلي والمنتجات وغيرها')),
+    'hreflang-generator': (('Free tool: hreflang generator', 'Tags for Arabic and English, Egypt and Saudi versions'),
+                           ('أداة مجانية: مولّد hreflang', 'وسوم للنسخ العربية والإنجليزية والمصرية والسعودية')),
+    'utm-builder': (('Free tool: UTM link builder', 'Tagged links that land in the right GA4 channel'),
+                    ('أداة مجانية: منشئ روابط UTM', 'روابط تتبع تُصنَّف في القناة الصحيحة في GA4')),
+    'tpl:keyword-plan': (('Free template: keyword research and mapping plan', 'Excel sheet with priority scores and a cannibalisation check'),
+                         ('قالب مجاني: خطة الكلمات المفتاحية', 'ورقة Excel بدرجات الأولوية وتنبيه تنافس الصفحات')),
+    'tpl:content-audit': (('Free template: content audit', 'Paste a Search Console export and decide page by page'),
+                          ('قالب مجاني: تدقيق المحتوى', 'الصق تصدير Search Console وقرّر لكل صفحة')),
+    'tpl:technical-seo-checklist': (('Free template: technical SEO checklist', '48 checks, each with where to check it'),
+                                    ('قالب مجاني: قائمة فحص السيو التقني', '48 بندًا، ولكل بند مكان التحقق منه')),
+    'tpl:local-seo-checklist': (('Free template: local SEO checklist', 'Google Business Profile, reviews, branch pages'),
+                                ('قالب مجاني: قائمة فحص السيو المحلي', 'ملف النشاط على جوجل والمراجعات وصفحات الفروع')),
+    'tpl:monthly-seo-report': (('Free template: monthly SEO report', 'Search Console and GA4 numbers with monthly and yearly change'),
+                               ('قالب مجاني: التقرير الشهري للسيو', 'أرقام Search Console وGA4 مع التغير الشهري والسنوي')),
+}
+TOOL_BY_WORD = [  # first match on the slug wins
+    ('robots', ['robots-txt-tester']), ('index', ['robots-txt-tester', 'tpl:technical-seo-checklist']),
+    ('crawl', ['robots-txt-tester']), ('ai-', ['robots-txt-tester']), ('geo', ['robots-txt-tester']),
+    ('hreflang', ['hreflang-generator']), ('multilingual', ['hreflang-generator']), ('international', ['hreflang-generator']),
+    ('schema', ['schema-generator']), ('rich', ['schema-generator']),
+    ('title', ['serp-preview']), ('meta', ['serp-preview']), ('ctr', ['serp-preview']),
+    ('business-profile', ['tpl:local-seo-checklist', 'schema-generator']), ('local', ['tpl:local-seo-checklist', 'schema-generator']),
+    ('maps', ['tpl:local-seo-checklist']), ('review', ['tpl:local-seo-checklist']), ('clinic', ['tpl:local-seo-checklist', 'schema-generator']),
+    ('keyword', ['tpl:keyword-plan']), ('search-console', ['tpl:monthly-seo-report', 'tpl:content-audit']),
+    ('analytics', ['utm-builder', 'tpl:monthly-seo-report']), ('ga4', ['utm-builder']), ('utm', ['utm-builder']),
+    ('report', ['tpl:monthly-seo-report']), ('audit', ['tpl:technical-seo-checklist', 'tpl:content-audit']),
+    ('content', ['tpl:content-audit', 'serp-preview']), ('speed', ['tpl:technical-seo-checklist']), ('web-vitals', ['tpl:technical-seo-checklist']),
+    ('types-of-seo', ['tpl:technical-seo-checklist']),
+    ('technical', ['tpl:technical-seo-checklist', 'robots-txt-tester']), ('ecommerce', ['schema-generator', 'serp-preview']),
+    ('product', ['schema-generator']), ('salla', ['schema-generator']), ('shopify', ['schema-generator']),
+    ('backlink', ['tpl:monthly-seo-report']), ('tools', ['serp-preview', 'robots-txt-tester']),
+]
+
+def tools_box(lang, S):
+    keys = S.get('tools')
+    if keys is None:
+        keys = next((v for w, v in TOOL_BY_WORD if w in S['slug']), [])
+    d = ' dir="rtl"' if lang == 'ar' else ''
+    i = 0 if lang == 'en' else 1
+    hub = '/tools/' if lang == 'en' else '/ar/tools/'
+    items = []
+    for k in keys[:2]:
+        title, sub = TOOL_INFO[k][i]
+        href = (f'/tools/templates/{k[4:]}-{lang}.xlsx' if k.startswith('tpl:') else f'{hub}{k}/')
+        items.append(f'<li><a href="{href}">{title}<span>{sub}</span></a></li>')
+    items.append(f'<li><a href="{hub}">' + ('All free SEO tools and templates<span>Five tools and five Excel templates, no sign-up</span>' if lang == 'en'
+                 else 'كل أدوات وقوالب السيو المجانية<span>خمس أدوات وخمسة قوالب Excel بلا تسجيل</span>') + '</a></li>')
+    h = 'Free tools' if lang == 'en' else 'أدوات مجانية'
+    return f'<aside class="inbody"{d}><p class="inbody-h">{h}</p><ul>\n' + '\n'.join(items) + '\n</ul></aside>\n\n'
+
 def build(lang, S):
     L = S[lang]; slug = S['slug']; date = S['date']
     tpl_path = f'{REPO}/articles/sitemap/index.html' if lang == 'en' else f'{REPO}/ar/articles/sitemap/index.html'
@@ -113,7 +173,7 @@ def build(lang, S):
       <div class="prose">
 {L["body"]}
 
-        <h2 id="faq"{d}>{faq_h}</h2>
+        {'' if ('/tools/' in L["body"] or S.get('tools') == []) else tools_box(lang, S)}<h2 id="faq"{d}>{faq_h}</h2>
         <div class="faq">{faq_html}
         </div>
       </div>
