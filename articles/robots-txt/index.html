@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>robots.txt: What It Does, With Ready Examples | Ahmed Abd-Elmawgoud</title>
+<meta name="description" content="What robots.txt controls and what it does not, the syntax that matters, ready examples for stores and WordPress, the mistakes that hide whole sites from Google, and how to test the file.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ahmedelmawgod.github.io/articles/robots-txt/">
+<link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/robots-txt/">
+<link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/robots-txt/">
+<link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/robots-txt/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ahmed Abd-Elmawgoud">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://ahmedelmawgod.github.io/articles/robots-txt/">
+<meta property="og:title" content="robots.txt: what it does, with ready examples">
+<meta property="og:description" content="robots.txt controls crawling, not indexing. The lines that matter, examples for stores and WordPress, and the one mistake that removes a site from Google.">
+<meta property="og:image" content="https://ahmedelmawgod.github.io/assets/img/robots-txt-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Title card for the article robots.txt: what it does, with ready examples, by Ahmed Abd-Elmawgoud.">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:modified_time" content="2026-12-24">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="robots.txt: what it does, with ready examples">
+<meta name="twitter:description" content="robots.txt controls crawling, not indexing. The lines that matter, examples for stores and WordPress, and the one mistake that removes a site from Google.">
+<meta name="twitter:image" content="https://ahmedelmawgod.github.io/assets/img/robots-txt-en.png">
+<meta name="twitter:image:alt" content="Title card for the article robots.txt: what it does, with ready examples, by Ahmed Abd-Elmawgoud.">
+<meta name="theme-color" content="#051C2C">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=e8d1381e">
+<link rel="stylesheet" href="/assets/lang.css?v=f5dce031">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://ahmedelmawgod.github.io/articles/robots-txt/#article","headline":"robots.txt: what it does, with ready examples","description":"What robots.txt controls and what it does not, the syntax that matters, ready examples for stores and WordPress, the mistakes that hide whole sites from Google, and how to test the file.","inLanguage":"en","datePublished":"2026-12-24","dateModified":"2026-12-24","image":"https://ahmedelmawgod.github.io/assets/img/robots-txt-en.png","author":{"@id":"https://ahmedelmawgod.github.io/#person"},"publisher":{"@id":"https://ahmedelmawgod.github.io/#organization"},"mainEntityOfPage":"https://ahmedelmawgod.github.io/articles/robots-txt/","about":[{"@type":"Thing","name":"robots.txt"},{"@type":"Thing","name":"crawling"},{"@type":"Thing","name":"technical SEO"}],"isPartOf":{"@id":"https://ahmedelmawgod.github.io/#website"}},{"@type":"Person","@id":"https://ahmedelmawgod.github.io/#person","name":"Ahmed Abd-Elmawgoud","url":"https://ahmedelmawgod.github.io/","jobTitle":"SEO Specialist","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"email":"mailto:ahmedelmawgod@gmail.com","telephone":"+201146441648","knowsLanguage":["ar","en"],"sameAs":["https://www.linkedin.com/in/ahmedelmawgod/","https://github.com/ahmedelmawgod","https://himalayas.app/@ahmedabd-elmawgoud","https://dev.to/ahmedelmawgod","https://medium.com/@ahmedelmawgod","https://substack.com/@ahmedabdelmawgoud3","https://www.pinterest.com/elmawgodai/","https://wuzzuf.net/me/Ahmed-abdelmawgod-ceefeee315","https://writeupcafe.com/author/ahmedabdelmawgoudahmed_elmawgo"],"alternateName":["أحمد عبد الموجود","Ahmed Elmawgoud"]},{"@type":"Organization","@id":"https://ahmedelmawgod.github.io/#organization","name":"Ahmed Abd-Elmawgoud","alternateName":["Ahmed Elmawgoud","أحمد عبد الموجود"],"url":"https://ahmedelmawgod.github.io/","logo":{"@type":"ImageObject","url":"https://ahmedelmawgod.github.io/icon-512.png","width":512,"height":512},"image":"https://ahmedelmawgod.github.io/icon-512.png","email":"mailto:ahmedelmawgod@gmail.com","telephone":"+201146441648","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/ahmedelmawgod/"],"founder":{"@id":"https://ahmedelmawgod.github.io/#person"}},{"@type":"WebSite","@id":"https://ahmedelmawgod.github.io/#website","url":"https://ahmedelmawgod.github.io/","name":"Ahmed Abd-Elmawgoud","alternateName":["Ahmed Abd-Elmawgoud SEO","Ahmed Elmawgoud","ahmedelmawgod"],"inLanguage":"en","publisher":{"@id":"https://ahmedelmawgod.github.io/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmedelmawgod.github.io/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://ahmedelmawgod.github.io/articles/"},{"@type":"ListItem","position":3,"name":"robots.txt","item":"https://ahmedelmawgod.github.io/articles/robots-txt/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does robots.txt stop a page from appearing in Google?","acceptedAnswer":{"@type":"Answer","text":"No. It stops crawling, not indexing. A blocked URL can still appear if other pages link to it. To keep a page out of results, allow crawling and use a noindex meta tag or header."}},{"@type":"Question","name":"Where must robots.txt be placed?","acceptedAnswer":{"@type":"Answer","text":"At the root of the host, for example https://example.com/robots.txt. A file in a subfolder is ignored, and each subdomain needs its own file."}},{"@type":"Question","name":"Do I need a robots.txt at all?","acceptedAnswer":{"@type":"Answer","text":"No. Without one, crawlers assume everything may be crawled. Most sites still benefit from a short file with a Sitemap line and rules for cart, search and filter URLs."}},{"@type":"Question","name":"Does Google support Crawl-delay?","acceptedAnswer":{"@type":"Answer","text":"No. Google ignores Crawl-delay. Bing and some other crawlers respect it."}},{"@type":"Question","name":"Should I block AI crawlers?","acceptedAnswer":{"@type":"Answer","text":"It depends on whether you want your content used or cited by those systems. Blocking GPTBot or Google-Extended does not change your ranking in normal Google Search."}}]}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/img/mark-ahmed-elmawgoud.svg" alt="" width="512" height="512" fetchpriority="high"><span class="brand-name">Ahmed Abd-Elmawgoud</span><span class="brand-role">SEO Specialist, Cairo, Egypt</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <div class="head-right">
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/#results">Results</a>
+        <a href="/case-studies/">Case studies</a>
+        <a href="/services/">Services</a>
+        <a href="/articles/" class="active" aria-current="page">Articles</a>
+        <a href="/about/">About</a>
+        <a href="/cv/">CV</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-actions">
+        <a class="audit-cta" href="/audit/">Paid audit</a>
+        <a class="lang-pill" href="/ar/articles/robots-txt/" hreflang="ar" lang="ar">العربية</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/articles/">Articles</a></li><li aria-current="page">robots.txt</li></ol></nav>
+      <h1>robots.txt: what it does, with ready examples</h1>
+      <p class="source"><a href="/about/">By Ahmed Abd-Elmawgoud</a> &middot; Published December 24, 2026</p>
+      <p class="lede">robots.txt is a plain text file at the root of a domain that tells crawlers which paths they may fetch. It is one of the smallest files on a site and one of the few that can remove a whole site from Google with one line.</p>
+      <p class="answer"><strong>Quick answer:</strong> robots.txt controls crawling, not indexing. Use it to stop crawlers wasting time on cart, checkout, internal search and filter URLs, and to point to your sitemap. Never use it to hide a page from results: a blocked page can still be indexed from links. To keep a page out of Google, allow crawling and add a noindex tag.</p>
+    </div>
+  </div>
+
+  <div style="background:#fff;border-block-end:1px solid #D5DADD">
+    <div class="wrap" style="padding-top:26px;padding-bottom:26px">
+      <figure style="margin:0">
+        <img src="/assets/img/robots-txt-en.webp" width="1200" height="630" alt="Title card for the article robots.txt: what it does, with ready examples, by Ahmed Abd-Elmawgoud." decoding="async" style="display:block;width:100%;max-width:760px;height:auto;margin-inline:auto;border-radius:14px;box-shadow:0 12px 34px rgba(5,28,44,.14)">
+      </figure>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="prose">
+
+        <h2 id="what">What robots.txt controls</h2>
+        <p>The file lives at exactly <code>https://yourdomain.com/robots.txt</code>. Well-behaved crawlers, including Googlebot and Bingbot, read it before crawling and skip the paths it disallows. It applies per host: <code>www</code>, a subdomain and the bare domain each need their own file.</p>
+        <p>What it does not do is just as important. It does not remove pages from Google's index, it does not hide content from people, and malicious bots ignore it. Google can index a URL it is not allowed to crawl if other pages link to it, showing it with no description.</p>
+
+        <h2 id="syntax">The lines that matter</h2>
+        <ul>
+          <li><strong>User-agent:</strong> which crawler the group applies to. <code>*</code> means all.</li>
+          <li><strong>Disallow:</strong> a path the crawler should not fetch. <code>Disallow: /</code> blocks the entire site.</li>
+          <li><strong>Allow:</strong> an exception inside a disallowed folder. The more specific rule wins.</li>
+          <li><strong>Sitemap:</strong> the full URL of your XML sitemap. You can list more than one.</li>
+          <li><strong>Wildcards:</strong> <code>*</code> matches any characters and <code>$</code> marks the end of a URL, so <code>Disallow: /*?sort=</code> blocks sorted versions of every page.</li>
+        </ul>
+        <p>Google ignores <code>Crawl-delay</code> and <code>Noindex</code> lines in robots.txt. Paths are case-sensitive.</p>
+
+        <h2 id="examples">Ready examples</h2>
+        <p><strong>An online store</strong> that keeps crawlers away from pages with no search value:</p>
+        <div class="ex-scroll"><pre style="direction:ltr;text-align:left;background:#F4F6F8;border:1px solid #DDE3EA;border-radius:12px;padding:14px;overflow-x:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.7">User-agent: *
+Disallow: /cart
+Disallow: /checkout
+Disallow: /*?sort=
+Disallow: /search
+
+Sitemap: https://example.com/sitemap.xml</pre></div>
+        <p><strong>WordPress:</strong> the default virtual file blocks <code>/wp-admin/</code> and allows <code>admin-ajax.php</code>. That is usually enough. Do not block <code>/wp-content/</code> or <code>/wp-includes/</code>: Google needs the CSS and JavaScript there to render the page.</p>
+        <p><strong>Shopify, Salla and Zid</strong> generate the file for you with sensible rules for cart, checkout and filters. Shopify lets you edit it through a <code>robots.txt.liquid</code> template; change it only for a clear reason.</p>
+
+        <aside class="inbody"><p class="inbody-h">Related, inside the site</p><ul>
+<li><a href="/articles/sitemap/">Sitemap not working<span>The Sitemap line and the sitemap itself</span></a></li>
+<li><a href="/articles/product-pages-not-indexed/">Pages not indexed<span>When robots.txt is the reason</span></a></li>
+</ul></aside>
+
+        <h2 id="mistakes">Mistakes that cost traffic</h2>
+        <ol>
+          <li><strong><code>Disallow: /</code> left over from staging.</strong> The most expensive line in SEO. Developers block the test site, the file is copied to the live site, and traffic disappears within days.</li>
+          <li><strong>Blocking CSS and JavaScript.</strong> Google renders pages like a browser. If it cannot load the files, it may misread the layout and the mobile version.</li>
+          <li><strong>Using robots.txt to remove indexed pages.</strong> Blocking a page that is already indexed stops Google seeing the noindex tag you added, so it stays in results longer.</li>
+          <li><strong>Blocking the sitemap's own URLs.</strong> If the sitemap lists URLs that robots.txt blocks, Search Console reports them as "Blocked by robots.txt" and they never get crawled.</li>
+          <li><strong>The file returns an error.</strong> If robots.txt returns a 5xx server error, Google may pause crawling the site. A 404 is treated as "no rules", which is fine.</li>
+        </ol>
+
+        <h2 id="test">How to test it</h2>
+        <ul>
+          <li>Open <code>/robots.txt</code> in a browser and read every line.</li>
+          <li>In Search Console, the robots.txt report under Settings shows the version Google fetched, when, and any parsing problems.</li>
+          <li>Use URL Inspection on an important page: it says whether crawling is allowed.</li>
+          <li>After any change, recheck the Pages report a week later for new "Blocked by robots.txt" entries.</li>
+        </ul>
+
+        <h2 id="ai">robots.txt and AI crawlers</h2>
+        <p>AI companies publish their own user-agents, such as GPTBot for OpenAI and Google-Extended for some Google AI uses. You can disallow them by name. Blocking them keeps your content out of those systems' training or answers, depending on the bot; it does not affect normal Google Search ranking, which uses Googlebot. Decide per bot based on whether you want to be cited in AI answers.</p>
+
+
+        <h2 id="faq">Questions</h2>
+        <div class="faq">
+          <details><summary>Does robots.txt stop a page from appearing in Google?</summary><p>No. It stops crawling, not indexing. A blocked URL can still appear if other pages link to it. To keep a page out of results, allow crawling and use a noindex meta tag or header.</p></details>
+          <details><summary>Where must robots.txt be placed?</summary><p>At the root of the host, for example https://example.com/robots.txt. A file in a subfolder is ignored, and each subdomain needs its own file.</p></details>
+          <details><summary>Do I need a robots.txt at all?</summary><p>No. Without one, crawlers assume everything may be crawled. Most sites still benefit from a short file with a Sitemap line and rules for cart, search and filter URLs.</p></details>
+          <details><summary>Does Google support Crawl-delay?</summary><p>No. Google ignores Crawl-delay. Bing and some other crawlers respect it.</p></details>
+          <details><summary>Should I block AI crawlers?</summary><p>It depends on whether you want your content used or cited by those systems. Blocking GPTBot or Google-Extended does not change your ranking in normal Google Search.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="related">
+    <div class="wrap">
+      <h2>Read next</h2>
+      <p style="margin:0 0 24px;max-width:70ch">robots.txt and the sitemap are the first two files I read on any site. The <a href="/services/technical-seo/">technical SEO page</a> covers the rest of the crawl checks, and the <a href="/audit/">paid audit</a> ranks what is blocking your pages.</p>
+      <ul>
+        <li><a href="/services/technical-seo/">Technical SEO<span>Crawling, indexing and site files</span></a></li>
+        <li><a href="/articles/sitemap/">Sitemap not working<span>Reading the file before Search Console</span></a></li>
+        <li><a href="/audit/">Paid audit<span>robots.txt is checked in every audit</span></a></li>
+      </ul>
+    </div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <div class="foot-brand">
+        <p class="foot-name"><a href="/"><img class="foot-logo" src="/assets/img/logo-ahmed-elmawgoud-reversed.svg" onerror="this.onerror=null;this.src='/assets/img/logo-ahmed-elmawgoud-reversed.png'" alt="Ahmed Elmawgoud, SEO specialist" width="1024" height="509" loading="lazy"></a></p>
+        <p class="foot-role">Technical, eCommerce and local SEO for online stores and service brands in Egypt, Saudi Arabia and the UAE.</p>
+        <ul class="foot-contact">
+          <li><span>Email</span><a href="mailto:ahmedelmawgod@gmail.com"><bdi dir="ltr">ahmedelmawgod@gmail.com</bdi></a></li>
+          <li><span>WhatsApp</span><a href="https://wa.me/201146441648" rel="noopener"><bdi dir="ltr">+20 114 644 1648</bdi></a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ahmedelmawgod/" rel="noopener">in/ahmedelmawgod</a></li>
+        </ul>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <div class="foot-col">
+          <h2 class="foot-h">Services</h2>
+          <ul>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/ecommerce-seo/">eCommerce SEO</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/geo/">GEO (AI search)</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Work</h2>
+          <ul>
+            <li><a href="/case-studies/">Case studies</a></li>
+            <li><a href="/articles/">Articles</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Site</h2>
+          <ul>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/cv/">CV</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/audit/">Paid audit</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="/sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-legal">
+      <p>© 2026 Ahmed Abd-Elmawgoud, Cairo, Egypt</p>
+      <a class="foot-lang" href="/ar/articles/sitemap/" hreflang="ar" lang="ar">العربية</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/nav.js?v=38a2ff6c" defer></script>
+</body>
+</html>
