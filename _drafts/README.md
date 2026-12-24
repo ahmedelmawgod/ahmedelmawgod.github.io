@@ -20,7 +20,9 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
   Update the row's status (O), publish date (P), live URLs (Q, R) and Doc link (S).
 
 ## Next up (24 Dec, end of day)
-- Written so far: 8 published + 02_google_search_console (A01) + 03_website_speed (A02) = 10 of 100.
+- Written so far (24 Dec, 18:40 UTC): 8 published + data page + drafts 01 C02, 02 A01, 03 A02, 04 A03, 05 A04, 06 A05, 07 A06, 08 A08, 09 A09 = 17 of 100.
+  Next in calendar order: A12 types-of-seo, A16 backlink-check, A17 ai-overviews, A19 google-indexing, A22 hreflang, A23, A25, A28, A42, A43, A44, A45.
+  Check a new spec with scratchpad check.sh (throwaway main worktree; links to earlier-numbered drafts show as BROKEN and are fine).
 - `01_seo_expert.py` (C02, /seo-expert/) is written: a commercial page, SPEC kind="page", built from /seo-cairo/ by its own build().
   publish_draft.sh handles kind=page. It goes first on Sun 27 Dec. Instinct must add /seo-expert/ and /ar/seo-expert/ to the sitemap.
 - Also live outside the cap: /articles/ecommerce-seo-data/ (data asset, PR #25, 24 Dec).
