@@ -3,7 +3,7 @@
 Links to earlier-numbered drafts are allowed. Prints only problems, then CHECKED n.
 Check only new specs. For more than 3, run shards in parallel: SHARD=1 checkall.py a b & SHARD=2 checkall.py c d & wait"""
 import sys, os, re, json, subprocess as sp, importlib.util, glob, time
-S = '/tmp/claude-0/s/123096095789/scratchpad'; R = '/home/user/ahmedelmawgod.github.io'; N = int(os.environ.get('SHARD', '0')); V = S + (f'/vt{N}' if N else '/vt'); PORT = str(8797 + N); T = os.path.dirname(os.path.abspath(__file__))
+S = '/tmp/claude-0/s/123096095789/scratchpad'; R = '/home/user/ahmedelmawgod.github.io'; N = int(os.environ.get('SHARD', '0')); V = S + (f'/vt{N}' if N else '/vt'); PORT = str(8810 + N); T = os.path.dirname(os.path.abspath(__file__))
 sys.dont_write_bytecode = True
 def sh(c, **k): return sp.run(c, shell=True, capture_output=True, text=True, **k)
 def load(p):
