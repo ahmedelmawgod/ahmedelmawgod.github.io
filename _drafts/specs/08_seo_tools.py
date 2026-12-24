@@ -16,7 +16,7 @@ SPEC = {
   "about": ["SEO tools", "Google Search Console", "Semrush", "Ahrefs"],
   "body": """
         <h2 id="free">The free tools every site needs</h2>
-        <table class="stat-table">
+        <div class="ex-scroll"><table class="stat-table" style="min-width:520px">
           <thead><tr><th scope="col">Tool</th><th scope="col">What it answers</th></tr></thead>
           <tbody>
             <tr><th scope="row"><a href="/articles/google-search-console/">Google Search Console</a></th><td>Which searches show your site, clicks and positions, indexing problems</td></tr>
@@ -27,7 +27,7 @@ SPEC = {
             <tr><th scope="row">Bing Webmaster Tools</th><td>Indexing in Bing, which also feeds some AI assistants</td></tr>
             <tr><th scope="row">Google Tag Manager</th><td>Tracking calls, WhatsApp and forms without editing code</td></tr>
           </tbody>
-        </table>
+        </table></div>
         <p>Search Console is the one tool no paid product replaces: it is the only place that shows how Google itself sees your site.</p>
 
         <h2 id="crawler">A crawler, once the site grows</h2>
@@ -88,7 +88,7 @@ SPEC = {
   "about": ["أدوات السيو", "Google Search Console", "سيمرش", "Ahrefs"],
   "body": f"""
         <h2 id="free" dir="rtl">الأدوات المجانية التي يحتاجها كل موقع</h2>
-        <table class="stat-table">
+        <div class="ex-scroll"><table class="stat-table" style="min-width:520px">
           <thead><tr><th dir="rtl" scope="col">الأداة</th><th dir="rtl" scope="col">ما الذي تجيب عنه</th></tr></thead>
           <tbody>
             <tr><th dir="rtl" scope="row" style="white-space:normal"><a href="/ar/articles/google-search-console/">{B('Google Search Console')}</a></th><td dir="rtl">أي عمليات بحث يظهر لها موقعك، والنقرات والترتيب، ومشكلات الفهرسة</td></tr>
@@ -99,7 +99,7 @@ SPEC = {
             <tr><th dir="rtl" scope="row" style="white-space:normal">{B('Bing Webmaster Tools')}</th><td dir="rtl">الفهرسة في بينج، وهي تغذي أيضًا بعض المساعدات الذكية</td></tr>
             <tr><th dir="rtl" scope="row" style="white-space:normal">{B('Google Tag Manager')}</th><td dir="rtl">تتبع المكالمات وواتساب والنماذج دون تعديل الكود</td></tr>
           </tbody>
-        </table>
+        </table></div>
         <p dir="rtl">{B('Search Console')} هي الأداة الوحيدة التي لا يعوضها منتج مدفوع، فهي المكان الوحيد الذي يُظهر كيف يرى جوجل نفسه موقعك.</p>
 
         <h2 id="crawler" dir="rtl">زاحف حين يكبر الموقع</h2>
