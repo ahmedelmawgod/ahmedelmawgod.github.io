@@ -20,9 +20,12 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
   Update the row's status (O), publish date (P), live URLs (Q, R) and Doc link (S).
 
 ## Next up (24 Dec, end of day)
-- Written so far (24 Dec, 18:45 UTC): 8 published + drafts 01–12 (C02, A01, A02, A03, A04, A05, A06, A08, A09, A12, A16, A17) = 20 of 100. 24 Dec (Cairo) reached its 20.
-  Next in calendar order: A19 google-indexing, A22 hreflang, A23 seo-content-writing, A25 semrush-vs-ahrefs, A28 arabic-seo, A42, A43, A44, A45, then the master-sheet order.
-  Check a new spec with scratchpad check.sh (throwaway main worktree; links to earlier-numbered drafts show as BROKEN and are fine).
+- Written so far (24 Dec, 21:10 UTC): 8 published + drafts 01-32 = 40 of 100. 24 Dec (Cairo) reached its 40 (Ahmed raised the pace to 40 a day that night).
+  Drafts 13-32: A19, A22, A23, A25, A28, A42, A43, A44, A45, A21, A24, A26, A27, A29, A30, A31, A32, A33, A34, A35.
+  Next in calendar order: A36 youtube-seo (33), A37 seo-strategy, A38 seo-report, A39 seo-checklist, A40, A41, A46, A47, then B02, B08, B03, B14, B04, B01 and on in the master-sheet order.
+  How: write a compact source file and run `python3 _drafts/tools/mk.py <source> _drafts/specs` (format at the top of mk.py), then `_drafts/tools/checkall.py <new specs>`
+  (for more than 3, in parallel shards: SHARD=1 ... & SHARD=2 ... & wait). Links may only point to live pages or lower-numbered drafts.
+  Prices in A25 (Semrush, Ahrefs) are from Dec 2026: recheck them on the day it is published (planned 13 Jan or later).
 - `01_seo_expert.py` (C02, /seo-expert/) is written: a commercial page, SPEC kind="page", built from /seo-cairo/ by its own build().
   publish_draft.sh handles kind=page. It goes first on Sun 27 Dec. Instinct must add /seo-expert/ and /ar/seo-expert/ to the sitemap.
 - Also live outside the cap: /articles/ecommerce-seo-data/ (data asset, PR #25, 24 Dec).
