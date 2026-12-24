@@ -8,7 +8,7 @@ title: (site name is appended)   desc:   h1:   card: line 1 | line 2   pill:   c
 lede:   ans:   about: a; b   rel: /url/ | title | sub (x3)   next: closing text
 optional: og: (default h1), ogd: and cd: (default desc)
 body:
-## id | Heading      ### Heading      - bullet      1. numbered      plain line = paragraph
+## id | Heading      ### Heading      - bullet      1. numbered (a list that starts at 7. gets start=7)      plain line = paragraph
 | a | b |            table rows (first row = header)      ``` ... ``` code block
 faq:
 ? question
@@ -73,7 +73,8 @@ def body(lines, ar):
             tag = 'ul' if l.startswith('- ') else 'ol'; pat = r'- ' if tag == 'ul' else r'\d+\. '; items = []
             while i < len(lines) and re.match(pat, lines[i]):
                 items.append(f'\n          <li{d}>{I(re.sub("^" + pat, "", lines[i].strip()))}</li>'); i += 1
-            out.append(f'<{tag}>' + ''.join(items) + f'\n        </{tag}>'); continue
+            st = '' if tag == 'ul' or m.group(1) == '1. ' else f' start="{m.group(1)[:-2]}"'
+            out.append(f'<{tag}{st}>' + ''.join(items) + f'\n        </{tag}>'); continue
         out.append(f'<p{d}>{I(l.strip())}</p>'); i += 1
     return '\n' + '\n'.join(x if x.startswith('\n') else '        ' + x for x in out) + '\n'
 
