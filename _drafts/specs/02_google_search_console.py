@@ -11,7 +11,7 @@ SPEC = {
   "card_desc": "Domain or URL-prefix property, verification, and the five reports that explain your traffic: Performance, Pages, URL Inspection, Sitemaps and Core Web Vitals.",
   "crumb": "Google Search Console",
   "h1": "Google Search Console: a practical guide from setup to reports",
-  "lede": "Search Console is Google's free tool for site owners. It shows which searches bring people to your site, which pages Google has indexed and why others are left out, and what is broken. Every number in my case studies comes from it.",
+  "lede": "Search Console is Google's free tool for site owners. It shows which searches bring people to your site, which pages Google has indexed and why others are left out, and what is broken. Until 2015 it was called Google Webmaster Tools, and many people still search for it by that name. Every number in my case studies comes from it.",
   "answer": "Add your site as a Domain property, verify it with a DNS record, and submit your sitemap. Then read five reports: Performance for clicks and searches, Pages for indexing, URL Inspection for a single page, Sitemaps for discovery, and Core Web Vitals for speed. A 15-minute weekly check of those five catches most problems before they cost traffic.",
   "about": ["Google Search Console", "indexing", "SEO reporting"],
   "body": """
@@ -96,7 +96,7 @@ SPEC = {
   "card_desc": "نوع الموقع والتحقق منه، والتقارير الخمسة التي تشرح زياراتك: الأداء، والصفحات، وفحص الرابط، وخرائط الموقع، ومؤشرات أداء الويب.",
   "crumb": "جوجل سيرش كونسول",
   "h1": f"جوجل سيرش كونسول ({B('Google Search Console')}): دليل عملي من الإضافة إلى قراءة التقارير",
-  "lede": "سيرش كونسول أداة مجانية من جوجل لأصحاب المواقع. تعرض عمليات البحث التي تجلب الناس إلى موقعك، والصفحات التي فهرسها جوجل ولماذا تُركت غيرها، وما المعطل. وكل رقم في دراسات الحالة عندي مأخوذ منها.",
+  "lede": "سيرش كونسول أداة مجانية من جوجل لأصحاب المواقع. تعرض عمليات البحث التي تجلب الناس إلى موقعك، والصفحات التي فهرسها جوجل ولماذا تُركت غيرها، وما المعطل. وكان اسمها حتى عام <bdi dir=\"ltr\">2015</bdi> «أدوات مشرفي المواقع» (<bdi dir=\"ltr\">Google Webmaster Tools</bdi>)⁠، ولا يزال كثيرون يبحثون عنها بهذا الاسم. وكل رقم في دراسات الحالة عندي مأخوذ منها.",
   "answer": f"أضف موقعك كخاصية نطاق ({B('Domain')})، وتحقق منه بسجل {B('DNS')}، وأرسل خريطة الموقع. ثم اقرأ خمسة تقارير: الأداء للنقرات وعمليات البحث، والصفحات للفهرسة، وفحص الرابط لصفحة واحدة، وخرائط الموقع للاكتشاف، ومؤشرات أداء الويب للسرعة. فحص أسبوعي مدته ربع ساعة لهذه الخمسة يكتشف أغلب المشاكل قبل أن تكلفك زيارات.",
   "about": ["Google Search Console", "الفهرسة", "تقارير السيو"],
   "body": f"""
