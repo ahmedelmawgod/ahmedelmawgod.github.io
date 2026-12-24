@@ -8,10 +8,11 @@ cp $SPEC $W/spec.py; cp _drafts/tools/gen.py _drafts/tools/render.js _drafts/too
 SLUG=$(python3 -c "import importlib.util as u;s=u.spec_from_file_location('s','$W/spec.py');m=u.module_from_spec(s);s.loader.exec_module(m);print(m.SPEC['slug'])")
 TODAY=$(TZ=Africa/Cairo date +%F)
 git checkout -q main && git pull -q && git checkout -q -B claude/publish-$SLUG
-python3 $W/gen.py $W/spec.py --date=$TODAY
+KIND=$(python3 -c "import importlib.util as u;s=u.spec_from_file_location('s','$W/spec.py');m=u.module_from_spec(s);s.loader.exec_module(m);print(m.SPEC.get('kind','article'))")
+if [ "$KIND" = page ]; then python3 $W/spec.py $R; PAGES="/$SLUG/ /ar/$SLUG/"; ADD="$SLUG ar/$SLUG"; else python3 $W/gen.py $W/spec.py --date=$TODAY; PAGES="/articles/$SLUG/ /ar/articles/$SLUG/ /articles/ /ar/articles/"; ADD="articles ar/articles assets/img"; fi
 (curl -s localhost:8765/ >/dev/null || (python3 -m http.server 8765 >/dev/null 2>&1 &)); sleep 1
-cd $W && OUT=$(NODE_PATH=$(npm root -g 2>/dev/null) node render.js /articles/$SLUG/ /ar/articles/$SLUG/ /articles/ /ar/articles/ 2>&1); echo "$OUT"; [ -z "$OUT" ] || { echo RENDER ISSUES; exit 1; }
-cd $R && git add articles ar/articles assets/img && git commit -q -m "New article (AR + EN): $SLUG
+cd $W && OUT=$(NODE_PATH=$(npm root -g 2>/dev/null) node render.js $PAGES 2>&1); echo "$OUT"; [ -z "$OUT" ] || { echo RENDER ISSUES; exit 1; }
+cd $R && git add $ADD && git commit -q -m "New $KIND (AR + EN): $SLUG
 
 Scheduled publish from claude/scheduled-articles ($TODAY). Max 5 a week.
 sitemap.xml / sitemap.html untouched.

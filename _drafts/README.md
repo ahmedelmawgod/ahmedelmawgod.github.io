@@ -21,7 +21,8 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
 
 ## Next up (24 Dec, end of day)
 - Written so far: 8 published + 02_google_search_console (A01) + 03_website_speed (A02) = 10 of 100.
-- FIRST on 25 Dec: write `01_seo_expert.py` (C02, /seo-expert/, a commercial page, not an article).
-  It must exist before Sun 27 Dec, because publish_draft.sh publishes the lowest number first.
+- `01_seo_expert.py` (C02, /seo-expert/) is written: a commercial page, SPEC kind="page", built from /seo-cairo/ by its own build().
+  publish_draft.sh handles kind=page. It goes first on Sun 27 Dec. Instinct must add /seo-expert/ and /ar/seo-expert/ to the sitemap.
+- Also live outside the cap: /articles/ecommerce-seo-data/ (data asset, PR #25, 24 Dec).
 - `_drafts/tools/draft.sh <spec> <ID>` runs the throwaway-worktree check, commits the spec here, and builds the doc HTML.
   Note that its paths point at the session scratchpad, so adjust them in a fresh clone.
