@@ -44,7 +44,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/case-studies/rabeh/"/>
     <image:image>
       <image:loc>https://ahmedelmawgod.github.io/assets/img/case-rabeh-en.png</image:loc>
-      <image:title>Rabeh: clicks up 175% in 28 days</image:title>
+      <image:title>Rabeh: clicks up 197% in 28 days</image:title>
     </image:image>
   </url>
   <url>
@@ -55,7 +55,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/case-studies/rabeh/"/>
     <image:image>
       <image:loc>https://ahmedelmawgod.github.io/assets/img/case-rabeh-ar.png</image:loc>
-      <image:title>رابح: النقرات ارتفعت 175% في 28 يومًا</image:title>
+      <image:title>رابح: النقرات ارتفعت 197% في 28 يومًا</image:title>
     </image:image>
   </url>
   <url>
@@ -590,6 +590,204 @@
     <image:image>
       <image:loc>https://ahmedelmawgod.github.io/assets/img/sitemap-en.png</image:loc>
       <image:title>Sitemap not working: six failure states, and how to tell them apart</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/articles/core-web-vitals/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/core-web-vitals/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/core-web-vitals/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/core-web-vitals/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/core-web-vitals-en.png</image:loc>
+      <image:title>Core Web Vitals: what LCP, INP and CLS measure, and how to improve them</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/articles/core-web-vitals/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/core-web-vitals/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/core-web-vitals/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/core-web-vitals/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/core-web-vitals-ar.png</image:loc>
+      <image:title>مؤشرات أداء الويب الأساسية (Core Web Vitals): ما تقيسه وكيف تحسنها</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/articles/404-error/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/404-error/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/404-error/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/404-error/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/404-error-en.png</image:loc>
+      <image:title>404 errors and 301 redirects: fix them without losing rankings</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/articles/404-error/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/404-error/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/404-error/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/404-error/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/404-error-ar.png</image:loc>
+      <image:title>خطأ 404: ما معناه وكيف تصلحه دون أن تخسر ترتيبك</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/articles/google-reviews/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/google-reviews/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/google-reviews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/google-reviews/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/google-reviews-en.png</image:loc>
+      <image:title>Google reviews: how to ask for them and reply without breaking the rules</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/articles/google-reviews/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/google-reviews/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/google-reviews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/google-reviews/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/google-reviews-ar.png</image:loc>
+      <image:title>تقييمات جوجل: كيف تطلبها وترد عليها دون مخالفة السياسات</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/articles/guest-post/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/guest-post/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/guest-post/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/guest-post/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/guest-post-en.png</image:loc>
+      <image:title>Guest posting: when it helps and how to pick the right sites</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/articles/guest-post/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/guest-post/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/guest-post/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/guest-post/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/guest-post-ar.png</image:loc>
+      <image:title>الجيست بوست: متى يفيد وكيف تختار المواقع المناسبة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/articles/robots-txt/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/robots-txt/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/robots-txt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/robots-txt/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/robots-txt-en.png</image:loc>
+      <image:title>robots.txt: what it does, with ready examples</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/articles/robots-txt/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/robots-txt/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/robots-txt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/robots-txt/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/robots-txt-ar.png</image:loc>
+      <image:title>ملف robots.txt: ما يفعله وأمثلة جاهزة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/articles/schema-markup/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/schema-markup/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/schema-markup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/schema-markup/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/schema-markup-en.png</image:loc>
+      <image:title>Schema markup: what it adds to a site and how to test it</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/articles/schema-markup/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/schema-markup/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/schema-markup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/schema-markup/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/schema-markup-ar.png</image:loc>
+      <image:title>السكيما (البيانات المنظمة): ما تضيفه للموقع وكيف تختبرها</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/articles/seo-vs-sem/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/seo-vs-sem/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/seo-vs-sem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/seo-vs-sem/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/seo-vs-sem-en.png</image:loc>
+      <image:title>SEO vs SEM vs PPC: what each one buys you</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/articles/seo-vs-sem/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/seo-vs-sem/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/seo-vs-sem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/seo-vs-sem/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/seo-vs-sem-ar.png</image:loc>
+      <image:title>الفرق بين SEO وSEM والإعلانات المدفوعة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/articles/title-meta-description/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/title-meta-description/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/title-meta-description/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/title-meta-description/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/title-meta-description-en.png</image:loc>
+      <image:title>Title tags and meta descriptions that get the click</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/articles/title-meta-description/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/articles/title-meta-description/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/articles/title-meta-description/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/articles/title-meta-description/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/title-meta-description-ar.png</image:loc>
+      <image:title>عنوان الصفحة والوصف (Meta Description): كيف تكتبهما ليُنقر عليهما</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/case-studies/noomi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/case-studies/noomi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/case-studies/noomi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/case-studies/noomi/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/case-noomi-en.png</image:loc>
+      <image:title>Noomi: organic revenue up 132% in one month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.github.io/ar/case-studies/noomi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.github.io/case-studies/noomi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.github.io/ar/case-studies/noomi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.github.io/case-studies/noomi/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.github.io/assets/img/case-noomi-ar.png</image:loc>
+      <image:title>نومي: الإيراد العضوي ارتفع 132% في شهر</image:title>
     </image:image>
   </url>
 </urlset>
