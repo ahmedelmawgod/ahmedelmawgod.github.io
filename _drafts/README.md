@@ -16,11 +16,11 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
 - Every article also gets its own Google Doc (data table + Arabic + English), built with
   `_drafts/tools/doc.py <spec> <out.html> "<status>" <ID>` and uploaded as text/html into the Drive folder
   1ZBelGL_KVPNWpQMOOH7ARgq83VFLroSt (shared: anyone with the link can view; Instinct can edit).
-- Master sheet of all 48: spreadsheet 1kIzf9U137Iy9rj-Otz1QYPom412hbx_viUg2aIPSFkE (column B = ID).
+- Master sheet of all 100 (A/C = months 1–3, B01–B52 = months 4–6, rows 50–101): spreadsheet 1kIzf9U137Iy9rj-Otz1QYPom412hbx_viUg2aIPSFkE (column B = ID).
   Update the row's status (O), publish date (P), live URLs (Q, R) and Doc link (S).
 
 ## Next up (24 Dec, end of day)
-- Written so far: 8 published + 02_google_search_console (A01) + 03_website_speed (A02) = 10 of 48.
+- Written so far: 8 published + 02_google_search_console (A01) + 03_website_speed (A02) = 10 of 100.
 - FIRST on 25 Dec: write `01_seo_expert.py` (C02, /seo-expert/, a commercial page, not an article).
   It must exist before Sun 27 Dec, because publish_draft.sh publishes the lowest number first.
 - `_drafts/tools/draft.sh <spec> <ID>` runs the throwaway-worktree check, commits the spec here, and builds the doc HTML.
