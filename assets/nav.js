@@ -24,7 +24,7 @@
     if (e.target && e.target.closest && e.target.closest('a')) setOpen(false);
   });
 
-  var wide = window.matchMedia('(min-width:1101px)');
+  var wide = window.matchMedia('(min-width:1200px)');
   function onViewport() {
     if (wide.matches) setOpen(false);
   }
