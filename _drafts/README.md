@@ -8,7 +8,8 @@ not five days in a row, but a break after every 2 or 3 publishing days. The spli
 **publish Fri, Sat, Mon, Tue, Wed — no publishing Sun and Thu.** The exact days are our split of his words, so change them if he names others.
 The dates in the content plan and in the specs are only an order. Column P of the master sheet has the real planned dates (last one 1 May 2027).
 Published under this schedule: Fri 25 Dec seo-expert (PR #29). Next: Sat 26 Dec google-search-console, Mon 28 website-speed, Tue 29 keyword-research, Wed 30 google-business-profile.
-B51 (seasonal SEO) has to go out before Ramadan (about 8 Feb 2027), so when it is written, move it up to mid-January in the publishing order and in column P.
+B51 (seasonal SEO) has to go out before Ramadan (about 8 Feb 2027), so on 25 Dec it swapped places with A12 (types-of-seo): B51 is number 10 (6 Jan 2027) and must be written by 3 Jan as `10_seasonal_seo.py`, linking only to live pages and drafts 02-09; types-of-seo is number 78 (12 Apr 2027). Column P already shows this. Until B51 is written, number 10 is empty: publish 11 on 6 Jan only if B51 is still missing.
+The LinkedIn posts are timed after the articles, using column P. If a date in column P changes, tell the LinkedIn calendar session (session_011gHdfkKLvdnLq9eoKpMqvQ) or write it in the shared sheet.
 
 - `_drafts/specs/NN_slug.py` — articles waiting to be published, in publish order (NN).
 - `_drafts/published/` — specs already live.
@@ -35,7 +36,7 @@ Arabic CV PDF: built by `_drafts/tools/cv/cv_ar.py <repo>` (PR on 25 Dec). Chang
 ## Next up (24 Dec, end of day)
 - Written so far (25 Dec, 11:15 Cairo): 9 published (8 on 24 Dec + 01 seo-expert) + drafts 02-72 = 80 of 100. Day count: 24 Dec = 40, 25 Dec = 40 (limit 40 per Cairo day, so the next ones are for 26 Dec).
   Drafts 33-72: A36, A37, A38, A39, A40, A41, A46, A47, B02, B08, B03, B14, B04, B01, B06, B07, B05, B13, B11, B09, B12, B10, B21, B19, B16, B18, B17, B15, B23, B26, B20, B22, B24, B25, B28, B37, B27, B29, B30, B31.
-  Next in calendar order: B32 (73), B34, B36, B38, B33, B51 and on in the master-sheet order (rows 82+).
+  Next: B51 first (number 10), then B32 (73), B34, B36, B38, B33 (77), B35 (79) and on in the master-sheet order (rows 82+).
   Recheck on publish day: A46 (Ahrefs free limits), A47 (Surfer price and Arabic support), B02 (WordPress share), B14 (Chrome 154 HTTPS warning: say it has shipped if confirmed),
   B06 and B13 (Merchant Center country list for Egypt and Saudi Arabia), B21 (Saudi verification rules on business.sa), B15 (what the free Salla and Zid plans include), B17 (Screaming Frog licence price),
   B23 (WordPress.org recommended PHP and database versions), B16 (what the AI Performance report covers).
