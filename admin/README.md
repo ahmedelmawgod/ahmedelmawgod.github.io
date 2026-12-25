@@ -3,7 +3,7 @@
 صفحة واحدة في المستودع نفسه، بتقرأ ملفات الموقع من `api.github.com` وبتكتب تعديلات
 على بايتات محددة جوّه الملفات. مفيش خادم، ولا بناء، ولا وسيط.
 
-- الرابط: https://ahmedelmawgod.github.io/admin/
+- الرابط: https://ahmedelmawgod.com/admin/
 - الملفات: `admin/index.html` (الواجهة)، `admin/app.js`، `admin/style.css`،
   `admin/lib/` (المحرك)، `admin/manifest/` (خريطة الحقول المولَّدة)،
   `admin/tools/generate-manifest.mjs` (السكربت اللي بيولّدها).

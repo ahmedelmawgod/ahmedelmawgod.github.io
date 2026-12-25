@@ -1,4 +1,4 @@
-# robots.txt for https://ahmedelmawgod.github.io/
+# robots.txt for https://ahmedelmawgod.com/
 User-agent: *
 Allow: /
 
@@ -7,4 +7,4 @@ Allow: /
 # crawlers before they ever read that noindex, leaving the URL eligible to
 # appear in results with no way to remove it.
 
-Sitemap: https://ahmedelmawgod.github.io/sitemap.xml
+Sitemap: https://ahmedelmawgod.com/sitemap.xml
