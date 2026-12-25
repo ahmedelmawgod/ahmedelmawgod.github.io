@@ -18,7 +18,9 @@ and U+2060 goes between a closing tag and Arabic punctuation."""
 import re, sys, html, pprint, datetime as dt
 W = '\u2060'
 AR_M = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']
-TOK = r"[A-Za-z0-9](?:[A-Za-z0-9./&'’_:@#%+\-–]*[A-Za-z0-9%+])?"
+TOK = (r"(?:[A-Za-z][A-Za-z\-]*=\"[A-Za-z0-9 _\-]+\""          # rel="ugc sponsored"
+       r"|\d{1,3}(?:,\d{3})+(?:\.\d+)?%?"                       # 6,000 (one run, or it shows as 000,6)
+       r"|[A-Za-z0-9](?:[A-Za-z0-9./&'’_:@#%+=\-–]*[A-Za-z0-9%+])?)")
 LAT = re.compile(rf"[+\-]?{TOK}(?: (?:[&\-–|›] )?{TOK})*")   # "Click - Just Links" stays one left-to-right run
 PRE = ('<pre style="direction:ltr;text-align:left;background:#F4F6F8;border:1px solid #DDE3EA;border-radius:12px;padding:14px;overflow-x:auto;'
        'font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.7">')
@@ -53,7 +55,13 @@ def body(lines, ar):
         if l.startswith('```'):
             j = i + 1
             while not lines[j].startswith('```'): j += 1
-            out.append(PRE + html.escape('\n'.join(lines[i+1:j]), quote=False) + '</pre>'); i = j + 1; continue
+            code = '\n'.join(lines[i+1:j])
+            if re.search('[\u0600-\u06ff]', code) and not re.search('[<{=]', code):     # an Arabic message or template, not code
+                out.append(PRE.replace('direction:ltr;text-align:left', 'direction:rtl;text-align:right;white-space:pre-wrap').replace(
+                    'font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px', 'font-family:inherit;font-size:15px')
+                    + re.sub(r'\[[A-Za-z][^\]]*\]', lambda m: f'<bdi dir="ltr">{m.group(0)}</bdi>', html.escape(code, quote=False)) + '</pre>')
+            else: out.append(PRE + html.escape(code, quote=False) + '</pre>')
+            i = j + 1; continue
         if l.startswith('### '): out.append(f'<h3{d}>{I(l[4:])}</h3>'); i += 1; continue
         if l.startswith('## '):
             a, h = l[3:].split('|', 1); out.append(f'\n        <h2 id="{a.strip()}"{d}>{I(h.strip())}</h2>'); i += 1; continue

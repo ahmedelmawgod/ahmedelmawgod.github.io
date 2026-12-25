@@ -29,12 +29,13 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
 The site stays on ahmedelmawgod.github.io. Never merge the branch `claude/domain-move`: its CNAME file would take the site down. The scripts in `_drafts/tools/domain/` are kept only in case he asks for the move again.
 
 ## Next up (24 Dec, end of day)
-- Written so far (25 Dec, 08:50 Cairo): 9 published (8 on 24 Dec + 01 seo-expert) + drafts 02-62 = 70 of 100. Day count: 24 Dec = 40, 25 Dec = 30 (limit 40 per Cairo day).
-  Drafts 33-62: A36, A37, A38, A39, A40, A41, A46, A47, B02, B08, B03, B14, B04, B01, B06, B07, B05, B13, B11, B09, B12, B10, B21, B19, B16, B18, B17, B15, B23, B26.
-  Next in calendar order: B20 (63), B22, B24, B25, B28, B37 and on in the master-sheet order (rows 72+).
+- Written so far (25 Dec, 11:15 Cairo): 9 published (8 on 24 Dec + 01 seo-expert) + drafts 02-72 = 80 of 100. Day count: 24 Dec = 40, 25 Dec = 40 (limit 40 per Cairo day, so the next ones are for 26 Dec).
+  Drafts 33-72: A36, A37, A38, A39, A40, A41, A46, A47, B02, B08, B03, B14, B04, B01, B06, B07, B05, B13, B11, B09, B12, B10, B21, B19, B16, B18, B17, B15, B23, B26, B20, B22, B24, B25, B28, B37, B27, B29, B30, B31.
+  Next in calendar order: B32 (73), B34, B36, B38, B33, B51 and on in the master-sheet order (rows 82+).
   Recheck on publish day: A46 (Ahrefs free limits), A47 (Surfer price and Arabic support), B02 (WordPress share), B14 (Chrome 154 HTTPS warning: say it has shipped if confirmed),
   B06 and B13 (Merchant Center country list for Egypt and Saudi Arabia), B21 (Saudi verification rules on business.sa), B15 (what the free Salla and Zid plans include), B17 (Screaming Frog licence price),
   B23 (WordPress.org recommended PHP and database versions), B16 (what the AI Performance report covers).
+  B27 (Salla, Zid and Shopify prices), B31 (add the 2027 updates to the table, and change the 2026 heading if needed), B25 (SEOquake: is the results overlay still there), B20 (WooCommerce permalink options).
   The A38 Doc was replaced on 25 Dec (GA4 AI Assistant channel); the sheet links to the new one, and the older copy is still in the Drive folder.
   How: write a compact source file and run `python3 _drafts/tools/mk.py <source> _drafts/specs` (format at the top of mk.py), then `_drafts/tools/checkall.py <new specs>`
   (for more than 3, in parallel shards: SHARD=1 ... & SHARD=2 ... & wait). Links may only point to live pages or lower-numbered drafts.
