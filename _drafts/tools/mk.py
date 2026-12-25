@@ -19,7 +19,7 @@ import re, sys, html, pprint, datetime as dt
 W = '\u2060'
 AR_M = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']
 TOK = r"[A-Za-z0-9](?:[A-Za-z0-9./&'’_:@#%+\-–]*[A-Za-z0-9%+])?"
-LAT = re.compile(rf"[+\-]?{TOK}(?: (?:& )?{TOK})*")
+LAT = re.compile(rf"[+\-]?{TOK}(?: (?:[&\-–|] )?{TOK})*")   # "Click - Just Links" stays one left-to-right run
 PRE = ('<pre style="direction:ltr;text-align:left;background:#F4F6F8;border:1px solid #DDE3EA;border-radius:12px;padding:14px;overflow-x:auto;'
        'font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.7">')
 
