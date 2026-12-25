@@ -42,6 +42,9 @@
 </script>
 
 <style>
+/* Experience and education print with the CV; on screen a short summary stands in for them */
+@media screen{.print-only{display:none!important}}
+@media print{.screen-only{display:none!important}}
 /* Six-step method: three columns on desktop so the connector line closes each row */
 @media (min-width:961px){
   #skills .steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:44px}
@@ -127,33 +130,11 @@
       <div class="sec-head">
         <div class="sec-label">Results</div>
         <div>
-          <h2>Organic clicks grew by 54 to 689 percent for the clients below.</h2>
+          <h2>Organic clicks grew by 41 to 689 percent across nine clients.</h2>
           <p>Every number on this page comes from the client's own Google Search Console or analytics data.</p>
         </div>
       </div>
 
-      <div class="ex-pair ex-pair-even">
-        <figure class="exhibit" style="margin:0;display:flex;flex-direction:column">
-          <figcaption>
-            <div class="ex-title" style="display:block"><span class="ex-num" style="display:block;margin:0 0 6px">Latest</span><h3>Rabeh: organic clicks up 197% in 28 days</h3></div>
-            <p class="ex-sub">Digital marketing agency, Egypt. Google Search Console, 25 November to 22 December 2026 against the previous 28 days.</p>
-          </figcaption>
-          <div style="margin-top:auto">
-            <p style="font-family:var(--serif);font-size:clamp(34px,4vw,46px);color:var(--blue);line-height:1;margin:0 0 10px">+197%</p>
-            <p class="source">Clicks from 1.46K to 4.33K. <a href="/case-studies/rabeh/">Full case study</a>.</p>
-          </div>
-        </figure>
-        <figure class="exhibit" style="margin:0;display:flex;flex-direction:column">
-          <figcaption>
-            <div class="ex-title" style="display:block"><span class="ex-num" style="display:block;margin:0 0 6px">Case study</span><h3>Professors Dental Clinic: organic clicks up 41% in 28 days</h3></div>
-            <p class="ex-sub">Dental clinic, Sheikh Zayed, Egypt. Google Search Console, last 28 days of November 2026 against the previous 28 days.</p>
-          </figcaption>
-          <div style="margin-top:auto">
-            <p style="font-family:var(--serif);font-size:clamp(34px,4vw,46px);color:var(--blue);line-height:1;margin:0 0 10px">+41%</p>
-            <p class="source">Clicks from 789 to 1.11K. <a href="/case-studies/professors-dental-clinic/">Full case study</a>.</p>
-          </div>
-        </figure>
-      </div>
 
             <!-- Exhibit 1 block. Paste this whole fragment into the page where the exhibit goes.
            One <style> + one <figure>. No scripts, no external files, no web fonts.
@@ -226,6 +207,16 @@
           </li>
           <li class="ex1-row">
             <div class="ex1-head">
+              <div class="ex1-name">Rabeh<span>Digital marketing agency, Egypt &middot; 28 days</span></div>
+              <div class="ex1-growth">+197%</div>
+            </div>
+            <div class="ex1-bars">
+              <div class="ex1-bar"><span class="ex1-lab">Before</span><span class="ex1-val">1.46K</span><span class="ex1-track" aria-hidden="true"><i style="--w:33.7%"></i></span></div>
+              <div class="ex1-bar is-after"><span class="ex1-lab">After</span><span class="ex1-val">4.33K</span><span class="ex1-track" aria-hidden="true"><i style="--w:100%"></i></span></div>
+            </div>
+          </li>
+          <li class="ex1-row">
+            <div class="ex1-head">
               <div class="ex1-name">Learning Oasis<span>Education, Saudi Arabia &middot; 3 months</span></div>
               <div class="ex1-growth">+110%</div>
             </div>
@@ -256,6 +247,16 @@
           </li>
           <li class="ex1-row">
             <div class="ex1-head">
+              <div class="ex1-name">SNS<span>Fashion eCommerce, Egypt &middot; 30 days</span></div>
+              <div class="ex1-growth">+78%</div>
+            </div>
+            <div class="ex1-bars">
+              <div class="ex1-bar"><span class="ex1-lab">Before</span><span class="ex1-val">111</span><span class="ex1-track" aria-hidden="true"><i style="--w:56.1%"></i></span></div>
+              <div class="ex1-bar is-after"><span class="ex1-lab">After</span><span class="ex1-val">198</span><span class="ex1-track" aria-hidden="true"><i style="--w:100%"></i></span></div>
+            </div>
+          </li>
+          <li class="ex1-row">
+            <div class="ex1-head">
               <div class="ex1-name">KAZA Stores<span>Electronics, Egypt &middot; 3 months</span></div>
               <div class="ex1-growth">+54%</div>
             </div>
@@ -264,49 +265,20 @@
               <div class="ex1-bar is-after"><span class="ex1-lab">After</span><span class="ex1-val">29.5K</span><span class="ex1-track" aria-hidden="true"><i style="--w:100%"></i></span></div>
             </div>
           </li>
+          <li class="ex1-row">
+            <div class="ex1-head">
+              <div class="ex1-name">Professors Dental Clinic<span>Dental clinic, Egypt &middot; 28 days</span></div>
+              <div class="ex1-growth">+41%</div>
+            </div>
+            <div class="ex1-bars">
+              <div class="ex1-bar"><span class="ex1-lab">Before</span><span class="ex1-val">789</span><span class="ex1-track" aria-hidden="true"><i style="--w:71.1%"></i></span></div>
+              <div class="ex1-bar is-after"><span class="ex1-lab">After</span><span class="ex1-val">1.11K</span><span class="ex1-track" aria-hidden="true"><i style="--w:100%"></i></span></div>
+            </div>
+          </li>
         </ul>
         <p class="ex1-source">Source: client Google Search Console data.</p>
       </figure>
 
-      <div class="ex-pair">
-        <figure class="exhibit" style="margin:0">
-          <figcaption>
-            <div class="ex-title"><span class="ex-num">Exhibit 2</span><h3>Esterad moved from page two to page one of Google</h3></div>
-            <p class="ex-sub">Average position in Google Search, lower is better</p>
-          </figcaption>
-          <div class="scale" role="img" aria-label="Average position improved from 13.9 to 7.6, crossing from page two to page one">
-            <div class="p1"><span>Page 1</span></div>
-            <span class="p2">Page 2</span>
-            <div class="fold"></div>
-            <div class="track"></div>
-            <span class="tick" style="left:0%">1</span>
-            <span class="tick" style="left:21.05%">5</span>
-            <span class="tick" style="left:47.4%">10</span>
-            <span class="tick" style="left:73.7%">15</span>
-            <span class="tick" style="left:100%">20</span>
-            <div class="move"></div>
-            <div class="dot before"></div>
-            <div class="dot after"></div>
-            <span class="val after">7.6 after</span>
-            <span class="val before">13.9 before</span>
-          </div>
-          <p class="source" style="margin-top:28px">Source: Esterad Google Search Console, 3 months.</p>
-        </figure>
-
-        <figure class="exhibit" style="margin:0">
-          <figcaption>
-            <div class="ex-title"><span class="ex-num">Exhibit 3</span><h3>KAZA Stores' click-through rate rose by 43%</h3></div>
-            <p class="ex-sub">Organic CTR, percent</p>
-          </figcaption>
-          <div class="cols" role="img" aria-label="CTR rose from 0.7% to 1%">
-            <div class="col"><b>0.7%</b><i style="--h:65%"></i></div>
-            <div class="col lead"><b>1.0%</b><i style="--h:92%"></i></div>
-            <span class="delta">+43%</span>
-          </div>
-          <div class="col-labels"><span>Before</span><span>After</span></div>
-          <p class="source">Source: KAZA Stores Google Search Console, 3 months. Driven by rewritten titles and meta descriptions.</p>
-        </figure>
-      </div>
     </div>
   </section>
 
@@ -332,6 +304,17 @@
             <div><dt>Avg. position</dt><dd>13.9 → 7.6</dd></div>
           </dl>
           <p class="did"><strong>What I did:</strong> keyword mapping, on-page optimization, and internal linking.</p>
+        </article>
+        <article class="case">
+          <h3><a href="/case-studies/noomi/" style="color:inherit;text-decoration:none">Noomi</a></h3>
+          <p class="sector">Online store, Saudi Arabia</p>
+          <p class="result">+132% organic revenue<small>August 2026 against July 2026</small></p>
+          <dl class="metrics">
+            <div><dt>Clicks</dt><dd>1.08K → 3.41K</dd></div>
+            <div><dt>Purchases</dt><dd>75 → 160</dd></div>
+            <div><dt>CTR</dt><dd>2.6% → 4.8%</dd></div>
+          </dl>
+          <p class="did"><strong>What I did:</strong> a competitor analysis and full audit, one template for titles and meta descriptions, 90 product pages optimized, and 12 blog posts.</p>
         </article>
 
         <article class="case">
@@ -431,7 +414,7 @@
         <div class="sec-label">What I do</div>
         <div>
           <h2>SEO from the code to the customer.</h2>
-          <p>Six areas of work, and every engagement runs through the six steps below. <a href="/services/">The services page</a> goes deeper on the technical, eCommerce and local work.</p>
+          <p>Six areas of work, and every engagement runs through the same <a href="/services/#steps">six steps</a>. <a href="/services/">The services page</a> goes deeper on the technical, eCommerce and local work.</p>
         </div>
       </div>
 
@@ -462,17 +445,6 @@
         </div>
       </div>
 
-      <div class="approach">
-        <h3>How I run an engagement</h3>
-        <ol class="steps">
-          <li><h4>Understand</h4><p>I go through the site as a visitor, see who ranks above you and with which pages, and ask who your customer actually is.</p><p><strong>You get:</strong> written notes on your real competitor, and where traffic is being lost now.</p></li>
-          <li><h4>Audit</h4><p>A full crawl, a check of indexing and page experience, and Search Console read to find the pages losing clicks.</p><p><strong>You get:</strong> a list of problems ranked by expected effect on clicks and revenue, not a tool dump.</p></li>
-          <li><h4>Keyword map</h4><p>I research what your customer actually types, and compare it with the pages you already have.</p><p><strong>You get:</strong> a keyword map: the query, the page that serves it, the search intent, and where you rank today.</p></li>
-          <li><h4>Priorities</h4><p>I start with what moves clicks in the first weeks: indexing, titles, speed, schema, and redirects.</p><p><strong>You get:</strong> a record of what shipped and what is next, each fix tied to its expected effect.</p></li>
-          <li><h4>Content and internal links</h4><p>Content planned in topic clusters, pages written or reviewed, and internal links that push strength to the pages that sell.</p><p><strong>You get:</strong> new or improved pages, and a written internal-link map.</p></li>
-          <li><h4>Measurement</h4><p>I compare the month with the one before, and separate what a fix moved from what the season moved.</p><p><strong>You get:</strong> a report of clicks, impressions, and position from your own data, and next month's plan.</p></li>
-        </ol>
-      </div>
 
       <div class="tools">
         <h3>Tools and platforms I use every day</h3>
@@ -485,8 +457,21 @@
     </div>
   </section>
 
+  <!-- Background: short on screen; the full experience and education sections print with the CV -->
+  <section id="background" class="alt screen-only">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-label">Background</div>
+        <div>
+          <h2>Over two years at three agencies, from social content to running SEO for more than 20 brands.</h2>
+          <p>SEO Specialist at Rabeh Marketing since August 2026, after running SEO for 20+ clients at Ace Digital Marketing. Bachelor of Business Administration from Ain Shams University, and the SEO Manager Course from Blue Array Academy. <a href="/about/">More about my background</a>, or <a href="/cv/">the full CV</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Experience -->
-  <section id="experience" class="alt">
+  <section id="experience" class="alt print-only">
     <div class="wrap">
       <div class="sec-head">
         <div class="sec-label">Experience</div>
@@ -526,7 +511,7 @@
   </section>
 
   <!-- Education -->
-  <section id="education">
+  <section id="education" class="print-only">
     <div class="wrap">
       <div class="sec-head">
         <div class="sec-label">Education</div>
@@ -563,7 +548,7 @@
 
 
   <!-- Arabic -->
-  <section id="arabic" class="alt">
+  <section id="arabic">
     <div class="wrap">
       <div class="sec-head">
         <div class="sec-label">بالعربية</div>
@@ -576,7 +561,7 @@
   </section>
 
   <!-- Free tools -->
-  <section id="free-tools">
+  <section id="free-tools" class="alt">
     <div class="wrap">
       <div class="sec-head">
         <div class="sec-label">Free tools</div>
@@ -676,7 +661,7 @@
     if (!reduce) {
       document.documentElement.classList.add('anim');
       var ex = document.querySelector('#results .exhibit');
-      new IntersectionObserver(function(es, o){
+      if (ex) new IntersectionObserver(function(es, o){
         es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); o.disconnect(); } });
       }, {threshold:.35}).observe(ex);
     }
