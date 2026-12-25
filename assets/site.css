@@ -253,7 +253,6 @@ section.alt .tag{background:var(--paper)}
   .ex-table .bar b{font-size:15px}
   .steps{grid-template-columns:1fr;gap:28px}
   .steps li::after{display:none}
-  .cv-btn.head{display:none}
 }
 
 /* Print: the page doubles as a two-page CV */
@@ -456,8 +455,7 @@ section.alt .tag{background:var(--paper)}
   .side .sticky > .toc-list{margin-bottom:18px}
   .wa-fab{inset-inline-end:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:10px 14px;font-size:14px;gap:8px}
   .wa-fab svg{width:18px;height:18px}
-  .prose{padding-bottom:112px}
-  .site-foot{padding-bottom:112px}
+  .article-content .prose{padding-bottom:112px}
 }
 
 /* Inline Latin inside Arabic copy: keep the run in reading order and never
@@ -646,10 +644,10 @@ section.alt .tag{background:var(--paper)}
 .foot-name a:hover{color:var(--cyan)}
 .foot-role{margin:0 0 26px;font-size:15px;line-height:1.65;color:#9FB3C2;max-width:30em}
 .foot-contact{list-style:none;margin:0;padding:0}
-.foot-contact li{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.foot-contact li{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
 .foot-contact li:first-child{border-top:1px solid rgba(255,255,255,.12)}
 .foot-contact span{flex:none;font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#7E96A6;white-space:nowrap}
-.foot-contact a{color:#E4EAEE;text-decoration:none;text-align:end;overflow-wrap:anywhere}
+.foot-contact a{padding:7px 0;color:#E4EAEE;text-decoration:none;text-align:end;overflow-wrap:anywhere}
 .foot-contact a:hover{color:#fff;text-decoration:underline}
 
 .foot-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
@@ -685,12 +683,6 @@ section.alt .tag{background:var(--paper)}
   .brand-role{display:none!important}
   .nav-toggle{display:none!important}
 }
-
-/* Home page only: the "Save CV as PDF" button is the CV entry on desktop, so the
-   CV link in the navigation steps out there and comes back inside the menu panel
-   on smaller screens, where the button is out of the way. */
-@media (min-width:1101px){.nav a.nav-cv{display:none}}
-@media (max-width:1100px){.head-actions .cv-btn.head{display:none}}
 
 /* Articles hub (EN + AR): each entry shows the article's cover beside its title
    and description. The thumbnail keeps the cover's 1200x630 ratio, and width and
@@ -728,4 +720,49 @@ section.alt .tag{background:var(--paper)}
 .home-tools-more{margin:26px 0 0}
 @media (max-width:960px){.home-tools{grid-template-columns:1fr}}
 /* one more nav link (Free tools): keep the header on one line just above the menu breakpoint */
-@media (min-width:1101px) and (max-width:1219px){.nav{gap:4px 18px}.site-head .wrap{column-gap:24px}.head-actions .cv-btn.head{display:none}}
+@media (min-width:1101px) and (max-width:1219px){.nav{gap:4px 18px}.site-head .wrap{column-gap:24px}}
+
+/* ---------- Site review, December 2026 ---------- */
+
+/* Hero: one offer, one proof link, and the two smaller routes in a sentence */
+.hero-note{margin:18px 0 0;max-width:36em;font-size:15px;line-height:1.6;color:#B7C6D1}
+.hero-note a{color:#fff}
+.hero-note a:hover{color:var(--cyan)}
+.page-hero .source{color:#B7C6D1}
+.page-hero .source a{color:#fff}
+
+/* Slim pointer to the Arabic pages on the English home */
+.ar-strip{padding:20px 0;border-top:1px solid var(--rule)}
+.ar-strip p{margin:0;font-size:16px;line-height:1.9;color:var(--muted)}
+
+/* Offer under each free tool */
+.tool-cta .wa-cta{margin:0 0 64px;max-width:44em}
+
+.stat-table small{font-size:max(.83em,12px)}
+.ex-table small{font-size:max(.83em,12px)}
+.tool input[type=checkbox],.tool input[type=radio]{width:20px;height:20px;margin:0;vertical-align:-4px;accent-color:var(--blue)}
+
+.cases-toggle{display:none}
+@media screen and (max-width:640px){
+  /* Home projects: four on a phone, the rest one tap away */
+  .cases.is-short .case:nth-child(n+5){display:none}
+  .cases-toggle:not([hidden]){display:block;width:100%;min-height:48px;margin:36px 0 0;padding:0 18px;font:600 16px var(--sans);color:var(--navy);background:#fff;border:1px solid var(--navy);cursor:pointer}
+  [dir="rtl"] .cases-toggle{font-family:var(--ar)}
+}
+
+/* One column: the content comes first and the page's own links follow it.
+   side-after pages do this; the others keep contact details, facts and jump links on top;
+   side-toc is a short contents list that has no use below the content. */
+@media (max-width:960px){
+  .layout > .side.side-after{order:3}
+  .side.side-toc,.side .side-toc{display:none}
+  .side-chips ul{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;border-top:0}
+  .side-chips li{border:0}
+  .side-chips li a{display:flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;color:var(--navy);line-height:1.35}
+  .side-chips li a:hover{border-color:var(--blue)}
+}
+@media print{.hero-note,.ar-strip,.cases-toggle{display:none!important}}
+.prose .wa-cta h2{margin:0 0 12px}
+.prose .symptoms,.prose .svc-list,.prose .inbody ul{padding:0}
+.tool-cta h2{font-family:var(--serif);font-weight:400}
+.tool .field label > span > input[type=checkbox]{margin-inline-end:8px}
