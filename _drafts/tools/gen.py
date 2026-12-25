@@ -5,6 +5,7 @@ The spec module defines SPEC = {slug, date, en:{...}, ar:{...}} (see specs/).
 Writes articles/<slug>/index.html, ar/articles/<slug>/index.html,
 assets/img/<slug>-{en,ar}.{png,webp}, and adds a card to both article hubs.
 """
+from urllib.parse import quote
 import sys, re, json, html, importlib.util, subprocess, os
 REPO = os.environ.get('SITE_REPO', '/home/user/ahmedelmawgod.github.io')
 BASE = 'https://ahmedelmawgod.com'
@@ -139,6 +140,10 @@ def build(lang, S):
     body_head = re.sub(r'(<a class="lang-pill" href=")[^"]*(")',
                        lambda m: m.group(1) + (f'/ar/articles/{slug}/' if lang == 'en' else f'/articles/{slug}/') + m.group(2), body_head, count=1)
     after_main = rest[rest.index('</main>'):]
+    msg = 'Hello Ahmed, I would like help with SEO for my site: ' if lang == 'en' else 'مرحبًا أحمد، أريد مساعدة في تحسين محركات البحث لموقعي.'
+    after_main, n = re.subn(r'(class="wa-fab" href="https://wa\.me/\d+\?text=)[^"]*', lambda m: m.group(1) + quote(msg, safe="!~*'()"), after_main)
+    after_main, k = re.subn(r'(class="foot-lang" href=")[^"]*', lambda m: m.group(1) + (f'/ar/articles/{slug}/' if lang == 'en' else f'/articles/{slug}/'), after_main)
+    assert n == k == 1, 'WhatsApp button or footer language link'      # the template article has its own message
     d = ' dir="rtl"' if lang == 'ar' else ''
     home, arts = ('/', '/articles/') if lang == 'en' else ('/ar/', '/ar/articles/')
     crumbs_lbl = ('Breadcrumb', 'Home', 'Articles') if lang == 'en' else ('مسار التنقل', 'الرئيسية', 'المقالات')

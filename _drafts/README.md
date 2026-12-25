@@ -31,6 +31,8 @@ If she has stalled, say so in the sheet first, then add the page yourself: sitem
 Every absolute URL uses the new domain (BASE in gen.py, doc.py, audit.py). GitHub redirects the old github.io addresses. The repository keeps its name.
 Never delete the CNAME file on main. The branch `claude/domain-move` is an old rehearsal: never merge it. Google Docs made before the evening of 25 Dec show the old address in their data table.
 
+Header, footer and WhatsApp button: `_drafts/tools/chrome.py <repo>` copies them from /services/local-seo/ to every article and both hubs (PR #46). Run it again, via branch and PR, when they change on the rest of the site.
+
 Arabic CV PDF: built by `_drafts/tools/cv/cv_ar.py <repo>` (PR on 25 Dec). Change its text there and in the English CV together.
 
 ## Next up (24 Dec, end of day)
