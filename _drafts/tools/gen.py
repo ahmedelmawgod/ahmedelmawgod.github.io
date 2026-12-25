@@ -245,6 +245,13 @@ def hub(lang, S, alt):
     s = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', lambda m: addld(m) if 'ItemList' in m.group(2) else m.group(0), s, count=1, flags=re.S)
     open(f, 'w', encoding='utf-8').write(s)
 
+def llms(lang, S):      # one line after the last article of the same language; nothing else in llms.txt changes
+    f = f'{REPO}/llms.txt'; pre = '/ar/articles/' if lang == 'ar' else '/articles/'; url = f'{BASE}{pre}{S["slug"]}/'
+    if not os.path.exists(f): return
+    L = open(f, encoding='utf-8').read().split('\n'); at = [i for i, x in enumerate(L) if f']({BASE}{pre}' in x]
+    if not at or any(f']({url})' in x for x in L): return
+    L.insert(at[-1] + 1, f'- [{plain(S[lang]["og_title"])}]({url})'); open(f, 'w', encoding='utf-8').write('\n'.join(L))
+
 AR_M = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']
 def set_date(S, d):
     import datetime as dt
@@ -260,5 +267,5 @@ if __name__ == '__main__':
         os.makedirs(os.path.dirname(out), exist_ok=True)
         open(out, 'w', encoding='utf-8').write(page)
         card(lang, S, alt)
-        hub(lang, S, alt)
+        hub(lang, S, alt); llms(lang, S)
         print('wrote', out)

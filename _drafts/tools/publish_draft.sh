@@ -10,7 +10,7 @@ get() { python3 -B -c "import importlib.util as u;s=u.spec_from_file_location('s
 SLUG=$(get slug); KIND=$(get kind article); TODAY=$(TZ=Africa/Cairo date +%F)
 cd $R && [ -z "$(git status --porcelain)" ] && git checkout -q main && git pull -q --rebase && git checkout -q -B claude/publish-$SLUG
 if [ "$KIND" = page ]; then python3 $W/spec.py $R; PAGES="/$SLUG/ /ar/$SLUG/ /services/ /ar/services/"; ADD="$SLUG ar/$SLUG services ar/services"
-else python3 $W/gen.py $W/spec.py --date=$TODAY; PAGES="/articles/$SLUG/ /ar/articles/$SLUG/ /articles/ /ar/articles/"; ADD="articles ar/articles assets/img"; fi
+else python3 $W/gen.py $W/spec.py --date=$TODAY; PAGES="/articles/$SLUG/ /ar/articles/$SLUG/ /articles/ /ar/articles/"; ADD="articles ar/articles assets/img llms.txt"; fi
 python3 -m http.server 8765 >/dev/null 2>&1 & SRV=$!; trap 'kill $SRV 2>/dev/null || true' EXIT; sleep 1
 cd $W && OUT=$(node render.js $PAGES 2>&1); [ -z "$OUT" ] || { echo "RENDER ISSUES: $OUT"; exit 1; }
 cd $R && git add $ADD && [ -z "$(git status --porcelain | grep -v '^[AM]  ')" ]

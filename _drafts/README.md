@@ -15,7 +15,7 @@ B51 (seasonal SEO) has to go out before Ramadan (about 8 Feb 2027), so when it i
 - `_drafts/tools/` — gen.py (builds AR+EN pages, title cards and hub cards from a spec),
   publish_draft.sh (publishes one spec to main with today's date), render.js, audit.py.
 
-Publishing one draft: `_drafts/tools/publish_draft.sh` (takes the lowest-numbered spec).
+Publishing one draft: `_drafts/tools/publish_draft.sh` (takes the lowest-numbered spec). gen.py also adds the new article's line to /llms.txt (EN and AR lists), which lists every page of the site since PR #32.
 sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet.
 If she has stalled, say so in the sheet first, then add the page yourself: sitemap.xml by hand, and `_drafts/tools/sitemap_html.py <repo>` for the two HTML pages (it adds what sitemap.xml has and they lack). Done this way on 25 Dec.
 
