@@ -51,14 +51,23 @@
 - [Guest Posting for SEO: When It Helps](https://ahmedelmawgod.com/articles/guest-post/)
 - [eCommerce SEO Data: 5 Stores in Egypt and Saudi Arabia](https://ahmedelmawgod.com/articles/ecommerce-seo-data/)
 
-## Free SEO tools and templates
+## Free SEO tools
 
-- [Free SEO Tools and Templates](https://ahmedelmawgod.com/tools/)
+- [Free SEO Tools](https://ahmedelmawgod.com/tools/)
 - [Google SERP Preview and Title Length Checker](https://ahmedelmawgod.com/tools/serp-preview/)
 - [robots.txt Tester: Check if Googlebot or GPTBot Can Crawl a URL](https://ahmedelmawgod.com/tools/robots-txt-tester/)
 - [Schema Markup Generator (JSON-LD) for FAQ, Local Business, Product](https://ahmedelmawgod.com/tools/schema-generator/)
 - [hreflang Tag Generator for Arabic and English Sites](https://ahmedelmawgod.com/tools/hreflang-generator/)
 - [UTM Link Builder for GA4](https://ahmedelmawgod.com/tools/utm-builder/)
+
+## Free SEO templates
+
+- [Free SEO Templates for Excel and Google Sheets](https://ahmedelmawgod.com/templates/)
+- [Free Keyword Research Template (Excel and Google Sheets)](https://ahmedelmawgod.com/templates/keyword-research/)
+- [Free Content Audit Template (Excel and Google Sheets)](https://ahmedelmawgod.com/templates/content-audit/)
+- [Technical SEO Checklist: 48 Checks and a Free Excel Sheet](https://ahmedelmawgod.com/templates/technical-seo-checklist/)
+- [Local SEO Checklist: 23 Checks and a Free Excel Sheet](https://ahmedelmawgod.com/templates/local-seo-checklist/)
+- [Free SEO Report Template: Monthly, Excel and Google Sheets](https://ahmedelmawgod.com/templates/seo-report/)
 
 ## About and contact
 
@@ -107,12 +116,18 @@
 - [تقييمات جوجل: كيف تطلبها وترد عليها](https://ahmedelmawgod.com/ar/articles/google-reviews/)
 - [الجيست بوست: متى يفيد وكيف تختار المواقع](https://ahmedelmawgod.com/ar/articles/guest-post/)
 - [بيانات سيو المتاجر الإلكترونية: 5 متاجر في مصر والسعودية](https://ahmedelmawgod.com/ar/articles/ecommerce-seo-data/)
-- [أدوات وقوالب سيو مجانية](https://ahmedelmawgod.com/ar/tools/)
+- [أدوات سيو مجانية](https://ahmedelmawgod.com/ar/tools/)
 - [معاينة نتيجة جوجل وفحص طول العنوان](https://ahmedelmawgod.com/ar/tools/serp-preview/)
 - [أداة اختبار robots.txt: هل يستطيع Googlebot أو GPTBot الزحف إلى رابطك؟](https://ahmedelmawgod.com/ar/tools/robots-txt-tester/)
 - [مولّد ترميز Schema بصيغة JSON-LD للأسئلة والنشاط المحلي والمنتجات](https://ahmedelmawgod.com/ar/tools/schema-generator/)
 - [مولّد وسوم hreflang للمواقع العربية والإنجليزية](https://ahmedelmawgod.com/ar/tools/hreflang-generator/)
 - [منشئ روابط UTM لـ GA4](https://ahmedelmawgod.com/ar/tools/utm-builder/)
+- [قوالب سيو مجانية بصيغة Excel](https://ahmedelmawgod.com/ar/templates/)
+- [قالب بحث الكلمات المفتاحية: ملف Excel مجاني جاهز](https://ahmedelmawgod.com/ar/templates/keyword-research/)
+- [قالب تدقيق المحتوى: ملف Excel مجاني بقرار لكل صفحة](https://ahmedelmawgod.com/ar/templates/content-audit/)
+- [قائمة فحص السيو التقني: 48 بندًا وملف Excel مجاني](https://ahmedelmawgod.com/ar/templates/technical-seo-checklist/)
+- [قائمة فحص السيو المحلي: 23 بندًا وملف Excel مجاني](https://ahmedelmawgod.com/ar/templates/local-seo-checklist/)
+- [نموذج تقرير سيو شهري: ملف Excel مجاني جاهز](https://ahmedelmawgod.com/ar/templates/seo-report/)
 - [نبذة عني](https://ahmedelmawgod.com/ar/about/)
 - [السيرة الذاتية](https://ahmedelmawgod.com/ar/cv/)
 - [تواصل معي](https://ahmedelmawgod.com/ar/contact/)
