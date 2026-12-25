@@ -33,6 +33,8 @@ Never delete the CNAME file on main. The branch `claude/domain-move` is an old r
 
 Header, footer and WhatsApp button: `_drafts/tools/chrome.py <repo>` copies them from /services/local-seo/ to every article and both hubs (PR #46). Run it again, via branch and PR, when they change on the rest of the site.
 
+Templates have their own pages since 25 Dec (PR #48): /templates/<slug>/ and /ar/templates/<slug>/. Link those pages, never the .xlsx files. They own the "template" searches (قالب، نموذج), so an article must not target them.
+
 Arabic CV PDF: built by `_drafts/tools/cv/cv_ar.py <repo>` (PR on 25 Dec). Change its text there and in the English CV together.
 
 ## Next up (24 Dec, end of day)

@@ -70,6 +70,8 @@ TOOL_BY_WORD = [  # first match on the slug wins
     ('backlink', ['tpl:monthly-seo-report']), ('tools', ['serp-preview', 'robots-txt-tester']),
 ]
 
+TPL_PAGE = {'keyword-plan': 'keyword-research', 'monthly-seo-report': 'seo-report'}      # page slug where it differs from the file name
+
 def tools_box(lang, S):
     keys = S.get('tools')
     if keys is None:
@@ -80,11 +82,13 @@ def tools_box(lang, S):
     items = []
     for k in keys[:2]:
         title, sub = TOOL_INFO[k][i]
-        href = (f'/tools/templates/{k[4:]}-{lang}.xlsx' if k.startswith('tpl:') else f'{hub}{k}/')
+        href = f'{hub[:-6]}templates/{TPL_PAGE.get(k[4:], k[4:])}/' if k.startswith('tpl:') else f'{hub}{k}/'
         items.append(f'<li><a href="{href}">{title}<span>{sub}</span></a></li>')
-    items.append(f'<li><a href="{hub}">' + ('All free SEO tools and templates<span>Five tools and five Excel templates, no sign-up</span>' if lang == 'en'
-                 else 'كل أدوات وقوالب السيو المجانية<span>خمس أدوات وخمسة قوالب Excel بلا تسجيل</span>') + '</a></li>')
-    h = 'Free tools' if lang == 'en' else 'أدوات مجانية'
+    tpl = bool(keys) and all(k.startswith('tpl:') for k in keys[:2])      # only templates above: link the templates hub, else the tools hub
+    all_t, all_s = ((('All free SEO templates', 'Five Excel sheets that also open in Google Sheets'), ('كل قوالب السيو المجانية', 'خمسة ملفات Excel تعمل أيضًا في Google Sheets')) if tpl else
+                    (('All free SEO tools', 'Five tools, no sign-up'), ('كل أدوات السيو المجانية', 'خمس أدوات بلا تسجيل')))[i]
+    items.append(f'<li><a href="{hub[:-6] + "templates/" if tpl else hub}">{all_t}<span>{all_s}</span></a></li>')
+    h = ('Free templates', 'قوالب مجانية')[i] if tpl else ('Free tools', 'أدوات مجانية')[i]
     return f'<aside class="inbody"{d}><p class="inbody-h">{h}</p><ul>\n' + '\n'.join(items) + '\n</ul></aside>\n\n'
 
 def build(lang, S):
