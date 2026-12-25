@@ -1,5 +1,7 @@
 # Moving the site to ahmedelmawgod.com
 
+**CANCELLED by Ahmed on 25 Dec 2026. Do not merge `claude/domain-move` and do not run these steps unless he asks again.**
+
 Ahmed chose the name on 25 Dec 2026. The domain is not bought yet, and nobody has checked that it is free.
 Branch `claude/domain-move` holds a finished copy of main (dc3694f) with the new address. **Do not merge it before the DNS works:**
 the CNAME file makes GitHub send every visitor to the new domain at once.

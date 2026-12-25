@@ -19,8 +19,8 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
 - Master sheet of all 100 (A/C = months 1–3, B01–B52 = months 4–6, rows 50–101): spreadsheet 1kIzf9U137Iy9rj-Otz1QYPom412hbx_viUg2aIPSFkE (column B = ID).
   Update the row's status (O), publish date (P), live URLs (Q, R) and Doc link (S).
 
-## Domain move (Ahmed, 25 Dec): to ahmedelmawgod.com
-Prepared on branch `claude/domain-move`, not live and not to be merged until the domain is bought and its DNS works. Steps, DNS values and scripts: `_drafts/tools/domain/README.md`.
+## Domain move: CANCELLED (Ahmed, 25 Dec)
+The site stays on ahmedelmawgod.github.io. Never merge the branch `claude/domain-move`: its CNAME file would take the site down. The scripts in `_drafts/tools/domain/` are kept only in case he asks for the move again.
 
 ## Next up (24 Dec, end of day)
 - Written so far (25 Dec, 08:50 Cairo): 8 published + drafts 01-62 = 70 of 100. Day count: 24 Dec = 40, 25 Dec = 30 (limit 40 per Cairo day).
