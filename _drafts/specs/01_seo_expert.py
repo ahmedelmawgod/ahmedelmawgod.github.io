@@ -10,7 +10,7 @@ WA_AR = "https://wa.me/201146441648?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%A3
 
 EN = dict(
  title="SEO Specialist for Egypt and Saudi Arabia | Ahmed Abd-Elmawgoud",
- desc="An SEO specialist who does the work himself: technical audit, keywords on buying intent, eCommerce and local SEO, in Arabic and English, for Egypt and Saudi Arabia. Published results, price agreed first.",
+ desc="An SEO specialist who does the work himself in Egypt and Saudi Arabia, in Arabic and English: audit, keywords, eCommerce and local SEO. Results are published.",
  og_title="SEO specialist for Egypt and Saudi Arabia: what I do and how I work",
  og_desc="One specialist from audit to report, Arabic and English, with results from the clients' own Search Console. Freelance, monthly or a one-off audit.",
  crumb_home="Home", crumb_mid=("/services/", "Services"), crumb="SEO specialist",
@@ -268,7 +268,21 @@ def build_one(repo, lang, date):
     open(f'{repo}{pre}/seo-expert/index.html', 'w', encoding='utf-8').write(s)
     return f'{pre}/seo-expert/index.html'
 
+def link_from_services(repo):
+    """One link to the new page from each services hub, so it is not an orphan."""
+    for pre, key, title, sub in (('', '/articles/choose-seo-expert/', 'SEO specialist for Egypt and Saudi Arabia', 'What I do and how I work'),
+                                 ('/ar', '/ar/articles/choose-seo-expert/', 'خبير سيو في مصر والسعودية', 'ما أقدمه وكيف أعمل')):
+        p = f'{repo}{pre}/services/index.html'; s = open(p, encoding='utf-8').read()
+        if f'href="{pre}/seo-expert/"' in s: continue
+        m = [x for x in re.finditer(r'[ \t]*<li[^>]*>(?:(?!</li>).)*</li>', s, re.S) if f'href="{key}"' in x.group(0)]
+        assert len(m) == 1, (p, len(m)); m = m[0]
+        li = m.group(0).replace(key, f'{pre}/seo-expert/')
+        li = re.sub(r'(<a [^>]*>)[^<]*(<span[^>]*>)[^<]*', lambda k: k.group(1) + title + k.group(2) + sub, li, count=1)
+        s = s[:m.start()] + li + '\n' + s[m.start():]
+        open(p, 'w', encoding='utf-8').write(s)
+
 def build(repo, date=None):
+    link_from_services(repo)
     return [build_one(repo, l, date) for l in ('en', 'ar')]
 
 if __name__ == '__main__':

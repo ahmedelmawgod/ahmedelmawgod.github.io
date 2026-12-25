@@ -1,8 +1,12 @@
 # Drafts (branch `claude/scheduled-articles` only — never merged to main)
 
 Ahmed's decisions (24 Dec 2026): all remaining plan articles are written at up to 10 a day (writing only);
-the site publishes **at most 5 articles a week** (one a day, Sunday–Thursday, Cairo time),
-starting Sunday 27 Dec 2026. 8 articles already went live on 24 Dec.
+the site publishes **at most 5 articles a week**, one a day. 8 articles already went live on 24 Dec.
+
+**Publishing days (Ahmed, 25 Dec 2026, replacing Sunday–Thursday from 27 Dec):** start on Friday 25 Dec; Friday and Saturday are normal days;
+not five days in a row, but a break after every 2 or 3 publishing days. The split we use, Cairo time:
+**publish Fri, Sat, Mon, Tue, Wed — no publishing Sun and Thu.** The exact days are our split of his words, so change them if he names others.
+The dates in the content plan and in the specs are only an order.
 
 - `_drafts/specs/NN_slug.py` — articles waiting to be published, in publish order (NN).
 - `_drafts/published/` — specs already live.
@@ -34,7 +38,7 @@ The site stays on ahmedelmawgod.github.io. Never merge the branch `claude/domain
   (for more than 3, in parallel shards: SHARD=1 ... & SHARD=2 ... & wait). Links may only point to live pages or lower-numbered drafts.
   Prices in A25 (Semrush, Ahrefs) are from Dec 2026: recheck them on the day it is published (planned 13 Jan or later).
 - `01_seo_expert.py` (C02, /seo-expert/) is written: a commercial page, SPEC kind="page", built from /seo-cairo/ by its own build().
-  publish_draft.sh handles kind=page. It goes first on Sun 27 Dec. Instinct must add /seo-expert/ and /ar/seo-expert/ to the sitemap.
+  publish_draft.sh handles kind=page. It goes first, on Fri 25 Dec, and adds one link to itself in both /services/ hubs. Instinct must add /seo-expert/ and /ar/seo-expert/ to the sitemap.
 - Also live outside the cap: /articles/ecommerce-seo-data/ (data asset, PR #25, 24 Dec).
 - `_drafts/tools/draft.sh <spec> <ID>` runs the throwaway-worktree check, commits the spec here, and builds the doc HTML.
   Note that its paths point at the session scratchpad, so adjust them in a fresh clone.
