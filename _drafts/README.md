@@ -9,7 +9,7 @@ not five days in a row, but a break after every 2 or 3 publishing days. The spli
 The dates in the content plan and in the specs are only an order. Column P of the master sheet has the real planned dates (last one 1 May 2027).
 Published under this schedule: Fri 25 Dec seo-expert (PR #29). Next: Sat 26 Dec google-search-console, Mon 28 website-speed, Tue 29 keyword-research, Wed 30 google-business-profile.
 B51 (seasonal SEO) has to go out before Ramadan (about 8 Feb 2027), so on 25 Dec it swapped places with A12 (types-of-seo): B51 is number 10 (6 Jan 2027) and must be written by 3 Jan as `10_seasonal_seo.py`, linking only to live pages and drafts 02-09; types-of-seo is number 78 (12 Apr 2027). Column P already shows this. Until B51 is written, number 10 is empty: publish 11 on 6 Jan only if B51 is still missing.
-The LinkedIn posts are timed after the articles, using column P. If a date in column P changes, tell the LinkedIn calendar session (session_011gHdfkKLvdnLq9eoKpMqvQ) or write it in the shared sheet.
+The LinkedIn posts are timed after the articles, using column P. If a date in column P changes, tell the LinkedIn calendar session (session_011gHdfkKLvdnLq9eoKpMqvQ) or write it in the shared sheet. It checked on 25 Dec: every post goes out at least 2 days after its article. The tightest ones (2 days) are seo-tools, google-indexing, hreflang, free-keyword-tools, check-website-seo, youtube-seo, seo-strategy and seo-specialist-job, so message that session if the schedule slips by two slots or more.
 
 - `_drafts/specs/NN_slug.py` — articles waiting to be published, in publish order (NN).
 - `_drafts/published/` — specs already live.
