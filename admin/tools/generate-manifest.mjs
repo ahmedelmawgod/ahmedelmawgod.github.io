@@ -36,7 +36,7 @@ const ifChanged = args.includes('--if-changed');
 const onlyArg = args.find((a) => a.startsWith('--only=')) || (args.includes('--only') ? args[args.indexOf('--only') + 1] : null);
 const only = onlyArg ? onlyArg.split(',').map((s) => s.trim()).filter(Boolean) : null;
 
-const ORIGIN = 'https://ahmedelmawgod.github.io';
+const ORIGIN = 'https://ahmedelmawgod.com';
 const OWNER = 'ahmedelmawgod';
 const REPO = 'ahmedelmawgod.github.io';
 const BRANCH = 'main';

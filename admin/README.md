@@ -3,7 +3,7 @@
 صفحة واحدة في المستودع نفسه، بتقرأ ملفات الموقع من `api.github.com` وبتكتب تعديلات
 على بايتات محددة جوّه الملفات. مفيش خادم، ولا بناء، ولا وسيط.
 
-- الرابط: https://ahmedelmawgod.github.io/admin/
+- الرابط: https://ahmedelmawgod.com/admin/
 - الملفات: `admin/index.html` (الواجهة)، `admin/app.js`، `admin/style.css`،
   `admin/lib/` (المحرك)، `admin/manifest/` (خريطة الحقول المولَّدة)،
   `admin/tools/generate-manifest.mjs` (السكربت اللي بيولّدها).
@@ -66,7 +66,7 @@ form-action 'none'
 
 ## قاعدة أمان واحدة لازم تفضل ثابتة
 
-اللوحة والصفحات العامة كلها على نفس الأصل (`ahmedelmawgod.github.io`)، و`localStorage`
+اللوحة والصفحات العامة كلها على نفس الأصل (`ahmedelmawgod.com`)، و`localStorage`
 مشترك بينهم. يعني أي جافاسكريبت بيشتغل في أي صفحة على الأصل ده يقدر يقرأ `dash.vault.v1`.
 
 التوكن جوّه الـ blob مشفّر، فالسارق مش بياخده على طول — بياخد الملف المشفّر ويجرّب عليه
