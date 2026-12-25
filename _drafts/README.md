@@ -19,6 +19,9 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
 - Master sheet of all 100 (A/C = months 1–3, B01–B52 = months 4–6, rows 50–101): spreadsheet 1kIzf9U137Iy9rj-Otz1QYPom412hbx_viUg2aIPSFkE (column B = ID).
   Update the row's status (O), publish date (P), live URLs (Q, R) and Doc link (S).
 
+## Domain move (Ahmed, 25 Dec): to ahmedelmawgod.com
+Prepared on branch `claude/domain-move`, not live and not to be merged until the domain is bought and its DNS works. Steps, DNS values and scripts: `_drafts/tools/domain/README.md`.
+
 ## Next up (24 Dec, end of day)
 - Written so far (25 Dec, 08:50 Cairo): 8 published + drafts 01-62 = 70 of 100. Day count: 24 Dec = 40, 25 Dec = 30 (limit 40 per Cairo day).
   Drafts 33-62: A36, A37, A38, A39, A40, A41, A46, A47, B02, B08, B03, B14, B04, B01, B06, B07, B05, B13, B11, B09, B12, B10, B21, B19, B16, B18, B17, B15, B23, B26.
