@@ -11,7 +11,7 @@ LABEL = {'/services/geo/': 'GEO (AI search)', '/saudi-seo-package/': 'Saudi mont
          '/ar/articles/sitemap/': 'خريطة الموقع في جوجل', '/tools/': 'Free SEO tools and templates', '/ar/tools/': 'أدوات وقوالب سيو مجانية',
          '/seo-expert/': 'SEO specialist for Egypt and Saudi Arabia', '/ar/seo-expert/': 'خبير سيو في مصر والسعودية',
          '/articles/ecommerce-seo-data/': 'eCommerce SEO data from five stores', '/ar/articles/ecommerce-seo-data/': 'بيانات سيو المتاجر من خمسة متاجر'}
-urls = re.findall(r'<loc>https://ahmedelmawgod\.github\.io([^<]*)', open(f'{R}/sitemap.xml', encoding='utf-8').read())
+urls = re.findall(r'<loc>https://ahmedelmawgod\.com([^<]*)', open(f'{R}/sitemap.xml', encoding='utf-8').read())
 def label(u):
     if u in LABEL: return LABEL[u]
     s = open(f'{R}{u}index.html', encoding='utf-8').read()

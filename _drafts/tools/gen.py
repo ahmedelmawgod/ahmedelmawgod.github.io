@@ -1,4 +1,4 @@
-"""Generate AR+EN article pages for ahmedelmawgod.github.io from a spec module.
+"""Generate AR+EN article pages for ahmedelmawgod.com from a spec module.
 
 usage: python3 gen.py spec_module_path [--publish-date YYYY-MM-DD]
 The spec module defines SPEC = {slug, date, en:{...}, ar:{...}} (see specs/).
@@ -7,7 +7,7 @@ assets/img/<slug>-{en,ar}.{png,webp}, and adds a card to both article hubs.
 """
 import sys, re, json, html, importlib.util, subprocess, os
 REPO = os.environ.get('SITE_REPO', '/home/user/ahmedelmawgod.github.io')
-BASE = 'https://ahmedelmawgod.github.io'
+BASE = 'https://ahmedelmawgod.com'
 W = '\u2060'
 
 def load(path):

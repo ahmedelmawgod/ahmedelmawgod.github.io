@@ -1,6 +1,6 @@
 # Moving the site to ahmedelmawgod.com
 
-**CANCELLED by Ahmed on 25 Dec 2026. Do not merge `claude/domain-move` and do not run these steps unless he asks again.**
+**DONE on 25 Dec 2026 (PR #40 by another session, PR #41 for the sitemap files, CV PDFs and share images).** Kept as a record; do not run it again and never merge `claude/domain-move`.
 
 Ahmed chose the name on 25 Dec 2026. The domain is not bought yet, and nobody has checked that it is free.
 Branch `claude/domain-move` holds a finished copy of main (dc3694f) with the new address. **Do not merge it before the DNS works:**

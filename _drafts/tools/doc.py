@@ -9,7 +9,7 @@ wb=openpyxl.load_workbook('' + __import__('os').path.join(__import__('os').path.
 row=None
 for r in ws.iter_rows(min_row=2,values_only=True):
     if r[3]==plan_id or (r[9] and r[9].strip('/').endswith(S['slug'])): row=r; break
-BASE='https://ahmedelmawgod.github.io'
+BASE='https://ahmedelmawgod.com'
 def cell(k,v): return f'<tr><td style="border:1px solid #ccc;padding:4px 8px;font-weight:bold;background:#f3f5f7">{k}</td><td style="border:1px solid #ccc;padding:4px 8px">{v}</td></tr>'
 data=[('ID',row[3] if row else plan_id),('Status',status),('Cluster',row[4] if row else ''),('Type',row[5] if row else ''),('Priority',row[6] if row else ''),
  ('URL (EN)',f'{BASE}/articles/{S["slug"]}/'),('URL (AR)',f'{BASE}/ar/articles/{S["slug"]}/'),

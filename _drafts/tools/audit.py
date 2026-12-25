@@ -1,7 +1,7 @@
 import os,re,json,sys,html
 from html.parser import HTMLParser
 from urllib.parse import urlparse,urljoin
-root=sys.argv[1]; BASE="https://ahmedelmawgod.github.io"
+root=sys.argv[1]; BASE="https://ahmedelmawgod.com"
 pages={}
 for d,_,fs in os.walk(root):
     if '/.git' in d: continue
@@ -50,7 +50,7 @@ for rel,s in sorted(pages.items()):
     for tag,attr,v in re.findall(r'<(a|link|img|script|source)\b[^>]*?\s(href|src)=["\']([^"\']+)',s,re.I):
         if v.startswith(('mailto:','tel:','javascript:','data:','#','whatsapp:')): continue
         full=urljoin(me,v); u=urlparse(full)
-        if u.netloc!='ahmedelmawgod.github.io': continue
+        if u.netloc!='ahmedelmawgod.com': continue
         if not exists(u.path): issues.append((rel,f'broken {tag} {v}'))
     for img in re.findall(r'<img\b[^>]*>',s,re.I):
         if 'alt=' not in img: issues.append((rel,'img without alt'))
