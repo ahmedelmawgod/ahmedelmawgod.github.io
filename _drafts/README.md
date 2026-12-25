@@ -30,6 +30,8 @@ If she has stalled, say so in the sheet first, then add the page yourself: sitem
 Every absolute URL uses the new domain (BASE in gen.py, doc.py, audit.py). GitHub redirects the old github.io addresses. The repository keeps its name.
 Never delete the CNAME file on main. The branch `claude/domain-move` is an old rehearsal: never merge it. Google Docs made before the evening of 25 Dec show the old address in their data table.
 
+Arabic CV PDF: built by `_drafts/tools/cv/cv_ar.py <repo>` (PR on 25 Dec). Change its text there and in the English CV together.
+
 ## Next up (24 Dec, end of day)
 - Written so far (25 Dec, 11:15 Cairo): 9 published (8 on 24 Dec + 01 seo-expert) + drafts 02-72 = 80 of 100. Day count: 24 Dec = 40, 25 Dec = 40 (limit 40 per Cairo day, so the next ones are for 26 Dec).
   Drafts 33-72: A36, A37, A38, A39, A40, A41, A46, A47, B02, B08, B03, B14, B04, B01, B06, B07, B05, B13, B11, B09, B12, B10, B21, B19, B16, B18, B17, B15, B23, B26, B20, B22, B24, B25, B28, B37, B27, B29, B30, B31.
