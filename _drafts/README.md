@@ -20,10 +20,12 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
   Update the row's status (O), publish date (P), live URLs (Q, R) and Doc link (S).
 
 ## Next up (24 Dec, end of day)
-- Written so far (25 Dec, 02:50 Cairo): 8 published + drafts 01-44 = 52 of 100. Day count: 24 Dec = 40, 25 Dec = 12 (limit 40 per Cairo day).
-  Drafts 33-44: A36, A37, A38, A39, A40, A41, A46, A47, B02, B08, B03, B14.
-  Next in calendar order: B04 domain-name (45), B01 start-online-store (46), B06, B07, B05, B13, B11, B09, B12, B10, B21, B19 and on in the master-sheet order (rows 54+).
-  Recheck on publish day: A46 (Ahrefs free limits), A47 (Surfer price and Arabic support), B02 (WordPress share), B14 (Chrome 154 HTTPS warning: say it has shipped if confirmed).
+- Written so far (25 Dec, 06:45 Cairo): 8 published + drafts 01-56 = 64 of 100. Day count: 24 Dec = 40, 25 Dec = 24 (limit 40 per Cairo day).
+  Drafts 33-56: A36, A37, A38, A39, A40, A41, A46, A47, B02, B08, B03, B14, B04, B01, B06, B07, B05, B13, B11, B09, B12, B10, B21, B19.
+  Next in calendar order: B16 (57), B18, B17, B15, B23, B26, B20, B22, B24, B25, B28, B37 and on in the master-sheet order (rows 66+).
+  Recheck on publish day: A46 (Ahrefs free limits), A47 (Surfer price and Arabic support), B02 (WordPress share), B14 (Chrome 154 HTTPS warning: say it has shipped if confirmed),
+  B06 and B13 (Merchant Center country list for Egypt and Saudi Arabia), B21 (Saudi verification rules on business.sa).
+  The A38 Doc was replaced on 25 Dec (GA4 AI Assistant channel); the sheet links to the new one, and the older copy is still in the Drive folder.
   How: write a compact source file and run `python3 _drafts/tools/mk.py <source> _drafts/specs` (format at the top of mk.py), then `_drafts/tools/checkall.py <new specs>`
   (for more than 3, in parallel shards: SHARD=1 ... & SHARD=2 ... & wait). Links may only point to live pages or lower-numbered drafts.
   Prices in A25 (Semrush, Ahrefs) are from Dec 2026: recheck them on the day it is published (planned 13 Jan or later).
