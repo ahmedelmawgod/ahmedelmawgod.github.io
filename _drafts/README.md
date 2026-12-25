@@ -8,7 +8,7 @@ not five days in a row, but a break after every 2 or 3 publishing days. The spli
 **publish Fri, Sat, Mon, Tue, Wed — no publishing Sun and Thu.** The exact days are our split of his words, so change them if he names others.
 The dates in the content plan and in the specs are only an order. Column P of the master sheet has the real planned dates (last one 1 May 2027).
 Published under this schedule: Fri 25 Dec seo-expert (PR #29). Sat 26 Dec google-search-console (PR #50, sitemap in the PR after it). Next: Mon 28 website-speed, Tue 29 keyword-research, Wed 30 google-business-profile.
-B51 (seasonal SEO) has to go out before Ramadan (about 8 Feb 2027), so on 25 Dec it swapped places with A12 (types-of-seo): B51 is number 10 (6 Jan 2027) and must be written by 3 Jan as `10_seasonal_seo.py`, linking only to live pages and drafts 02-09; types-of-seo is number 78 (12 Apr 2027). Column P already shows this. Until B51 is written, number 10 is empty: publish 11 on 6 Jan only if B51 is still missing.
+B51 (seasonal SEO) has to go out before Ramadan (about 8 Feb 2027), so on 25 Dec it swapped places with A12 (types-of-seo): B51 is number 10 (6 Jan 2027) and must be written by 3 Jan as `10_seasonal_seo.py`, linking only to live pages and drafts 02-09; types-of-seo is number 78 (12 Apr 2027). Column P already shows this. B51 is written (26 Dec).
 The LinkedIn posts are timed after the articles, using column P. If a date in column P changes, tell the LinkedIn calendar session (session_011gHdfkKLvdnLq9eoKpMqvQ) or write it in the shared sheet. It checked on 25 Dec: every post goes out at least 2 days after its article. The tightest ones (2 days) are seo-tools, google-indexing, hreflang, free-keyword-tools, check-website-seo, youtube-seo, seo-strategy and seo-specialist-job, so message that session if the schedule slips by two slots or more.
 
 - `_drafts/specs/NN_slug.py` — articles waiting to be published, in publish order (NN).
@@ -38,9 +38,11 @@ Templates have their own pages since 25 Dec (PR #48): /templates/<slug>/ and /ar
 Arabic CV PDF: built by `_drafts/tools/cv/cv_ar.py <repo>` (PR on 25 Dec). Change its text there and in the English CV together.
 
 ## Next up (24 Dec, end of day)
-- Written so far (25 Dec, 11:15 Cairo): 9 published (8 on 24 Dec + 01 seo-expert) + drafts 02-72 = 80 of 100. Day count: 24 Dec = 40, 25 Dec = 40 (limit 40 per Cairo day, so the next ones are for 26 Dec).
+- Written so far (26 Dec, 01:30 Cairo): 86 of 100 = 10 published (8 on 24 Dec + seo-expert + google-search-console) + 76 drafts (03-77 without gaps, and 78). Day count: 24 Dec = 40, 25 Dec = 40, 26 Dec = 6 (limit 40 per Cairo day).
   Drafts 33-72: A36, A37, A38, A39, A40, A41, A46, A47, B02, B08, B03, B14, B04, B01, B06, B07, B05, B13, B11, B09, B12, B10, B21, B19, B16, B18, B17, B15, B23, B26, B20, B22, B24, B25, B28, B37, B27, B29, B30, B31.
-  Next: B51 first (number 10), then B32 (73), B34, B36, B38, B33 (77), B35 (79) and on in the master-sheet order (rows 82+).
+  Written 26 Dec: B51 (10), B32 (73), B34 (74), B36 (75), B38 (76), B33 (77).
+  Next: B35 (79, row 88), B41 (80), B40 (81), B39 (82), B42 (83) and on in the master-sheet order (rows 88-101).
+  Recheck on publish day: B38 (Amazon title limit of 75 characters and whether it applies in amazon.eg and amazon.sa, Noon's 160 limit and language rules), B51 (Ramadan date if announced).
   Recheck on publish day: A46 (Ahrefs free limits), A47 (Surfer price and Arabic support), B02 (WordPress share), B14 (Chrome 154 HTTPS warning: say it has shipped if confirmed),
   B06 and B13 (Merchant Center country list for Egypt and Saudi Arabia), B21 (Saudi verification rules on business.sa), B15 (what the free Salla and Zid plans include), B17 (Screaming Frog licence price),
   B23 (WordPress.org recommended PHP and database versions), B16 (what the AI Performance report covers).
