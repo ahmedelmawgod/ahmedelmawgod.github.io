@@ -17,6 +17,7 @@ B51 (seasonal SEO) has to go out before Ramadan (about 8 Feb 2027), so when it i
 
 Publishing one draft: `_drafts/tools/publish_draft.sh` (takes the lowest-numbered spec).
 sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet.
+If she has stalled, say so in the sheet first, then add the page yourself: sitemap.xml by hand, and `_drafts/tools/sitemap_html.py <repo>` for the two HTML pages (it adds what sitemap.xml has and they lack). Done this way on 25 Dec.
 
 ## Google Docs and the master sheet (Ahmed, 24 Dec)
 - Every article also gets its own Google Doc (data table + Arabic + English), built with
