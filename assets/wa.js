@@ -1,9 +1,11 @@
-/* Hide the floating WhatsApp button while either the inline CTA or article TOC is visible. */
+/* Hide the floating WhatsApp button while another contact route, or an article contents list, is on screen. */
 (function () {
   var fab = document.querySelector('.wa-fab');
   var tocToggle = document.querySelector('.side .toc-toggle');
   var tocList = tocToggle && document.getElementById(tocToggle.getAttribute('aria-controls'));
-  var targets = document.querySelectorAll('.article-cta, .wa-cta, .side .sticky > ul:first-of-type');
+  var routes = '.article-cta, .wa-cta, .hero .actions, .contact .actions, .tiers, .tool, .site-foot';
+  var inArticle = /\/articles\/./.test(location.pathname);
+  var targets = document.querySelectorAll(inArticle ? routes + ', .side .sticky > ul:first-of-type' : routes);
   if (tocToggle && tocList && window.matchMedia) {
     var mobile = window.matchMedia('(max-width: 640px)');
     function applyViewport() {

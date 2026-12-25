@@ -117,7 +117,7 @@
   [dir="rtl"] .stat-table thead th{font-size:13px;padding:0 0 9px 10px}
   [dir="rtl"] .stat-table tbody th,[dir="rtl"] .stat-table tbody td{padding:10px 0 10px 4px}
   [dir="rtl"] .stat-table .barcell{width:26%}
-  [dir="rtl"] .stat-table tbody th{white-space:nowrap}
+  [dir="rtl"] .stat-table thead th,[dir="rtl"] .stat-table tbody th,[dir="rtl"] .stat-table tbody td{white-space:normal}
   [dir="rtl"] .stat-table .bar i{display:none}
   [dir="rtl"] .layout{grid-template-columns:minmax(0,1fr);gap:28px}
   [dir="rtl"] .article-content .layout{gap:20px}
@@ -131,7 +131,6 @@
   .wa-fab{inset-inline-end:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:10px 14px;font-size:14px;gap:8px}
   .wa-fab svg{width:18px;height:18px}
   .wa-cta{padding:22px 18px}
-  [dir="rtl"] .site-foot{padding-bottom:112px}
 }
 
 @media print{
@@ -144,8 +143,7 @@
 
 /* Shared mobile TOC disclosure styles live in site.css. Keep language-specific page spacing. */
 @media (max-width:640px){
-  .prose{padding-bottom:112px}
-  .site-foot{padding-bottom:112px}
+  .article-content .prose{padding-bottom:112px}
 }
 
 
@@ -170,3 +168,30 @@
   [dir="rtl"] .nav{font-size:18px}
   [dir="rtl"] .nav a{padding:16px 0}
 }
+
+/* ---------- Site review, December 2026 ---------- */
+[dir="rtl"] .hero-note{font-size:16px;line-height:1.85}
+@media (max-width:960px){
+  [dir="rtl"] .layout > .side.side-after{order:3}
+  [dir="rtl"] .layout > .side.side-first{order:0}
+  [dir="rtl"] .side-chips li a{line-height:1.6}
+}
+/* Home results on a phone: name and growth on one line, the figures under it */
+@media (max-width:640px){
+  [dir="rtl"] .stat-table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  [dir="rtl"] .stat-table.stack,[dir="rtl"] .stat-table.stack tbody{display:block}
+  [dir="rtl"] .stat-table.stack tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--rule)}
+  [dir="rtl"] .stat-table.stack th,[dir="rtl"] .stat-table.stack td{display:block;width:auto;padding:0;border:0}
+  [dir="rtl"] .stat-table.stack th{grid-column:1 / 3;font-size:16px}
+  [dir="rtl"] .stat-table.stack td{grid-row:2;font-size:15px}
+  [dir="rtl"] .stat-table.stack td.barcell{grid-column:3;grid-row:1;width:auto}
+  [dir="rtl"] .stat-table.stack .bar{justify-content:flex-end}
+  [dir="rtl"] .stat-table.stack .bar b{font-size:18px}
+  [dir="rtl"] .stat-table.stack td:not(.barcell)::before{display:block;font-size:13px;color:var(--muted);line-height:1.5}
+  [dir="rtl"] .stat-table.stack td:nth-child(2)::before{content:"قبل"}
+  [dir="rtl"] .stat-table.stack td:nth-child(3)::before{content:"بعد"}
+  [dir="rtl"] .stat-table.stack td:nth-child(4)::before{content:"المدة"}
+}
+[dir="rtl"] .prose .wa-cta h2{margin:0 0 12px}
+[dir="rtl"] .tool-cta h2{font-family:var(--ar);font-weight:700}
+[dir="rtl"] .prose .callout{font-family:var(--ar);font-weight:600}
