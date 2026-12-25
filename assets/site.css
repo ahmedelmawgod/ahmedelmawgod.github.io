@@ -621,6 +621,10 @@ section.alt .tag{background:var(--paper)}
   .nav-toggle{display:inline-flex}
   .head-right{position:absolute;top:100%;inset-inline:0;display:none;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);border:1px solid var(--rule);border-top:0;box-shadow:0 22px 34px rgba(5,28,44,.12);padding:4px 20px 20px;max-height:calc(100vh - 64px);overflow-y:auto}
   .site-head.menu-open .head-right{display:flex}
+  /* one column: a menu taller than the screen scrolls instead of wrapping the buttons into a second column */
+  .head-right{flex-wrap:nowrap}
+  /* the floating WhatsApp button would sit on top of the open menu */
+  body:has(.site-head.menu-open) .wa-fab{display:none}
   .nav{flex-direction:column;align-items:stretch;gap:0;font-size:17px}
   .nav a{padding:15px 0;border-bottom:1px solid var(--rule)}
   .nav a:last-child{border-bottom:0}
