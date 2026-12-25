@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/articles/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/"/>
@@ -213,7 +213,7 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/ar/articles/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/"/>
@@ -806,14 +806,14 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/tools/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/tools/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/tools/"/>
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/ar/tools/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/tools/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/tools/"/>
@@ -901,5 +901,111 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/ecommerce-seo-data/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/ecommerce-seo-data/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/ecommerce-seo-data/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/articles/google-search-console/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/google-search-console/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/google-search-console/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/google-search-console/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.com/assets/img/google-search-console-en.png</image:loc>
+      <image:title>Google Search Console: a practical guide from setup to reports</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/articles/google-search-console/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/google-search-console/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/google-search-console/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/google-search-console/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.com/assets/img/google-search-console-ar.png</image:loc>
+      <image:title>جوجل سيرش كونسول: دليل عملي من الإضافة إلى قراءة التقارير</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/templates/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/templates/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/templates/keyword-research/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/keyword-research/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/keyword-research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/keyword-research/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/templates/keyword-research/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/keyword-research/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/keyword-research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/keyword-research/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/templates/content-audit/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/content-audit/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/content-audit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/content-audit/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/templates/content-audit/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/content-audit/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/content-audit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/content-audit/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/templates/technical-seo-checklist/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/technical-seo-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/technical-seo-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/technical-seo-checklist/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/templates/technical-seo-checklist/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/technical-seo-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/technical-seo-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/technical-seo-checklist/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/templates/local-seo-checklist/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/local-seo-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/local-seo-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/local-seo-checklist/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/templates/local-seo-checklist/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/local-seo-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/local-seo-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/local-seo-checklist/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/templates/seo-report/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/seo-report/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/seo-report/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/seo-report/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/templates/seo-report/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/seo-report/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/seo-report/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/seo-report/"/>
   </url>
 </urlset>
