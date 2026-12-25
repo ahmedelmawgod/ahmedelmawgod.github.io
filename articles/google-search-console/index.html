@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Google Search Console: A Practical Guide to the Reports | Ahmed Abd-Elmawgoud</title>
+<meta name="description" content="How to add and verify a site in Google Search Console, then read the reports that matter: Performance, Pages, URL Inspection, Sitemaps and Core Web Vitals, with a weekly routine.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ahmedelmawgod.com/articles/google-search-console/">
+<link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/google-search-console/">
+<link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/google-search-console/">
+<link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/google-search-console/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ahmed Abd-Elmawgoud">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://ahmedelmawgod.com/articles/google-search-console/">
+<meta property="og:title" content="Google Search Console: a practical guide from setup to reports">
+<meta property="og:description" content="Add the site, verify it, and read the five reports that explain your traffic. What each number means and the weekly checks that catch problems early.">
+<meta property="og:image" content="https://ahmedelmawgod.com/assets/img/google-search-console-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Title card for the article Google Search Console: a practical guide from setup to reports, by Ahmed Abd-Elmawgoud.">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Google Search Console: a practical guide from setup to reports">
+<meta name="twitter:description" content="Add the site, verify it, and read the five reports that explain your traffic. What each number means and the weekly checks that catch problems early.">
+<meta name="twitter:image" content="https://ahmedelmawgod.com/assets/img/google-search-console-en.png">
+<meta name="twitter:image:alt" content="Title card for the article Google Search Console: a practical guide from setup to reports, by Ahmed Abd-Elmawgoud.">
+<meta name="theme-color" content="#051C2C">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=ead95016">
+<link rel="stylesheet" href="/assets/lang.css?v=f5dce031">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://ahmedelmawgod.com/articles/google-search-console/#article","headline":"Google Search Console: a practical guide from setup to reports","description":"How to add and verify a site in Google Search Console, then read the reports that matter: Performance, Pages, URL Inspection, Sitemaps and Core Web Vitals, with a weekly routine.","inLanguage":"en","datePublished":"2026-12-26","dateModified":"2026-12-26","image":"https://ahmedelmawgod.com/assets/img/google-search-console-en.png","author":{"@id":"https://ahmedelmawgod.com/#person"},"publisher":{"@id":"https://ahmedelmawgod.com/#organization"},"mainEntityOfPage":"https://ahmedelmawgod.com/articles/google-search-console/","about":[{"@type":"Thing","name":"Google Search Console"},{"@type":"Thing","name":"indexing"},{"@type":"Thing","name":"SEO reporting"}],"isPartOf":{"@id":"https://ahmedelmawgod.com/#website"}},{"@type":"Person","@id":"https://ahmedelmawgod.com/#person","name":"Ahmed Abd-Elmawgoud","url":"https://ahmedelmawgod.com/","jobTitle":"SEO Specialist","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"email":"mailto:ahmedelmawgod@gmail.com","telephone":"+201146441648","knowsLanguage":["ar","en"],"sameAs":["https://www.linkedin.com/in/ahmedelmawgod/","https://github.com/ahmedelmawgod","https://himalayas.app/@ahmedabd-elmawgoud","https://dev.to/ahmedelmawgod","https://medium.com/@ahmedelmawgod","https://substack.com/@ahmedabdelmawgoud3","https://www.pinterest.com/elmawgodai/","https://wuzzuf.net/me/Ahmed-abdelmawgod-ceefeee315","https://writeupcafe.com/author/ahmedabdelmawgoudahmed_elmawgo"],"alternateName":["أحمد عبد الموجود","Ahmed Elmawgoud"]},{"@type":"Organization","@id":"https://ahmedelmawgod.com/#organization","name":"Ahmed Abd-Elmawgoud","alternateName":["Ahmed Elmawgoud","أحمد عبد الموجود"],"url":"https://ahmedelmawgod.com/","logo":{"@type":"ImageObject","url":"https://ahmedelmawgod.com/icon-512.png","width":512,"height":512},"image":"https://ahmedelmawgod.com/icon-512.png","email":"mailto:ahmedelmawgod@gmail.com","telephone":"+201146441648","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/ahmedelmawgod/"],"founder":{"@id":"https://ahmedelmawgod.com/#person"}},{"@type":"WebSite","@id":"https://ahmedelmawgod.com/#website","url":"https://ahmedelmawgod.com/","name":"Ahmed Abd-Elmawgoud","alternateName":["أحمد عبد الموجود","Ahmed Abd-Elmawgoud SEO","Ahmed Elmawgoud","ahmedelmawgod"],"inLanguage":["en","ar"],"publisher":{"@id":"https://ahmedelmawgod.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmedelmawgod.com/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://ahmedelmawgod.com/articles/"},{"@type":"ListItem","position":3,"name":"Google Search Console","item":"https://ahmedelmawgod.com/articles/google-search-console/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is Google Search Console free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is free for any site you can verify, with no paid tier."}},{"@type":"Question","name":"What is the difference between Search Console and Google Analytics?","acceptedAnswer":{"@type":"Answer","text":"Search Console shows what happens in Google Search before the click: searches, impressions, rankings and indexing. Analytics shows what visitors do on your site after they arrive, from every channel."}},{"@type":"Question","name":"How long does Search Console keep data?","acceptedAnswer":{"@type":"Answer","text":"The Performance report keeps 16 months of data. Other reports cover shorter recent periods."}},{"@type":"Question","name":"Why do the numbers differ from Analytics?","acceptedAnswer":{"@type":"Answer","text":"They measure different things. Search Console counts clicks from Google Search; Analytics counts sessions that load its tag, which consent banners and blockers can prevent. Some gap is normal."}},{"@type":"Question","name":"Should I use request indexing for every new page?","acceptedAnswer":{"@type":"Answer","text":"No. Use it for important new or fixed pages. Good internal links and an up-to-date sitemap are how most pages should be discovered."}}]}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/img/mark-ahmed-elmawgoud.svg" alt="" width="512" height="512" fetchpriority="high"><span class="brand-name">Ahmed Abd-Elmawgoud</span><span class="brand-role">SEO Specialist, Cairo, Egypt</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <div class="head-right">
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/#results">Results</a>
+        <a href="/case-studies/">Case studies</a>
+        <a href="/services/">Services</a>
+        <a href="/articles/" class="active" aria-current="page">Articles</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/templates/">Templates</a>
+        <a href="/about/">About</a>
+        <a href="/cv/">CV</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-actions">
+        <a class="audit-cta" href="/audit/">Paid audit</a>
+        <a class="lang-pill" href="/ar/articles/google-search-console/" hreflang="ar" lang="ar">العربية</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/articles/">Articles</a></li><li aria-current="page">Google Search Console</li></ol></nav>
+      <h1>Google Search Console: a practical guide from setup to reports</h1>
+      <p class="source"><a href="/about/">By Ahmed Abd-Elmawgoud</a> &middot; Published December 26, 2026</p>
+      <p class="lede">Search Console is Google's free tool for site owners. It shows which searches bring people to your site, which pages Google has indexed and why others are left out, and what is broken. Until 2015 it was called Google Webmaster Tools, and many people still search for it by that name. Every number in my case studies comes from it.</p>
+      <p class="answer"><strong>Quick answer:</strong> Add your site as a Domain property, verify it with a DNS record, and submit your sitemap. Then read five reports: Performance for clicks and searches, Pages for indexing, URL Inspection for a single page, Sitemaps for discovery, and Core Web Vitals for speed. A 15-minute weekly check of those five catches most problems before they cost traffic.</p>
+    </div>
+  </div>
+
+  <div style="background:#fff;border-block-end:1px solid #D5DADD">
+    <div class="wrap" style="padding-top:26px;padding-bottom:26px">
+      <figure style="margin:0">
+        <img src="/assets/img/google-search-console-en.webp" width="1200" height="630" alt="Title card for the article Google Search Console: a practical guide from setup to reports, by Ahmed Abd-Elmawgoud." decoding="async" style="display:block;width:100%;max-width:760px;height:auto;margin-inline:auto;border-radius:14px;box-shadow:0 12px 34px rgba(5,28,44,.14)">
+      </figure>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="prose">
+
+        <h2 id="setup">Adding and verifying your site</h2>
+        <p>Search Console offers two kinds of property:</p>
+        <ul>
+          <li><strong>Domain property:</strong> covers every version of the site at once, http and https, www and non-www, and all subdomains. It is verified only by adding a TXT record to your DNS. This is the one to choose when you control the domain.</li>
+          <li><strong>URL-prefix property:</strong> covers one exact address, such as <code>https://www.example.com/</code>. It can be verified with an HTML file, a meta tag, Google Analytics or Google Tag Manager. Useful when you cannot edit DNS, or to separate one section of a site.</li>
+        </ul>
+        <p>Once verified, submit your XML sitemap under Sitemaps, and add the people who need access under Settings, Users and permissions. Give agencies and freelancers "Full" or "Restricted" access, never ownership, so the account stays in your name.</p>
+
+        <h2 id="performance">The Performance report</h2>
+        <p>This is where traffic lives. It shows four numbers for Google Search: clicks, impressions, average click-through rate and average position, with up to 16 months of history.</p>
+        <ul>
+          <li><strong>Queries:</strong> the searches that showed your pages. Sort by impressions to find terms where you appear but rarely get clicked.</li>
+          <li><strong>Pages:</strong> which URLs earn clicks. Click a page, then switch to Queries, to see what that page ranks for.</li>
+          <li><strong>Countries and devices:</strong> essential for sites selling in Egypt and Saudi Arabia, and for comparing mobile with desktop.</li>
+          <li><strong>Compare:</strong> the date filter compares two periods side by side. Compare 28 days with the previous 28 days, not a week with a week, to smooth out weekly patterns.</li>
+        </ul>
+        <p>Average position is an average across every impression, so a page that ranks 3 for one query and 40 for another can show 20. Read it per query, not per site.</p>
+
+        <h2 id="pages">The Pages report: indexing</h2>
+        <p>Pages lists which URLs are indexed and, for those that are not, the reason. The reasons that matter most:</p>
+        <ul>
+          <li><strong>Crawled – currently not indexed:</strong> Google fetched the page and decided not to index it yet, often because it adds little compared with other pages.</li>
+          <li><strong>Discovered – currently not indexed:</strong> Google knows the URL but has not crawled it, usually a crawl priority or internal linking issue.</li>
+          <li><strong>Alternate page with proper canonical tag</strong> and <strong>Duplicate without user-selected canonical:</strong> canonical decisions; check the canonical on each.</li>
+          <li><strong>Excluded by 'noindex' tag</strong> and <strong>Blocked by robots.txt:</strong> fine when deliberate, a disaster when not.</li>
+          <li><strong>Not found (404)</strong> and <strong>Soft 404:</strong> missing pages and empty pages returning 200.</li>
+        </ul>
+        <p>Not every excluded URL is a problem. Filter parameters and duplicate versions should be excluded. What matters is whether the pages you want in search are on the indexed side.</p>
+
+        <aside class="inbody"><p class="inbody-h">Related, inside the site</p><ul>
+<li><a href="/articles/product-pages-not-indexed/">Pages not indexed<span>Diagnosis and fix order</span></a></li>
+<li><a href="/articles/sitemap/">Sitemap not working<span>Reading the file before the report</span></a></li>
+</ul></aside>
+
+        <h2 id="inspection">URL Inspection</h2>
+        <p>Paste any URL from your property into the bar at the top. It shows whether the page is on Google, the canonical Google chose, the last crawl, mobile usability and detected structured data. "Test live URL" fetches the page now and shows the rendered HTML, which is how you check that content loaded by JavaScript is visible to Google. "Request indexing" asks Google to recrawl one URL; use it for important new or fixed pages, not for hundreds.</p>
+
+        <h2 id="sitemaps">Sitemaps</h2>
+        <p>The Sitemaps report shows each submitted sitemap, when Google last read it, and how many URLs it discovered. If the status says "Couldn't fetch" or the discovered count is zero, read the file itself before anything else.</p>
+
+        <h2 id="cwv">Core Web Vitals and other reports</h2>
+        <ul>
+          <li><strong>Core Web Vitals:</strong> LCP, INP and CLS from real visits, grouped by similar pages, for mobile and desktop.</li>
+          <li><strong>HTTPS:</strong> pages served over http or with certificate problems.</li>
+          <li><strong>Links:</strong> top linking sites, top linked pages and internal links. Useful for spotting pages with no internal links.</li>
+          <li><strong>Manual actions and Security issues:</strong> should both say "No issues detected". Check them whenever traffic falls suddenly.</li>
+          <li><strong>Settings, Crawl stats:</strong> how often Googlebot visits, response times, and the share of requests spent discovering new pages versus refreshing known ones.</li>
+        </ul>
+
+        <h2 id="routine">A 15-minute weekly routine</h2>
+        <ol>
+          <li>Performance: last 28 days against the previous 28. Note clicks, impressions and the pages that moved most.</li>
+          <li>Queries with high impressions and low CTR: candidates for better titles and descriptions.</li>
+          <li>Pages report: any new spike in a "not indexed" reason.</li>
+          <li>Sitemaps: last read date and discovered count.</li>
+          <li>Manual actions and Security issues: still empty.</li>
+        </ol>
+        <p>Write the numbers down each week. A spreadsheet with four numbers a week is enough to see a trend long before anyone notices it in sales.</p>
+
+
+        <aside class="inbody"><p class="inbody-h">Free templates</p><ul>
+<li><a href="/templates/seo-report/">Free template: monthly SEO report<span>Search Console and GA4 numbers with monthly and yearly change</span></a></li>
+<li><a href="/templates/content-audit/">Free template: content audit<span>Paste a Search Console export and decide page by page</span></a></li>
+<li><a href="/templates/">All free SEO templates<span>Five Excel sheets that also open in Google Sheets</span></a></li>
+</ul></aside>
+
+<h2 id="faq">Questions</h2>
+        <div class="faq">
+          <details><summary>Is Google Search Console free?</summary><p>Yes. It is free for any site you can verify, with no paid tier.</p></details>
+          <details><summary>What is the difference between Search Console and Google Analytics?</summary><p>Search Console shows what happens in Google Search before the click: searches, impressions, rankings and indexing. Analytics shows what visitors do on your site after they arrive, from every channel.</p></details>
+          <details><summary>How long does Search Console keep data?</summary><p>The Performance report keeps 16 months of data. Other reports cover shorter recent periods.</p></details>
+          <details><summary>Why do the numbers differ from Analytics?</summary><p>They measure different things. Search Console counts clicks from Google Search; Analytics counts sessions that load its tag, which consent banners and blockers can prevent. Some gap is normal.</p></details>
+          <details><summary>Should I use request indexing for every new page?</summary><p>No. Use it for important new or fixed pages. Good internal links and an up-to-date sitemap are how most pages should be discovered.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="related">
+    <div class="wrap">
+      <h2>Read next</h2>
+      <p style="margin:0 0 24px;max-width:70ch">If the reports show problems you are not sure how to rank, the <a href="/audit/">paid audit</a> starts from your own Search Console data and lists the ten that matter, in order.</p>
+      <ul>
+        <li><a href="/services/technical-seo/">Technical SEO<span>Indexing, crawling and site health</span></a></li>
+        <li><a href="/articles/product-pages-not-indexed/">Pages not indexed<span>When the Pages report shows a problem</span></a></li>
+        <li><a href="/audit/">Paid audit<span>A Search Console reading in every audit</span></a></li>
+      </ul>
+    </div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <div class="foot-brand">
+        <p class="foot-name"><a href="/"><img class="foot-logo" src="/assets/img/logo-ahmed-elmawgoud-reversed.svg" onerror="this.onerror=null;this.src='/assets/img/logo-ahmed-elmawgoud-reversed.png'" alt="Ahmed Elmawgoud, SEO specialist" width="1024" height="509" loading="lazy"></a></p>
+        <p class="foot-role">Technical, eCommerce and local SEO for online stores and service brands in Egypt, Saudi Arabia and the UAE.</p>
+        <ul class="foot-contact">
+          <li><span>Email</span><a href="mailto:ahmedelmawgod@gmail.com"><bdi dir="ltr">ahmedelmawgod@gmail.com</bdi></a></li>
+          <li><span>WhatsApp</span><a href="https://wa.me/201146441648?text=Hello%20Ahmed%2C%20I%20would%20like%20help%20with%20SEO%20for%20my%20site%3A%20" rel="noopener"><bdi dir="ltr">+20 114 644 1648</bdi></a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ahmedelmawgod/" rel="noopener">in/ahmedelmawgod</a></li>
+        </ul>
+      </div>
+      <nav class="foot-nav foot-nav-4" aria-label="Footer">
+        <div class="foot-col">
+          <h2 class="foot-h">Services</h2>
+          <ul>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/ecommerce-seo/">eCommerce SEO</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/geo/">GEO (AI search)</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Cities and prices</h2>
+          <ul>
+            <li><a href="/seo-cairo/">SEO in Cairo</a></li>
+            <li><a href="/seo-riyadh/">SEO in Riyadh</a></li>
+            <li><a href="/seo-pricing/">SEO pricing in Egypt</a></li>
+            <li><a href="/saudi-seo-package/">Saudi SEO package</a></li>
+            <li><a href="/seo-expert/">SEO specialist</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Work</h2>
+          <ul>
+            <li><a href="/case-studies/">Case studies</a></li>
+            <li><a href="/articles/">Articles</a></li>
+            <li><a href="/tools/">Free SEO tools</a></li>
+            <li><a href="/templates/">Free SEO templates</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Site</h2>
+          <ul>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/cv/">CV</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/audit/">Paid audit</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="/sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-legal">
+      <p>© 2026 Ahmed Abd-Elmawgoud, Cairo, Egypt</p>
+      <a class="foot-lang" href="/ar/articles/google-search-console/" hreflang="ar" lang="ar">العربية</a>
+    </div>
+  </div>
+</footer>
+<aside aria-label="Quick contact"><a class="wa-fab" href="https://wa.me/201146441648?text=Hello%20Ahmed%2C%20I%20would%20like%20help%20with%20SEO%20for%20my%20site%3A%20" rel="noopener" aria-label="Talk to me on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.74 13.6L3 21l4.5-1.19A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.62 12.99l-.42-.23-2.3.61.62-2.22-.24-.43A7 7 0 0 1 12 5zm-2.6 3.2c-.2 0-.5.07-.72.35-.23.28-.86.85-.86 2.06 0 1.22.88 2.4 1 2.56.12.17 1.7 2.72 4.19 3.7 2.07.82 2.49.66 2.94.62.45-.04 1.45-.6 1.65-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.46-.28-.24-.12-1.45-.72-1.68-.8-.22-.09-.39-.13-.55.12-.16.24-.63.8-.77.96-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.42-1.34-1.66-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.75-1.82-.2-.48-.4-.41-.55-.42h-.3z"/></svg><span>WhatsApp</span>
+</a></aside>
+<script src="/assets/wa.js" defer></script>
+<script src="/assets/nav.js?v=f8998e43" defer></script>
+</body>
+</html>
