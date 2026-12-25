@@ -6,7 +6,9 @@ the site publishes **at most 5 articles a week**, one a day. 8 articles already 
 **Publishing days (Ahmed, 25 Dec 2026, replacing Sunday–Thursday from 27 Dec):** start on Friday 25 Dec; Friday and Saturday are normal days;
 not five days in a row, but a break after every 2 or 3 publishing days. The split we use, Cairo time:
 **publish Fri, Sat, Mon, Tue, Wed — no publishing Sun and Thu.** The exact days are our split of his words, so change them if he names others.
-The dates in the content plan and in the specs are only an order.
+The dates in the content plan and in the specs are only an order. Column P of the master sheet has the real planned dates (last one 1 May 2027).
+Published under this schedule: Fri 25 Dec seo-expert (PR #29). Next: Sat 26 Dec google-search-console, Mon 28 website-speed, Tue 29 keyword-research, Wed 30 google-business-profile.
+B51 (seasonal SEO) has to go out before Ramadan (about 8 Feb 2027), so when it is written, move it up to mid-January in the publishing order and in column P.
 
 - `_drafts/specs/NN_slug.py` — articles waiting to be published, in publish order (NN).
 - `_drafts/published/` — specs already live.
@@ -27,7 +29,7 @@ sitemap.xml / sitemap.html are Instinct's: post each new URL in the shared sheet
 The site stays on ahmedelmawgod.github.io. Never merge the branch `claude/domain-move`: its CNAME file would take the site down. The scripts in `_drafts/tools/domain/` are kept only in case he asks for the move again.
 
 ## Next up (24 Dec, end of day)
-- Written so far (25 Dec, 08:50 Cairo): 8 published + drafts 01-62 = 70 of 100. Day count: 24 Dec = 40, 25 Dec = 30 (limit 40 per Cairo day).
+- Written so far (25 Dec, 08:50 Cairo): 9 published (8 on 24 Dec + 01 seo-expert) + drafts 02-62 = 70 of 100. Day count: 24 Dec = 40, 25 Dec = 30 (limit 40 per Cairo day).
   Drafts 33-62: A36, A37, A38, A39, A40, A41, A46, A47, B02, B08, B03, B14, B04, B01, B06, B07, B05, B13, B11, B09, B12, B10, B21, B19, B16, B18, B17, B15, B23, B26.
   Next in calendar order: B20 (63), B22, B24, B25, B28, B37 and on in the master-sheet order (rows 72+).
   Recheck on publish day: A46 (Ahrefs free limits), A47 (Surfer price and Arabic support), B02 (WordPress share), B14 (Chrome 154 HTTPS warning: say it has shipped if confirmed),
