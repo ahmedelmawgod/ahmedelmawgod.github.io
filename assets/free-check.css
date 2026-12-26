@@ -1,0 +1,20 @@
+/* Free check form. Builds on tools.css (.tool, .tool-box, .field). */
+.fc-box{max-width:720px}
+.fc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px}
+.fc-grid > *{min-width:0}
+@media(max-width:640px){.fc-grid{grid-template-columns:1fr}}
+.fc-or{margin:-6px 0 18px;font-size:14px;color:var(--muted)}
+.fc-hp{position:absolute;inset-inline-start:-9999px;width:1px;height:1px;overflow:hidden}
+.fc-actions{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 0}
+.fc-actions .btn{flex:1 1 auto;text-align:center;margin:0;cursor:pointer;font-family:inherit;background:#fff;border-color:var(--navy);color:var(--navy)}
+.fc-actions .btn:hover{background:var(--navy);color:#fff}
+.fc-actions .btn:disabled{opacity:.6;cursor:default}
+.fc-actions .btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.fc-actions .btn.primary:hover{background:var(--navy);border-color:var(--navy)}
+.fc-actions[hidden],.fc-send[hidden]{display:none}
+.fc-status{margin:16px 0 0;padding:12px 14px;border-radius:8px;background:var(--mist);border:1px solid var(--rule);font-size:16px}
+.fc-status.ok{border-inline-start:4px solid var(--cyan)}
+.fc-status.err{border-inline-start:4px solid #B3261E}
+.fc-privacy{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.tool input[type=email]{width:100%;font:inherit;font-size:16px;line-height:1.45;color:var(--ink);background:#fff;border:1px solid #B9C2C8;border-radius:8px;padding:10px 12px}
+.tool input[type=email]:focus{outline:3px solid var(--cyan);outline-offset:1px;border-color:var(--blue)}
