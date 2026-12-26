@@ -38,6 +38,7 @@ Templates have their own pages since 25 Dec (PR #48): /templates/<slug>/ and /ar
 Arabic CV PDF: built by `_drafts/tools/cv/cv_ar.py <repo>` (PR on 25 Dec). Change its text there and in the English CV together.
 
 ## Next up (24 Dec, end of day)
+- TO DO with the sitemap PR of Mon 28 Dec (website-speed): add the Templates link to the header and footer of sitemap.html and ar/sitemap.html (the only pages without it; copy it from /services/local-seo/), then close issue #49. Announced to Instinct in the shared sheet, row 63, on 26 Dec.
 - WRITING IS FINISHED (26 Dec, 05:00 Cairo): 100 of 100 = 10 published (8 on 24 Dec + seo-expert + google-search-console) + 90 drafts (03-92 without gaps). Write no more articles. What is left is publishing, one per publishing day. Day count: 24 Dec = 40, 25 Dec = 40, 26 Dec = 20.
   Drafts 33-72: A36, A37, A38, A39, A40, A41, A46, A47, B02, B08, B03, B14, B04, B01, B06, B07, B05, B13, B11, B09, B12, B10, B21, B19, B16, B18, B17, B15, B23, B26, B20, B22, B24, B25, B28, B37, B27, B29, B30, B31.
   Written 26 Dec: B51 (10), B32 (73), B34 (74), B36 (75), B38 (76), B33 (77), B35 (79), B41 (80), B40 (81), B39 (82), B42 (83), B48 (84).
