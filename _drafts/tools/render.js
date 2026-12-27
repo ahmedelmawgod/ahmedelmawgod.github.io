@@ -3,6 +3,8 @@ const pages=process.argv.slice(2);
 (async()=>{const b=await chromium.launch();
 for(const vp of [{width:390,height:844},{width:1440,height:900}]){
  const ctx=await b.newContext({viewport:vp});
+ // Google Tag Manager is not reachable from the build container: answer it with an empty script, so only the site's own errors are reported
+ await ctx.route('https://www.googletagmanager.com/**',r=>r.fulfill({contentType:'text/javascript',body:''}));
  for(const p of pages){const pg=await ctx.newPage();const errs=[];
   pg.on('console',m=>{if(m.type()==='error')errs.push('console:'+m.text().slice(0,120))});
   pg.on('pageerror',e=>errs.push('pageerror:'+e.message.slice(0,120)));
