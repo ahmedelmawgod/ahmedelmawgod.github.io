@@ -1,5 +1,5 @@
 /* GA4 event for every WhatsApp tap: which page, which button, which language.
-   The page view itself is sent by the Google tag (GTM-PSQDC53V) loaded in each page's <head>. */
+   The page view itself is sent by the Google tag (GTM-KVPSBQKC) loaded in each page's <head>. */
 (function () {
   var spots = [
     ['.wa-fab', 'floating_button'], ['.site-head', 'header'], ['.site-foot', 'footer'],
