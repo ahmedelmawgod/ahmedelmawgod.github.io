@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/articles/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/"/>
@@ -213,7 +213,7 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/ar/articles/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/"/>
@@ -1007,5 +1007,41 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/templates/seo-report/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/templates/seo-report/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/templates/seo-report/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/articles/website-speed/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/website-speed/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/website-speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/website-speed/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.com/assets/img/website-speed-en.png</image:loc>
+      <image:title>Website speed test: how to read PageSpeed Insights and fix what it finds</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/articles/website-speed/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/website-speed/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/website-speed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/website-speed/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.com/assets/img/website-speed-ar.png</image:loc>
+      <image:title>سرعة الموقع: كيف تقيسها في PageSpeed Insights وتحسنها</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/free-check/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/free-check/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/free-check/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/free-check/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/free-check/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/free-check/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/free-check/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/free-check/"/>
   </url>
 </urlset>
