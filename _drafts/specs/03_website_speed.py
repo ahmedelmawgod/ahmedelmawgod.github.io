@@ -25,7 +25,7 @@ SPEC = {
 
         <h2 id="read">Reading the report: two halves</h2>
         <p><strong>The top half</strong> is field data: Core Web Vitals (LCP, INP, CLS) from real Chrome users over the last 28 days, with a pass or fail. This is the part that reflects what visitors live with, and the part Google uses for page experience.</p>
-        <p><strong>The bottom half</strong> is the Lighthouse lab test: a score out of 100 from one simulated load on a throttled phone, plus "Opportunities" and "Diagnostics". Use it to find causes, not to judge success. A page can score 50 in the lab and pass in the field.</p>
+        <p><strong>The bottom half</strong> is the Lighthouse lab test: a score out of 100 from one simulated load on a throttled phone, plus "Insights" and "Diagnostics". Use it to find causes, not to judge success. A page can score 50 in the lab and pass in the field.</p>
         <p>If the top half says there is not enough data, the page does not get enough Chrome visits yet. Then the lab test is all you have, and the Search Console Core Web Vitals report may show the data for a group of similar pages instead.</p>
 
         <h2 id="fixes">The fixes that matter most, in order</h2>
@@ -91,7 +91,7 @@ SPEC = {
 
         <h2 id="read" dir="rtl">قراءة التقرير: نصفان</h2>
         <p dir="rtl"><strong>النصف الأعلى</strong> بيانات حقيقية: مؤشرات أداء الويب الأساسية ({B('LCP')} و{B('INP')} و{B('CLS')}) من مستخدمي كروم خلال آخر 28 يومًا، مع نجاح أو فشل. هذا هو الجزء الذي يعكس ما يعيشه الزوار، وهو ما يعتمد عليه جوجل في تجربة الصفحة.</p>
-        <p dir="rtl"><strong>النصف الأسفل</strong> اختبار {B('Lighthouse')} المختبري: درجة من 100 لتحميل واحد محاكى على هاتف بطيء، مع «فرص» و«تشخيصات». استخدمه لمعرفة الأسباب لا للحكم على النجاح، فقد تحصل صفحة على 50 في المختبر وتنجح في الواقع.</p>
+        <p dir="rtl"><strong>النصف الأسفل</strong> اختبار {B('Lighthouse')} المختبري: درجة من 100 لتحميل واحد محاكى على هاتف بطيء، مع قسمي <bdi dir="ltr">Insights</bdi> و<bdi dir="ltr">Diagnostics</bdi>. استخدمه لمعرفة الأسباب لا للحكم على النجاح، فقد تحصل صفحة على 50 في المختبر وتنجح في الواقع.</p>
         <p dir="rtl">وإذا قال النصف الأعلى إن البيانات غير كافية، فالصفحة لا تحصل بعد على زيارات كافية من كروم، ويبقى الاختبار المختبري هو كل ما لديك، وقد يعرض تقرير مؤشرات أداء الويب في {B('Search Console')} بيانات مجموعة صفحات متشابهة بدلًا منها.</p>
 
         <h2 id="fixes" dir="rtl">أهم الإصلاحات بالترتيب</h2>
