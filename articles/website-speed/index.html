@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KVPSBQKC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+<script src="/assets/ga.js?v=cde7d31f" defer></script>
+<title>Website Speed Test: How to Read PageSpeed Insights | Ahmed Abd-Elmawgoud</title>
+<meta name="description" content="How to test your website&#x27;s speed with PageSpeed Insights, what the field data and the Lighthouse score each mean, and the fixes that make the biggest difference, in order.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ahmedelmawgod.com/articles/website-speed/">
+<link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/website-speed/">
+<link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/website-speed/">
+<link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/website-speed/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ahmed Abd-Elmawgoud">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://ahmedelmawgod.com/articles/website-speed/">
+<meta property="og:title" content="Website speed test: how to read PageSpeed Insights and fix what it finds">
+<meta property="og:description" content="Run the test, read the right half of the report, and fix the few things that move the numbers. A practical guide for stores and service sites.">
+<meta property="og:image" content="https://ahmedelmawgod.com/assets/img/website-speed-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Title card for the article Website speed test: how to read PageSpeed Insights and fix what it finds, by Ahmed Abd-Elmawgoud.">
+<meta property="article:published_time" content="2026-12-28">
+<meta property="article:modified_time" content="2026-12-28">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Website speed test: how to read PageSpeed Insights and fix what it finds">
+<meta name="twitter:description" content="Run the test, read the right half of the report, and fix the few things that move the numbers. A practical guide for stores and service sites.">
+<meta name="twitter:image" content="https://ahmedelmawgod.com/assets/img/website-speed-en.png">
+<meta name="twitter:image:alt" content="Title card for the article Website speed test: how to read PageSpeed Insights and fix what it finds, by Ahmed Abd-Elmawgoud.">
+<meta name="theme-color" content="#051C2C">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=ead95016">
+<link rel="stylesheet" href="/assets/lang.css?v=f5dce031">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://ahmedelmawgod.com/articles/website-speed/#article","headline":"Website speed test: how to read PageSpeed Insights and fix what it finds","description":"How to test your website's speed with PageSpeed Insights, what the field data and the Lighthouse score each mean, and the fixes that make the biggest difference, in order.","inLanguage":"en","datePublished":"2026-12-28","dateModified":"2026-12-28","image":"https://ahmedelmawgod.com/assets/img/website-speed-en.png","author":{"@id":"https://ahmedelmawgod.com/#person"},"publisher":{"@id":"https://ahmedelmawgod.com/#organization"},"mainEntityOfPage":"https://ahmedelmawgod.com/articles/website-speed/","about":[{"@type":"Thing","name":"page speed"},{"@type":"Thing","name":"PageSpeed Insights"},{"@type":"Thing","name":"technical SEO"}],"isPartOf":{"@id":"https://ahmedelmawgod.com/#website"}},{"@type":"Person","@id":"https://ahmedelmawgod.com/#person","name":"Ahmed Abd-Elmawgoud","url":"https://ahmedelmawgod.com/","jobTitle":"SEO Specialist","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"email":"mailto:ahmedelmawgod@gmail.com","telephone":"+201146441648","knowsLanguage":["ar","en"],"sameAs":["https://www.linkedin.com/in/ahmedelmawgod/","https://github.com/ahmedelmawgod","https://himalayas.app/@ahmedabd-elmawgoud","https://dev.to/ahmedelmawgod","https://medium.com/@ahmedelmawgod","https://substack.com/@ahmedabdelmawgoud3","https://www.pinterest.com/elmawgodai/","https://wuzzuf.net/me/Ahmed-abdelmawgod-ceefeee315","https://writeupcafe.com/author/ahmedabdelmawgoudahmed_elmawgo"],"alternateName":["أحمد عبد الموجود","Ahmed Elmawgoud"]},{"@type":"Organization","@id":"https://ahmedelmawgod.com/#organization","name":"Ahmed Abd-Elmawgoud","alternateName":["Ahmed Elmawgoud","أحمد عبد الموجود"],"url":"https://ahmedelmawgod.com/","logo":{"@type":"ImageObject","url":"https://ahmedelmawgod.com/icon-512.png","width":512,"height":512},"image":"https://ahmedelmawgod.com/icon-512.png","email":"mailto:ahmedelmawgod@gmail.com","telephone":"+201146441648","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/ahmedelmawgod/"],"founder":{"@id":"https://ahmedelmawgod.com/#person"}},{"@type":"WebSite","@id":"https://ahmedelmawgod.com/#website","url":"https://ahmedelmawgod.com/","name":"Ahmed Abd-Elmawgoud","alternateName":["أحمد عبد الموجود","Ahmed Abd-Elmawgoud SEO","Ahmed Elmawgoud","ahmedelmawgod"],"inLanguage":["en","ar"],"publisher":{"@id":"https://ahmedelmawgod.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmedelmawgod.com/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://ahmedelmawgod.com/articles/"},{"@type":"ListItem","position":3,"name":"Website speed test","item":"https://ahmedelmawgod.com/articles/website-speed/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What is a good PageSpeed Insights score?","acceptedAnswer":{"@type":"Answer","text":"The score that matters is the field data at the top: passing Core Web Vitals. A Lighthouse score of 90 or more is good, but many pages pass in the field with lower lab scores."}},{"@type":"Question","name":"Why does my score change every time I test?","acceptedAnswer":{"@type":"Answer","text":"The Lighthouse lab test runs one simulated load, and network and server timing vary between runs. Run it a few times and look at the range."}},{"@type":"Question","name":"Is mobile or desktop speed more important?","acceptedAnswer":{"@type":"Answer","text":"Mobile. Most visitors use phones, and Google uses the mobile version of pages for indexing and ranking."}},{"@type":"Question","name":"Will a faster site rank higher?","acceptedAnswer":{"@type":"Answer","text":"Speed helps through page experience and through visitors staying longer, but it will not outrank a page that answers the search better. Treat it as a floor to reach, not the main lever."}},{"@type":"Question","name":"Which free tools can test website speed?","acceptedAnswer":{"@type":"Answer","text":"PageSpeed Insights for field and lab data, the Core Web Vitals report in Search Console for groups of pages, and the Performance panel in Chrome DevTools to find the exact cause."}}]}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/img/mark-ahmed-elmawgoud.svg" alt="" width="512" height="512" fetchpriority="high"><span class="brand-name">Ahmed Abd-Elmawgoud</span><span class="brand-role">SEO Specialist, Cairo, Egypt</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <div class="head-right">
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/#results">Results</a>
+        <a href="/case-studies/">Case studies</a>
+        <a href="/services/">Services</a>
+        <a href="/articles/" class="active" aria-current="page">Articles</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/templates/">Templates</a>
+        <a href="/about/">About</a>
+        <a href="/cv/">CV</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="head-actions">
+        <a class="audit-cta" href="/audit/">Paid audit</a>
+        <a class="lang-pill" href="/ar/articles/website-speed/" hreflang="ar" lang="ar">العربية</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/articles/">Articles</a></li><li aria-current="page">Website speed test</li></ol></nav>
+      <h1>Website speed test: how to read PageSpeed Insights and fix what it finds</h1>
+      <p class="source"><a href="/about/">By Ahmed Abd-Elmawgoud</a> &middot; Published December 28, 2026</p>
+      <p class="lede">A speed test is easy to run and easy to misread. PageSpeed Insights gives you two very different things on one page: what real visitors experienced, and a simulated test of a single load. Knowing which is which decides what you fix.</p>
+      <p class="answer"><strong>Quick answer:</strong> Test a few representative pages, not just the home page, in PageSpeed Insights on mobile. Judge them by the field data at the top, not the Lighthouse score. Then fix in this order: images (format, size, lazy loading below the fold), third-party scripts, render-blocking CSS and fonts, and server response time.</p>
+    </div>
+  </div>
+
+  <div style="background:#fff;border-block-end:1px solid #D5DADD">
+    <div class="wrap" style="padding-top:26px;padding-bottom:26px">
+      <figure style="margin:0">
+        <img src="/assets/img/website-speed-en.webp" width="1200" height="630" alt="Title card for the article Website speed test: how to read PageSpeed Insights and fix what it finds, by Ahmed Abd-Elmawgoud." decoding="async" style="display:block;width:100%;max-width:760px;height:auto;margin-inline:auto;border-radius:14px;box-shadow:0 12px 34px rgba(5,28,44,.14)">
+      </figure>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="prose">
+
+        <h2 id="run">Running the test properly</h2>
+        <ul>
+          <li><strong>Use PageSpeed Insights</strong> (pagespeed.web.dev). It combines real-visitor data from Chrome with a Lighthouse lab test.</li>
+          <li><strong>Test mobile first.</strong> Most visitors in Egypt and Saudi Arabia browse on phones, and Google indexes the mobile version.</li>
+          <li><strong>Test templates, not just the home page.</strong> One category page, one product or service page, and one article usually cover a whole site.</li>
+          <li><strong>Run the lab test two or three times.</strong> Lighthouse scores move by several points between runs. Look at the trend, not one number.</li>
+        </ul>
+
+        <h2 id="read">Reading the report: two halves</h2>
+        <p><strong>The top half</strong> is field data: Core Web Vitals (LCP, INP, CLS) from real Chrome users over the last 28 days, with a pass or fail. This is the part that reflects what visitors live with, and the part Google uses for page experience.</p>
+        <p><strong>The bottom half</strong> is the Lighthouse lab test: a score out of 100 from one simulated load on a throttled phone, plus "Insights" and "Diagnostics". Use it to find causes, not to judge success. A page can score 50 in the lab and pass in the field.</p>
+        <p>If the top half says there is not enough data, the page does not get enough Chrome visits yet. Then the lab test is all you have, and the Search Console Core Web Vitals report may show the data for a group of similar pages instead.</p>
+
+        <h2 id="fixes">The fixes that matter most, in order</h2>
+        <ol>
+          <li><strong>Images.</strong> Serve WebP or AVIF, at the size they are displayed, with width and height set. Lazy-load images below the first screen, but never the main image at the top.</li>
+          <li><strong>Third-party scripts.</strong> Chat widgets, heatmaps, several pixels and tags often cost more than everything else together. Remove the ones nobody uses and delay the rest until after the page loads.</li>
+          <li><strong>Render-blocking CSS and fonts.</strong> Load only the CSS the first screen needs before rendering. Preload one or two fonts; Arabic web fonts are large, so subset them where you can.</li>
+          <li><strong>Server response time.</strong> Caching, a CDN, and hosting close to your visitors. A server in Europe adds delay for every visitor in Riyadh or Cairo.</li>
+          <li><strong>JavaScript weight.</strong> Large theme and app bundles slow down both loading and responsiveness. On stores, apps that are installed but unused often leave their scripts behind.</li>
+        </ol>
+
+        <aside class="inbody"><p class="inbody-h">Related, inside the site</p><ul>
+<li><a href="/articles/core-web-vitals/">Core Web Vitals<span>LCP, INP and CLS explained</span></a></li>
+<li><a href="/services/technical-seo/">Technical SEO<span>Speed is one part of the audit</span></a></li>
+</ul></aside>
+
+        <h2 id="platforms">Platform notes</h2>
+        <ul>
+          <li><strong>WordPress:</strong> a caching plugin, an image optimisation plugin, and fewer plugins overall. Page builders add weight; a lighter theme often helps more than any setting.</li>
+          <li><strong>Shopify:</strong> the theme and installed apps decide most of the speed. Audit apps every few months and remove what you no longer use.</li>
+          <li><strong>Salla and Zid:</strong> hosting is handled for you, so the levers are image sizes, the number of banners and sliders, and third-party scripts added through the dashboard.</li>
+        </ul>
+
+        <h2 id="seo">How much speed matters for SEO</h2>
+        <p>Speed is part of Google's page experience signals, but relevance and content come first. In practice, a slow site rarely loses rankings only for being slow, while it does lose visitors and sales: people leave pages that take several seconds on a phone. Fix speed to the point where the field data passes, then put the effort back into content and links.</p>
+
+        <h2 id="measure">Measuring the result</h2>
+        <p>Lab scores change the moment you deploy. Field data needs up to 28 days to reflect a fix, both in PageSpeed Insights and in Search Console's Core Web Vitals report. Note the numbers before you change anything, so you can compare like with like a month later.</p>
+
+
+        <aside class="inbody"><p class="inbody-h">Free templates</p><ul>
+<li><a href="/templates/technical-seo-checklist/">Free template: technical SEO checklist<span>48 checks, each with where to check it</span></a></li>
+<li><a href="/templates/">All free SEO templates<span>Five Excel sheets that also open in Google Sheets</span></a></li>
+</ul></aside>
+
+<h2 id="faq">Questions</h2>
+        <div class="faq">
+          <details><summary>What is a good PageSpeed Insights score?</summary><p>The score that matters is the field data at the top: passing Core Web Vitals. A Lighthouse score of 90 or more is good, but many pages pass in the field with lower lab scores.</p></details>
+          <details><summary>Why does my score change every time I test?</summary><p>The Lighthouse lab test runs one simulated load, and network and server timing vary between runs. Run it a few times and look at the range.</p></details>
+          <details><summary>Is mobile or desktop speed more important?</summary><p>Mobile. Most visitors use phones, and Google uses the mobile version of pages for indexing and ranking.</p></details>
+          <details><summary>Will a faster site rank higher?</summary><p>Speed helps through page experience and through visitors staying longer, but it will not outrank a page that answers the search better. Treat it as a floor to reach, not the main lever.</p></details>
+          <details><summary>Which free tools can test website speed?</summary><p>PageSpeed Insights for field and lab data, the Core Web Vitals report in Search Console for groups of pages, and the Performance panel in Chrome DevTools to find the exact cause.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="related">
+    <div class="wrap">
+      <h2>Read next</h2>
+      <p style="margin:0 0 24px;max-width:70ch">Speed is one of the ten areas I check in every audit. The <a href="/services/technical-seo/">technical SEO page</a> lists the rest, and the <a href="/audit/">paid audit</a> ranks what is slowing your pages by its effect on clicks.</p>
+      <ul>
+        <li><a href="/articles/core-web-vitals/">Core Web Vitals<span>What LCP, INP and CLS measure</span></a></li>
+        <li><a href="/services/technical-seo/">Technical SEO<span>Crawling, indexing and speed</span></a></li>
+        <li><a href="/audit/">Paid audit<span>Speed issues ranked by impact</span></a></li>
+      </ul>
+    </div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <div class="foot-brand">
+        <p class="foot-name"><a href="/"><img class="foot-logo" src="/assets/img/logo-ahmed-elmawgoud-reversed.svg" onerror="this.onerror=null;this.src='/assets/img/logo-ahmed-elmawgoud-reversed.png'" alt="Ahmed Elmawgoud, SEO specialist" width="1024" height="509" loading="lazy"></a></p>
+        <p class="foot-role">Technical, eCommerce and local SEO for online stores and service brands in Egypt, Saudi Arabia and the UAE.</p>
+        <ul class="foot-contact">
+          <li><span>Email</span><a href="mailto:ahmedelmawgod@gmail.com"><bdi dir="ltr">ahmedelmawgod@gmail.com</bdi></a></li>
+          <li><span>WhatsApp</span><a href="https://wa.me/201146441648?text=Hello%20Ahmed%2C%20I%20would%20like%20help%20with%20SEO%20for%20my%20site%3A%20" rel="noopener"><bdi dir="ltr">+20 114 644 1648</bdi></a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ahmedelmawgod/" rel="noopener">in/ahmedelmawgod</a></li>
+        </ul>
+      </div>
+      <nav class="foot-nav foot-nav-4" aria-label="Footer">
+        <div class="foot-col">
+          <h2 class="foot-h">Services</h2>
+          <ul>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/ecommerce-seo/">eCommerce SEO</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/geo/">GEO (AI search)</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Cities and prices</h2>
+          <ul>
+            <li><a href="/seo-cairo/">SEO in Cairo</a></li>
+            <li><a href="/seo-riyadh/">SEO in Riyadh</a></li>
+            <li><a href="/seo-pricing/">SEO pricing in Egypt</a></li>
+            <li><a href="/saudi-seo-package/">Saudi SEO package</a></li>
+            <li><a href="/seo-expert/">SEO specialist</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Work</h2>
+          <ul>
+            <li><a href="/case-studies/">Case studies</a></li>
+            <li><a href="/articles/">Articles</a></li>
+            <li><a href="/tools/">Free SEO tools</a></li>
+            <li><a href="/templates/">Free SEO templates</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-h">Site</h2>
+          <ul>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/cv/">CV</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/audit/">Paid audit</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="/sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-legal">
+      <p>© 2026 Ahmed Abd-Elmawgoud, Cairo, Egypt</p>
+      <a class="foot-lang" href="/ar/articles/website-speed/" hreflang="ar" lang="ar">العربية</a>
+    </div>
+  </div>
+</footer>
+<aside aria-label="Quick contact"><a class="wa-fab" href="https://wa.me/201146441648?text=Hello%20Ahmed%2C%20I%20would%20like%20help%20with%20SEO%20for%20my%20site%3A%20" rel="noopener" aria-label="Talk to me on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.74 13.6L3 21l4.5-1.19A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.62 12.99l-.42-.23-2.3.61.62-2.22-.24-.43A7 7 0 0 1 12 5zm-2.6 3.2c-.2 0-.5.07-.72.35-.23.28-.86.85-.86 2.06 0 1.22.88 2.4 1 2.56.12.17 1.7 2.72 4.19 3.7 2.07.82 2.49.66 2.94.62.45-.04 1.45-.6 1.65-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.46-.28-.24-.12-1.45-.72-1.68-.8-.22-.09-.39-.13-.55.12-.16.24-.63.8-.77.96-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.42-1.34-1.66-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.75-1.82-.2-.48-.4-.41-.55-.42h-.3z"/></svg><span>WhatsApp</span>
+</a></aside>
+<script src="/assets/wa.js" defer></script>
+<script src="/assets/nav.js?v=f8998e43" defer></script>
+</body>
+</html>

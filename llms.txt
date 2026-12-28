@@ -51,6 +51,7 @@
 - [Guest Posting for SEO: When It Helps](https://ahmedelmawgod.com/articles/guest-post/)
 - [eCommerce SEO Data: 5 Stores in Egypt and Saudi Arabia](https://ahmedelmawgod.com/articles/ecommerce-seo-data/)
 - [Google Search Console: a practical guide from setup to reports](https://ahmedelmawgod.com/articles/google-search-console/)
+- [Website speed test: how to read PageSpeed Insights and fix what it finds](https://ahmedelmawgod.com/articles/website-speed/)
 
 ## Free SEO tools
 
@@ -118,6 +119,7 @@
 - [الجيست بوست: متى يفيد وكيف تختار المواقع](https://ahmedelmawgod.com/ar/articles/guest-post/)
 - [بيانات سيو المتاجر الإلكترونية: 5 متاجر في مصر والسعودية](https://ahmedelmawgod.com/ar/articles/ecommerce-seo-data/)
 - [جوجل سيرش كونسول: دليل عملي من الإضافة إلى قراءة التقارير](https://ahmedelmawgod.com/ar/articles/google-search-console/)
+- [سرعة الموقع: كيف تقيسها في PageSpeed Insights وتحسنها](https://ahmedelmawgod.com/ar/articles/website-speed/)
 - [أدوات سيو مجانية](https://ahmedelmawgod.com/ar/tools/)
 - [معاينة نتيجة جوجل وفحص طول العنوان](https://ahmedelmawgod.com/ar/tools/serp-preview/)
 - [أداة اختبار robots.txt: هل يستطيع Googlebot أو GPTBot الزحف إلى رابطك؟](https://ahmedelmawgod.com/ar/tools/robots-txt-tester/)
