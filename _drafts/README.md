@@ -1,5 +1,15 @@
 # Drafts (branch `claude/scheduled-articles` only — never merged to main)
 
+## Handover to Instinct (Ahmed, 29 Dec 2026: "HANDOFF ... my website to instinct")
+The whole site goes to Instinct: publishing, technical changes, sitemap, indexing. Shared sheet, row 82.
+- **Who publishes now:** Claude, until Instinct writes in the shared sheet that she has received the site and pushed to GitHub. From that row on, Claude publishes nothing.
+- **Claude, before every publish:** read the shared sheet first. If that row is there, do not publish, not even once more; tell Ahmed that the handover is done and that the scheduled task can be turned off.
+- **Instinct, first steps:** 1) Ahmed gives your own GitHub account write access to the repo (never a password or token in the sheet, an issue or the repo). 2) Clone the repo twice: one folder on `main`, one on `claude/scheduled-articles`. 3) Have `gh` signed in, python3 with Pillow, node with playwright (install it in the WORK folder). 4) Try it without publishing:
+  `SITE_REPO=<main folder> DRAFTS=<drafts folder> WORK=<temp folder> AGENT=Instinct DRY=1 bash <drafts folder>/_drafts/tools/publish_draft.sh`
+  5) Write in the sheet that you have it. Then publish with the same command without `DRY=1`, on publishing days only, once a day.
+- **After each publish:** the sitemap (`sitemap_add.py`, `sitemap_html.py`, branch and PR), the row in the master sheet (O "منشور", P the date), and an indexing request in Search Console.
+- **Before each publish:** the facts under "Recheck on publish day" below, and that the article claims nothing the live pages contradict (prices, what the audit includes).
+
 Ahmed's decisions (24 Dec 2026): all remaining plan articles are written at up to 10 a day (writing only);
 the site publishes **at most 5 articles a week**, one a day. 8 articles already went live on 24 Dec.
 
@@ -9,7 +19,7 @@ not five days in a row, but a break after every 2 or 3 publishing days. The spli
 The dates in the content plan and in the specs are only an order. Column P of the master sheet has the real planned dates (last one 1 May 2027).
 Published under this schedule: Fri 25 Dec seo-expert (PR #29). Sat 26 Dec google-search-console (PR #50, sitemap in the PR after it). Mon 28 Dec website-speed (PR #61, sitemap PR #62). Tue 29 Dec keyword-research (PR #63, sitemap PR #64). Next: Wed 30 google-business-profile, Fri 1 Jan what-is-seo, Sat 2 Jan google-keyword-planner.
 B51 (seasonal SEO) has to go out before Ramadan (about 8 Feb 2027), so on 25 Dec it swapped places with A12 (types-of-seo): B51 is number 10 (6 Jan 2027) and must be written by 3 Jan as `10_seasonal_seo.py`, linking only to live pages and drafts 02-09; types-of-seo is number 78 (12 Apr 2027). Column P already shows this. B51 is written (26 Dec).
-The LinkedIn posts are timed after the articles, using column P. If a date in column P changes, tell the LinkedIn calendar session (session_011gHdfkKLvdnLq9eoKpMqvQ) or write it in the shared sheet. It checked on 25 Dec: every post goes out at least 2 days after its article. The tightest ones (2 days) are seo-tools, google-indexing, hreflang, free-keyword-tools, check-website-seo, youtube-seo, seo-strategy and seo-specialist-job, so message that session if the schedule slips by two slots or more.
+The LinkedIn posts are timed after the articles, using column P. If a date in column P changes, write it in the shared sheet (since 29 Dec Antigravity schedules LinkedIn from the 5 January post on). It checked on 25 Dec: every post goes out at least 2 days after its article. The tightest ones (2 days) are seo-tools, google-indexing, hreflang, free-keyword-tools, check-website-seo, youtube-seo, seo-strategy and seo-specialist-job, so say it in the sheet and tell Ahmed if the schedule slips by two slots or more.
 
 - `_drafts/specs/NN_slug.py` — articles waiting to be published, in publish order (NN).
 - `_drafts/published/` — specs already live.
