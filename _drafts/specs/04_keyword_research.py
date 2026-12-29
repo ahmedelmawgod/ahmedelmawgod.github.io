@@ -81,8 +81,8 @@ SPEC = {
   ],
   "related": [("/articles/salla-seo-keywords/", "Keyword mapping for a Salla store", "A worked example"),
               ("/articles/ecommerce-seo-data/", "eCommerce SEO data", "What moved five stores"),
-              ("/audit/", "Paid audit", "A keyword map for your site")],
-  "read_next": 'Keyword research is the first step in every project I take on. The <a href="/services/">services page</a> shows what comes after it, and the <a href="/audit/">paid audit</a> includes a keyword map for your existing pages.',
+              ("/audit/", "Paid audit", "The full audit includes keyword research")],
+  "read_next": 'Keyword research is the first step in every project I take on. The <a href="/services/">services page</a> shows what comes after it, and the <a href="/audit/">full audit</a> includes keyword research: which search deserves a page, and which page answers it.',
  },
  "ar": {
   "title": "البحث عن الكلمات المفتاحية: من الفكرة إلى خريطة الكلمات | أحمد عبد الموجود",
@@ -164,7 +164,7 @@ SPEC = {
   ],
   "related": [("/ar/articles/salla-seo-keywords/", "توزيع الكلمات لمتجر على سلة", "مثال عملي"),
               ("/ar/articles/ecommerce-seo-data/", "بيانات سيو المتاجر", "ما حرّك خمسة متاجر"),
-              ("/ar/audit/", "الفحص المدفوع", "خريطة كلمات لموقعك")],
-  "read_next": 'البحث عن الكلمات أول خطوة في كل مشروع أعمل عليه. <a href="/ar/services/">صفحة الخدمات</a> تعرض ما يأتي بعده، و<a href="/ar/audit/">الفحص المدفوع</a> يتضمن خريطة كلمات لصفحاتك الموجودة.',
+              ("/ar/audit/", "الفحص المدفوع", "الفحص الكامل يتضمن بحث الكلمات")],
+  "read_next": 'البحث عن الكلمات أول خطوة في كل مشروع أعمل عليه. <a href="/ar/services/">صفحة الخدمات</a> تعرض ما يأتي بعده، و<a href="/ar/audit/">الفحص الكامل</a> يتضمن بحث الكلمات: أي بحث يستحق صفحة، وأي صفحة تجيب عنه.',
  },
 }
