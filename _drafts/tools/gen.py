@@ -8,6 +8,7 @@ assets/img/<slug>-{en,ar}.{png,webp}, and adds a card to both article hubs.
 from urllib.parse import quote
 import sys, re, json, html, importlib.util, subprocess, os
 REPO = os.environ.get('SITE_REPO', '/home/user/ahmedelmawgod.github.io')
+WORK = os.environ.get('WORK', '/tmp/claude-0/s/123096095789/scratchpad'); os.makedirs(WORK + '/gen', exist_ok=True)      # temp folder; node must find playwright from here
 BASE = 'https://ahmedelmawgod.com'
 W = '\u2060'
 
@@ -223,11 +224,11 @@ def card(lang, S, alt):
 <div class="t"><div class="t1">{l1}</div>{f'<div class="t2">{l2}</div>' if l2 else ''}</div>
 <div class="rule"></div><div class="bar"></div><div class="by">{'أحمد عبد الموجود، أخصائي تحسين محركات البحث' if rtl else 'Ahmed Abd-Elmawgoud, SEO Specialist'}</div>
 </body></html>'''
-    tmp = f'/tmp/claude-0/s/123096095789/scratchpad/gen/card-{slug}-{lang}.html'
+    tmp = f'{WORK}/gen/card-{slug}-{lang}.html'
     open(tmp, 'w', encoding='utf-8').write(page)
     png = f'{REPO}/assets/img/{slug}-{lang}.png'
     js = f'''const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1200,height:630}}}});await p.goto('file://{tmp}');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(150);await p.screenshot({{path:'{png}'}});await b.close()}})()'''
-    subprocess.run(['node', '-e', js], check=True, cwd='/tmp/claude-0/s/123096095789/scratchpad')
+    subprocess.run(['node', '-e', js], check=True, cwd=WORK)
     from PIL import Image
     Image.open(png).convert('RGB').save(png[:-4] + '.webp', 'WEBP', quality=82, method=6)
     im = Image.open(png).convert('P', palette=Image.ADAPTIVE, colors=128); im.save(png, optimize=True)
