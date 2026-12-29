@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/articles/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/"/>
@@ -213,7 +213,7 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/ar/articles/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/"/>
@@ -1043,5 +1043,27 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/free-check/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/free-check/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/free-check/"/>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/articles/keyword-research/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/keyword-research/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/keyword-research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/keyword-research/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.com/assets/img/keyword-research-en.png</image:loc>
+      <image:title>Keyword research: from a seed idea to a keyword map</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/articles/keyword-research/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/keyword-research/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/keyword-research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/keyword-research/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.com/assets/img/keyword-research-ar.png</image:loc>
+      <image:title>البحث عن الكلمات المفتاحية: من الفكرة إلى خريطة الكلمات</image:title>
+    </image:image>
   </url>
 </urlset>
