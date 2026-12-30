@@ -32,7 +32,7 @@ SPEC = {
         </ol>
 
         <h2 id="verify">Verification</h2>
-        <p>Google decides which verification methods your profile gets. Today the most common is a short video: you film the outside of the location, the signage, and something that proves you manage it, such as the inside, equipment or a business document. Others are a phone call or text, email, or a postcard.</p>
+        <p>Google decides which verification methods your profile gets. Today the most common is a short video: you film the outside of the location, the signage, and something that proves you manage it, such as the inside, equipment or a business document. Others are a phone call or text, email, or a live video call with Google support. A postcard is rare now.</p>
         <ul>
           <li>Film in one continuous shot, in daylight, with the street and the sign visible.</li>
           <li>Make sure the address on the profile matches what the video shows.</li>
@@ -118,7 +118,7 @@ SPEC = {
         </ol>
 
         <h2 id="verify" dir="rtl">التوثيق</h2>
-        <p dir="rtl">جوجل هو من يحدد طرق التوثيق المتاحة لملفك. والأشيع اليوم فيديو قصير: تصوّر واجهة المكان واللافتة وشيئًا يثبت أنك تديره، مثل الداخل أو المعدات أو ورقة رسمية. ومن الطرق الأخرى مكالمة أو رسالة نصية، أو بريد إلكتروني، أو بطاقة بريدية.</p>
+        <p dir="rtl">جوجل هو من يحدد طرق التوثيق المتاحة لملفك. والأشيع اليوم فيديو قصير: تصوّر واجهة المكان واللافتة وشيئًا يثبت أنك تديره، مثل الداخل أو المعدات أو ورقة رسمية. ومن الطرق الأخرى مكالمة أو رسالة نصية، أو بريد إلكتروني، أو مكالمة فيديو مباشرة مع دعم جوجل. أما البطاقة البريدية فأصبحت نادرة.</p>
         <ul>
           <li dir="rtl">صوّر لقطة واحدة متصلة في ضوء النهار، والشارع واللافتة ظاهران.</li>
           <li dir="rtl">تأكد أن العنوان في الملف يطابق ما يظهر في الفيديو.</li>
