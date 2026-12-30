@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/articles/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/"/>
@@ -213,7 +213,7 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/ar/articles/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/"/>
@@ -1064,6 +1064,28 @@
     <image:image>
       <image:loc>https://ahmedelmawgod.com/assets/img/keyword-research-ar.png</image:loc>
       <image:title>البحث عن الكلمات المفتاحية: من الفكرة إلى خريطة الكلمات</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/articles/google-business-profile/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/google-business-profile/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/google-business-profile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/google-business-profile/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.com/assets/img/google-business-profile-en.png</image:loc>
+      <image:title>Google Business Profile: create, verify and optimise it step by step</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/articles/google-business-profile/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/google-business-profile/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/google-business-profile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/google-business-profile/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.com/assets/img/google-business-profile-ar.png</image:loc>
+      <image:title>جوجل بيزنس: إنشاء الملف وتوثيقه وتحسينه خطوة بخطوة</image:title>
     </image:image>
   </url>
 </urlset>
