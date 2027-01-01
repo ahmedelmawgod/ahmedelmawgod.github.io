@@ -55,6 +55,7 @@
 - [Website speed test: how to read PageSpeed Insights and fix what it finds](https://ahmedelmawgod.com/articles/website-speed/)
 - [Keyword research: from a seed idea to a keyword map](https://ahmedelmawgod.com/articles/keyword-research/)
 - [Google Business Profile: create, verify and optimise it step by step](https://ahmedelmawgod.com/articles/google-business-profile/)
+- [What is SEO? A plain guide for site owners](https://ahmedelmawgod.com/articles/what-is-seo/)
 
 ## Free SEO tools
 
@@ -126,6 +127,7 @@
 - [سرعة الموقع: كيف تقيسها في PageSpeed Insights وتحسنها](https://ahmedelmawgod.com/ar/articles/website-speed/)
 - [البحث عن الكلمات المفتاحية: من الفكرة إلى خريطة الكلمات](https://ahmedelmawgod.com/ar/articles/keyword-research/)
 - [جوجل بيزنس: إنشاء الملف وتوثيقه وتحسينه خطوة بخطوة](https://ahmedelmawgod.com/ar/articles/google-business-profile/)
+- [ما هو السيو (SEO)؟ شرح مبسط لأصحاب المواقع](https://ahmedelmawgod.com/ar/articles/what-is-seo/)
 - [أدوات سيو مجانية](https://ahmedelmawgod.com/ar/tools/)
 - [معاينة نتيجة جوجل وفحص طول العنوان](https://ahmedelmawgod.com/ar/tools/serp-preview/)
 - [أداة اختبار robots.txt: هل يستطيع Googlebot أو GPTBot الزحف إلى رابطك؟](https://ahmedelmawgod.com/ar/tools/robots-txt-tester/)
