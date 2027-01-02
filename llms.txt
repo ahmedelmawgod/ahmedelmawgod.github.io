@@ -56,6 +56,7 @@
 - [Keyword research: from a seed idea to a keyword map](https://ahmedelmawgod.com/articles/keyword-research/)
 - [Google Business Profile: create, verify and optimise it step by step](https://ahmedelmawgod.com/articles/google-business-profile/)
 - [What is SEO? A plain guide for site owners](https://ahmedelmawgod.com/articles/what-is-seo/)
+- [Google Keyword Planner for SEO: how to use it](https://ahmedelmawgod.com/articles/google-keyword-planner/)
 
 ## Free SEO tools
 
@@ -128,6 +129,7 @@
 - [البحث عن الكلمات المفتاحية: من الفكرة إلى خريطة الكلمات](https://ahmedelmawgod.com/ar/articles/keyword-research/)
 - [جوجل بيزنس: إنشاء الملف وتوثيقه وتحسينه خطوة بخطوة](https://ahmedelmawgod.com/ar/articles/google-business-profile/)
 - [ما هو السيو (SEO)؟ شرح مبسط لأصحاب المواقع](https://ahmedelmawgod.com/ar/articles/what-is-seo/)
+- [جوجل كيورد بلانر: كيف تستخدمه في بحث الكلمات للسيو](https://ahmedelmawgod.com/ar/articles/google-keyword-planner/)
 - [أدوات سيو مجانية](https://ahmedelmawgod.com/ar/tools/)
 - [معاينة نتيجة جوجل وفحص طول العنوان](https://ahmedelmawgod.com/ar/tools/serp-preview/)
 - [أداة اختبار robots.txt: هل يستطيع Googlebot أو GPTBot الزحف إلى رابطك؟](https://ahmedelmawgod.com/ar/tools/robots-txt-tester/)

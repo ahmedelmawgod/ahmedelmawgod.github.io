@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/articles/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/"/>
@@ -213,7 +213,7 @@
   </url>
   <url>
     <loc>https://ahmedelmawgod.com/ar/articles/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/"/>
@@ -1108,6 +1108,28 @@
     <image:image>
       <image:loc>https://ahmedelmawgod.com/assets/img/what-is-seo-ar.png</image:loc>
       <image:title>ما هو السيو (SEO)؟ شرح مبسط لأصحاب المواقع</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/articles/google-keyword-planner/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/google-keyword-planner/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/google-keyword-planner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/google-keyword-planner/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.com/assets/img/google-keyword-planner-en.png</image:loc>
+      <image:title>Google Keyword Planner for SEO: how to use it</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedelmawgod.com/ar/articles/google-keyword-planner/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedelmawgod.com/articles/google-keyword-planner/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedelmawgod.com/ar/articles/google-keyword-planner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedelmawgod.com/articles/google-keyword-planner/"/>
+    <image:image>
+      <image:loc>https://ahmedelmawgod.com/assets/img/google-keyword-planner-ar.png</image:loc>
+      <image:title>جوجل كيورد بلانر: كيف تستخدمه في بحث الكلمات للسيو</image:title>
     </image:image>
   </url>
 </urlset>
